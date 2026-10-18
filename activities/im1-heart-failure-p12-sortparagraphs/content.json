@@ -1,0 +1,22 @@
+{
+  "taskDescription": "<p>Order the questions a clinician answers when integrating heart failure investigations.</p>",
+  "paragraphs": [
+    "<p>Does this patient have heart failure? BNP, ECG and CXR decide whether echocardiography is warranted.</p>",
+    "<p>What type of heart failure? Echocardiographic LVEF classifies it as HFrEF, HFmrEF or HFpEF.</p>",
+    "<p>What is the aetiology: ischaemic, valvular, hypertensive or cardiomyopathic?</p>",
+    "<p>What specific therapy follows: device therapy, valve intervention or revascularisation?</p>"
+  ],
+  "overallFeedback": [
+    {
+      "from": 0,
+      "to": 100,
+      "feedback": "Each answer limits the next question. There is no point classifying an LVEF before heart failure is confirmed, and specific therapy depends on knowing both the phenotype and the cause. Testing in sequence, guided by a hypothesis at each step, saves resources and sharpens clinical reasoning."
+    }
+  ],
+  "behaviour": {
+    "scoringMode": "transitions",
+    "duplicatesInterchangeable": true,
+    "enableRetry": true,
+    "enableSolutionsButton": true
+  }
+}

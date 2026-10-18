@@ -4,65 +4,89 @@
     "after_block_index": 3,
     "activity_slug": "dr-acne-p0-dragquestion",
     "type": "DragQuestion",
-    "rationale": "Tests visual identification of the six primary acne lesion types — the foundational recognition skill established in this block.",
-    "needs_refinement": false,
-    "refinement_deferred_at": "2026-08-25",
-    "refinement_deferred_note": "Deferred 25-08-2026 to unblock Canvas publishing. DragQuestion is a type-level hold: correctness depends on image drop-zone coordinates and drop-target pairing, which cannot be verified from the JSON alone. Review in the H5P player, then delete these two keys or re-set needs_refinement:true. Tracked in docs/00-master-roadmap.md."
+    "rationale": "Tests visual recognition of the six acne lesion types; block 3 is where the comedone and inflammatory lesion families are fully described.",
+    "needs_refinement": true,
+    "rationale_backfilled": false
   },
   {
     "sdl_slug": "sdl-dr-acne-recognition-and-grading-1780417200557",
     "after_block_index": 4,
-    "activity_slug": "dr-acne-p1-multichoice",
-    "type": "MultiChoice",
-    "rationale": "Tests understanding of the four-pillar causal chain by asking why acne begins at puberty — the initiating role of androgens in pathogenesis.",
-    "needs_refinement": false
+    "activity_slug": "dr-acne-p1-sortparagraphs",
+    "type": "SortParagraphs",
+    "rationale": "Tests the four pillars of pathogenesis as a causal chain; block 4 presents them as an ordered sequence ending in inflammatory lesions.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
   },
   {
     "sdl_slug": "sdl-dr-acne-recognition-and-grading-1780417200557",
     "after_block_index": 7,
-    "activity_slug": "dr-acne-p2-multichoice",
-    "type": "MultiChoice",
-    "rationale": "Tests application of the GAGS scoring system to a clinical vignette — the central grading skill that drives all management decisions.",
-    "needs_refinement": false
+    "activity_slug": "dr-acne-p2-blanks",
+    "type": "Blanks",
+    "rationale": "Tests recall of IGA and GAGS grading values and the over-ride rule for scarring; block 7 closes the grading concept.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
   },
   {
     "sdl_slug": "sdl-dr-acne-recognition-and-grading-1780417200557",
     "after_block_index": 9,
-    "activity_slug": "dr-acne-p3-truefalse",
-    "type": "TrueFalse",
-    "rationale": "Tests the key bedside discriminator concept — comedone presence distinguishing acne from mimics — the most clinically actionable teaching from the differential diagnosis block.",
-    "needs_refinement": false
+    "activity_slug": "dr-acne-p3-markthewords",
+    "type": "MarkTheWords",
+    "rationale": "Tests the ability to spot features of rosacea, the most important acne mimic; block 9 sets out the differential diagnosis and its discriminators.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
+  },
+  {
+    "sdl_slug": "sdl-dr-acne-recognition-and-grading-1780417200557",
+    "after_block_index": 10,
+    "activity_slug": "dr-acne-p4-dragtext",
+    "type": "DragText",
+    "rationale": "Tests when investigations are and are not needed in acne; block 10 closes the investigations concept.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
   },
   {
     "sdl_slug": "sdl-dr-acne-management-planning-1780417164520",
     "after_block_index": 4,
-    "activity_slug": "dr-acne-p4-multichoice",
-    "type": "MultiChoice",
-    "rationale": "Tests understanding of why topical retinoids are the backbone of acne therapy — their unique targeting of follicular hyperkeratinisation, the first structural step of pathogenesis.",
-    "needs_refinement": false
+    "activity_slug": "dr-acne-p5-dragtext",
+    "type": "DragText",
+    "rationale": "Tests mapping of each drug class to the pathogenetic pillar it attacks; block 4 sets out this drug-to-pillar logic.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
   },
   {
     "sdl_slug": "sdl-dr-acne-management-planning-1780417164520",
     "after_block_index": 6,
-    "activity_slug": "dr-acne-p5-multichoice",
-    "type": "MultiChoice",
-    "rationale": "Tests application of the severity-matched step-therapy ladder to a moderate acne case failing topical therapy — the central organising principle of acne management.",
-    "needs_refinement": false
+    "activity_slug": "dr-acne-p6-sortparagraphs",
+    "type": "SortParagraphs",
+    "rationale": "Tests the severity-matched step-therapy ladder; block 6 is the central statement of how treatment escalates.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
   },
   {
     "sdl_slug": "sdl-dr-acne-management-planning-1780417164520",
     "after_block_index": 7,
-    "activity_slug": "dr-acne-p6-multichoice",
-    "type": "MultiChoice",
-    "rationale": "Tests the critical co-prescription rule for topical antibiotics — always combine with BPO to prevent resistance — the most practically important prescribing skill in topical acne therapy.",
-    "needs_refinement": false
+    "activity_slug": "dr-acne-p7-blanks",
+    "type": "Blanks",
+    "rationale": "Tests recall of key prescribing and counselling facts for topical agents; block 7 covers the topical agents in full.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
+  },
+  {
+    "sdl_slug": "sdl-dr-acne-management-planning-1780417164520",
+    "after_block_index": 9,
+    "activity_slug": "dr-acne-p8-markthewords",
+    "type": "MarkTheWords",
+    "rationale": "Tests systematic analysis of apparent treatment failure (adherence, mimic, resistance); block 9 closes the treatment-failure concept.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
   },
   {
     "sdl_slug": "sdl-dr-acne-management-planning-1780417164520",
     "after_block_index": 10,
-    "activity_slug": "dr-acne-p7-multichoice",
-    "type": "MultiChoice",
-    "rationale": "Tests the single most critical safety rule in acne management — pregnancy prevention before prescribing isotretinoin — directly after the block establishing its indications and hazards.",
-    "needs_refinement": false
+    "activity_slug": "dr-acne-p9-blanks",
+    "type": "Blanks",
+    "rationale": "Tests recall of isotretinoin dosing, monitoring and safety rules; block 10 is the dedicated isotretinoin block.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
   }
 ]

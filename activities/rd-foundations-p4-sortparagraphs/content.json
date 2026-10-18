@@ -1,0 +1,23 @@
+{
+  "taskDescription": "<p>Put the steps of an integrated pre-imaging suitability screen in the correct order.</p>",
+  "paragraphs": [
+    "<p>Identify which hazards the requested study carries: ionising radiation, injected contrast, a magnetic field, or more than one.</p>",
+    "<p>Ask the screening questions for each hazard present: prior contrast reaction, eGFR, pregnancy status and implanted devices.</p>",
+    "<p>If any answer is positive, discuss the request with the radiologist rather than cancelling it automatically.</p>",
+    "<p>Decide whether to proceed, modify (change protocol, withhold metformin, premedicate, hydrate) or substitute a safer modality.</p>",
+    "<p>Document the screening findings and the decision on the request so the radiology team and the next clinician can act on it.</p>"
+  ],
+  "overallFeedback": [
+    {
+      "from": 0,
+      "to": 100,
+      "feedback": "You cannot choose the right questions until you know which hazards the study carries, and you cannot decide anything until those questions are answered. A positive answer leads to discussion and then a proceed, modify or substitute decision. Documentation comes last so the decision travels with the patient."
+    }
+  ],
+  "behaviour": {
+    "scoringMode": "transitions",
+    "duplicatesInterchangeable": true,
+    "enableRetry": true,
+    "enableSolutionsButton": true
+  }
+}

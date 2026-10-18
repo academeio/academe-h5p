@@ -1,0 +1,24 @@
+{
+  "taskDescription": "<p>Arrange these visual acuity recordings from BEST to WORST, in the order you would move down when a patient cannot read the chart.</p>",
+  "paragraphs": [
+    "<p>6/6 to 6/60: letters read on the Snellen chart at 6 metres</p>",
+    "<p>x/60: patient walks closer and reads the top letter (e.g. 3/60)</p>",
+    "<p>Counting fingers (CF) at a stated distance</p>",
+    "<p>Hand movements (HM) close to the eye</p>",
+    "<p>Perception of light (PL), noting projection of rays</p>",
+    "<p>No perception of light (NPL)</p>"
+  ],
+  "overallFeedback": [
+    {
+      "from": 0,
+      "to": 100,
+      "feedback": "When the top letter cannot be read at 6 m, you bring the patient closer, then use coarser targets (fingers, then hand movements, then light). Each step down means a greater loss of resolution. Projection of rays describes how good the light perception is; it is not a separate, lower level. NPL means the eye is functionally blind."
+    }
+  ],
+  "behaviour": {
+    "scoringMode": "transitions",
+    "duplicatesInterchangeable": true,
+    "enableRetry": true,
+    "enableSolutionsButton": true
+  }
+}

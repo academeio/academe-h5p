@@ -1,0 +1,26 @@
+{
+  "text": "<p>Complete each line from a dermatology OPD grading note.</p>",
+  "questions": [
+    "<p>On the IGA scale, grade 3 denotes *moderate:IGA runs 0 clear, 1 almost clear, 2 mild, 3 ?, 4 severe.* acne.</p>",
+    "<p>In GAGS, the nose carries a region factor of *1:The forehead and each cheek carry a factor of 2.*.</p>",
+    "<p>In GAGS, a nodule receives a lesion grade of *4*, the highest lesion grade.</p>",
+    "<p>A total GAGS score of *31:Moderate is 19–30.* or more indicates severe acne.</p>",
+    "<p>Nodules, cysts or *scarring* push a patient towards the severe grade regardless of lesion count.</p>"
+  ],
+  "overallFeedback": [
+    {
+      "from": 0,
+      "to": 100,
+      "feedback": "GAGS multiplies the worst lesion grade at each site by a region factor, so larger areas like the forehead and cheeks count for more than the nose or chin. Nodules, cysts and scars over-ride the count because they show deep inflammation and a high, or already present, risk of permanent scarring."
+    }
+  ],
+  "behaviour": {
+    "caseSensitive": false,
+    "showSolutionsRequiresInput": true,
+    "autoCheck": false,
+    "separateLines": false,
+    "acceptSpellingErrors": true,
+    "enableRetry": true,
+    "enableSolutionsButton": true
+  }
+}
