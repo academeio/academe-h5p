@@ -1,0 +1,22 @@
+{
+  "taskDescription": "<p>A 62-year-old smoker with lung cancer develops aspiration pneumonia and dies. Put the events in the order they happened, from the first disease to death.</p>",
+  "paragraphs": [
+    "<p>Squamous cell carcinoma of the right lower lobe of the lung develops (underlying cause, row Ic)</p>",
+    "<p>Aspiration pneumonia develops 3 weeks before death (intermediate cause, row Ib)</p>",
+    "<p>Hypoxic respiratory failure follows (immediate cause, row Ia)</p>",
+    "<p>Death occurs</p>"
+  ],
+  "overallFeedback": [
+    {
+      "from": 0,
+      "to": 100,
+      "feedback": "Part I is the causal chain written backwards: the disease that started everything, here the carcinoma, sits in the lowest occupied row and is the one coded in ICD-11. Each row above it must be a consequence of the row below."
+    }
+  ],
+  "behaviour": {
+    "scoringMode": "transitions",
+    "duplicatesInterchangeable": true,
+    "enableRetry": true,
+    "enableSolutionsButton": true
+  }
+}

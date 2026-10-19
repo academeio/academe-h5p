@@ -2,123 +2,199 @@
   {
     "sdl_slug": "sdl-dr-psoriasis-recognition-and-differential-diagnosis-1780419984588",
     "after_block_index": 3,
-    "activity_slug": "dr-papulosquamous-p0-multichoice",
-    "type": "MultiChoice",
-    "rationale": "Tests understanding of the structural basis of the Auspitz sign after the block that establishes the morphology of the psoriatic plaque and its two cardinal elicited signs.",
-    "needs_refinement": false
-  },
-  {
-    "sdl_slug": "sdl-dr-psoriasis-recognition-and-differential-diagnosis-1780419984588",
-    "after_block_index": 4,
-    "activity_slug": "dr-papulosquamous-p1-dragquestion",
-    "type": "DragQuestion",
-    "rationale": "Tests visual recognition of the four major psoriasis variants after the block that defines their morphology, distribution, and triggers.",
-    "needs_refinement": false,
-    "refinement_deferred_at": "2026-08-25",
-    "refinement_deferred_note": "Deferred 25-08-2026 to unblock Canvas publishing. DragQuestion is a type-level hold: correctness depends on image drop-zone coordinates and drop-target pairing, which cannot be verified from the JSON alone. Review in the H5P player, then delete these two keys or re-set needs_refinement:true. Tracked in docs/00-master-roadmap.md."
-  },
-  {
-    "sdl_slug": "sdl-dr-psoriasis-recognition-and-differential-diagnosis-1780419984588",
-    "after_block_index": 8,
-    "activity_slug": "dr-papulosquamous-p2-multichoice",
-    "type": "MultiChoice",
-    "rationale": "Tests the ability to distinguish psoriasis from its key clinical mimics after the block that systematically compares the differential diagnoses.",
-    "needs_refinement": false
-  },
-  {
-    "sdl_slug": "sdl-dr-psoriasis-recognition-and-differential-diagnosis-1780419984588",
-    "after_block_index": 10,
-    "activity_slug": "dr-papulosquamous-p3-truefalse",
-    "type": "TrueFalse",
-    "rationale": "Tests the critical safety rule that systemic corticosteroids are contraindicated in psoriasis, after the block that explains why accurate recognition drives safe management.",
-    "needs_refinement": false
-  },
-  {
-    "sdl_slug": "sdl-dr-grattage-test-technique-1780419986141",
-    "after_block_index": 5,
-    "activity_slug": "dr-papulosquamous-p4-sortparagraphs",
-    "type": "SortParagraphs",
-    "rationale": "Tests recall of the correct sequential steps of the Grattage test after the block that describes the step-by-step technique and emphasises the importance of the graded sequence.",
-    "needs_refinement": false
-  },
-  {
-    "sdl_slug": "sdl-dr-grattage-test-technique-1780419986141",
-    "after_block_index": 7,
-    "activity_slug": "dr-papulosquamous-p5-multichoice",
-    "type": "MultiChoice",
-    "rationale": "Tests the ability to interpret an incorrectly performed Grattage test after the block that explains how to distinguish true from misleading findings.",
-    "needs_refinement": false
-  },
-  {
-    "sdl_slug": "sdl-dr-psoriasis-treatment-planning-and-counselling-1780419987811",
-    "after_block_index": 5,
-    "activity_slug": "dr-papulosquamous-p6-multichoice",
-    "type": "MultiChoice",
-    "rationale": "Tests the ability to stratify psoriasis severity and select the appropriate treatment tier after the block that defines BSA, PASI, and DLQI thresholds.",
-    "needs_refinement": false
-  },
-  {
-    "sdl_slug": "sdl-dr-psoriasis-treatment-planning-and-counselling-1780419987811",
-    "after_block_index": 7,
-    "activity_slug": "dr-papulosquamous-p7-multichoice",
-    "type": "MultiChoice",
-    "rationale": "Tests selection of the appropriate phototherapy modality in pregnancy after the block that establishes narrowband UVB as safe in pregnancy and contrasts it with PUVA.",
-    "needs_refinement": false
-  },
-  {
-    "sdl_slug": "sdl-dr-psoriasis-treatment-planning-and-counselling-1780419987811",
-    "after_block_index": 8,
-    "activity_slug": "dr-papulosquamous-p8-multichoice",
-    "type": "MultiChoice",
-    "rationale": "Tests recall of key safety profiles of systemic agents after the block that details methotrexate, cyclosporine, acitretin, biologics, and the steroid contraindication.",
-    "needs_refinement": false
-  },
-  {
-    "sdl_slug": "sdl-dr-lichen-planus-diagnosis-and-management-1780419989671",
-    "after_block_index": 3,
-    "activity_slug": "dr-papulosquamous-p9-blanks",
+    "activity_slug": "dr-papulosquamous-p0-blanks",
     "type": "Blanks",
-    "rationale": "Tests recall of the classic morphological descriptors of lichen planus after the block that establishes the P-feature mnemonic and Wickham striae.",
-    "needs_refinement": false
+    "rationale": "Tests recall of the morphological hallmarks of the psoriatic plaque and their structural basis, anchored at the block that closes plaque morphology.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
+  },
+  {
+    "sdl_slug": "sdl-dr-psoriasis-recognition-and-differential-diagnosis-1780419984588",
+    "after_block_index": 6,
+    "activity_slug": "dr-papulosquamous-p2-sortparagraphs",
+    "type": "SortParagraphs",
+    "rationale": "Tests the causal chain from genetic predisposition to the clinical signs of psoriasis, anchored at the etiopathogenesis block.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
+  },
+  {
+    "sdl_slug": "sdl-dr-psoriasis-recognition-and-differential-diagnosis-1780419984588",
+    "after_block_index": 7,
+    "activity_slug": "dr-papulosquamous-p3-markthewords",
+    "type": "MarkTheWords",
+    "rationale": "Tests whether the learner can pick out the nail changes and biopsy findings that support psoriasis in a case sheet, anchored at the clinical features and diagnosis block.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
+  },
+  {
+    "sdl_slug": "sdl-dr-psoriasis-recognition-and-differential-diagnosis-1780419984588",
+    "after_block_index": 8,
+    "activity_slug": "dr-papulosquamous-p4-dragtext",
+    "type": "DragText",
+    "rationale": "Tests the feature that tells each major mimic apart from psoriasis, anchored at the differential diagnosis block.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
+  },
+  {
+    "sdl_slug": "sdl-dr-grattage-test-technique-1780419986141",
+    "after_block_index": 3,
+    "activity_slug": "dr-papulosquamous-p5-markthewords",
+    "type": "MarkTheWords",
+    "rationale": "Tests recognition of when grattage must not be performed and why, anchored at the indications and contraindications block.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
+  },
+  {
+    "sdl_slug": "sdl-dr-grattage-test-technique-1780419986141",
+    "after_block_index": 4,
+    "activity_slug": "dr-papulosquamous-p6-blanks",
+    "type": "Blanks",
+    "rationale": "Tests recall of the pathological principle behind each grattage sign and the instrument it requires, anchored at the principle and materials block.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
+  },
+  {
+    "sdl_slug": "sdl-dr-grattage-test-technique-1780419986141",
+    "after_block_index": 7,
+    "activity_slug": "dr-papulosquamous-p8-dragtext",
+    "type": "DragText",
+    "rationale": "Tests interpretation of positive, partial and negative grattage results, anchored at the interpretation block.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
+  },
+  {
+    "sdl_slug": "sdl-dr-psoriasis-treatment-planning-and-counselling-1780419987811",
+    "after_block_index": 3,
+    "activity_slug": "dr-papulosquamous-p9-markthewords",
+    "type": "MarkTheWords",
+    "rationale": "Tests the key messages about chronicity that must frame every psoriasis consultation, anchored at the block on setting expectations.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
+  },
+  {
+    "sdl_slug": "sdl-dr-psoriasis-treatment-planning-and-counselling-1780419987811",
+    "after_block_index": 4,
+    "activity_slug": "dr-papulosquamous-p10-dragtext",
+    "type": "DragText",
+    "rationale": "Tests the link between each treatment class and its target on the IL-23/IL-17 pathway, anchored at the block on treatment targets.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
+  },
+  {
+    "sdl_slug": "sdl-dr-psoriasis-treatment-planning-and-counselling-1780419987811",
+    "after_block_index": 5,
+    "activity_slug": "dr-papulosquamous-p11-sortparagraphs",
+    "type": "SortParagraphs",
+    "rationale": "Tests stepping treatment intensity up according to severity, anchored at the severity assessment and stratification block.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
+  },
+  {
+    "sdl_slug": "sdl-dr-psoriasis-treatment-planning-and-counselling-1780419987811",
+    "after_block_index": 7,
+    "activity_slug": "dr-papulosquamous-p12-blanks",
+    "type": "Blanks",
+    "rationale": "Tests recall of the choice of topical agent and vehicle for limited psoriasis, anchored at the topical and phototherapy options block.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
+  },
+  {
+    "sdl_slug": "sdl-dr-psoriasis-treatment-planning-and-counselling-1780419987811",
+    "after_block_index": 8,
+    "activity_slug": "dr-papulosquamous-p13-blanks",
+    "type": "Blanks",
+    "rationale": "Tests recall of the key safety rules and monitoring for each systemic agent, anchored at the systemic therapy block.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
+  },
+  {
+    "sdl_slug": "sdl-dr-lichen-planus-diagnosis-and-management-1780419989671",
+    "after_block_index": 3,
+    "activity_slug": "dr-papulosquamous-p14-markthewords",
+    "type": "MarkTheWords",
+    "rationale": "Tests picking out the classic morphological features of lichen planus from a case description that also mentions psoriatic features, anchored at the morphology block.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
+  },
+  {
+    "sdl_slug": "sdl-dr-lichen-planus-diagnosis-and-management-1780419989671",
+    "after_block_index": 4,
+    "activity_slug": "dr-papulosquamous-p15-blanks",
+    "type": "Blanks",
+    "rationale": "Tests recall of the immunopathology and histology of lichen planus and its key associations, anchored at the etiopathogenesis block.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
+  },
+  {
+    "sdl_slug": "sdl-dr-lichen-planus-diagnosis-and-management-1780419989671",
+    "after_block_index": 5,
+    "activity_slug": "dr-papulosquamous-p16-dragquestion",
+    "type": "DragQuestion",
+    "rationale": "Tests visual recognition of lichen planus at each site it can involve (skin, mouth, nail, scalp), anchored at the clinical features block.",
+    "needs_refinement": true,
+    "rationale_backfilled": false
   },
   {
     "sdl_slug": "sdl-dr-lichen-planus-diagnosis-and-management-1780419989671",
     "after_block_index": 6,
-    "activity_slug": "dr-papulosquamous-p10-multichoice",
-    "type": "MultiChoice",
-    "rationale": "Tests the ability to recognise a lichenoid drug eruption and prioritise drug history after the block that compares lichen planus with its key clinical mimics including drug-induced forms.",
-    "needs_refinement": false
+    "activity_slug": "dr-papulosquamous-p17-dragtext",
+    "type": "DragText",
+    "rationale": "Tests the features that separate lichen planus from psoriasis on the skin and from its oral mimics, anchored at the differential diagnosis block.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
   },
   {
     "sdl_slug": "sdl-dr-lichen-planus-diagnosis-and-management-1780419989671",
     "after_block_index": 8,
-    "activity_slug": "dr-papulosquamous-p11-truefalse",
-    "type": "TrueFalse",
-    "rationale": "Tests the critical management contrast between LP and psoriasis regarding systemic steroids, after the block that explains why steroids are legitimate in LP but contraindicated in psoriasis.",
-    "needs_refinement": false
+    "activity_slug": "dr-papulosquamous-p18-blanks",
+    "type": "Blanks",
+    "rationale": "Tests the site-matched treatment choices for lichen planus, including the permitted short course of systemic steroids, anchored at the management block.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
   },
   {
     "sdl_slug": "sdl-dr-vitiligo-diagnosis-and-treatment-planning-1780419991403",
     "after_block_index": 3,
-    "activity_slug": "dr-papulosquamous-p12-multichoice",
-    "type": "MultiChoice",
-    "rationale": "Tests understanding of the critical distinction between depigmentation and hypopigmentation after the block that defines vitiligo morphology and contrasts it with partially pigmented conditions.",
-    "needs_refinement": false
+    "activity_slug": "dr-papulosquamous-p19-blanks",
+    "type": "Blanks",
+    "rationale": "Tests recall of the morphological features that define vitiligo, anchored at the block on depigmentation versus hypopigmentation.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
+  },
+  {
+    "sdl_slug": "sdl-dr-vitiligo-diagnosis-and-treatment-planning-1780419991403",
+    "after_block_index": 4,
+    "activity_slug": "dr-papulosquamous-p20-markthewords",
+    "type": "MarkTheWords",
+    "rationale": "Tests recognition of the autoimmune diseases that cluster with vitiligo in a patient's history, anchored at the etiopathogenesis block.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
+  },
+  {
+    "sdl_slug": "sdl-dr-vitiligo-diagnosis-and-treatment-planning-1780419991403",
+    "after_block_index": 5,
+    "activity_slug": "dr-papulosquamous-p21-sortparagraphs",
+    "type": "SortParagraphs",
+    "rationale": "Tests the bedside routine for examining a pale patch, anchored at the clinical examination and Wood's lamp block.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
   },
   {
     "sdl_slug": "sdl-dr-vitiligo-diagnosis-and-treatment-planning-1780419991403",
     "after_block_index": 6,
-    "activity_slug": "dr-papulosquamous-p13-multichoice",
-    "type": "MultiChoice",
-    "rationale": "Tests the mandatory clinical habit of testing sensation on every pale patch to exclude leprosy, after the block that constructs the differential for hypopigmented and depigmented lesions.",
-    "needs_refinement": false
+    "activity_slug": "dr-papulosquamous-p22-imagepair",
+    "type": "ImagePair",
+    "rationale": "Tests matching each pale-patch condition to its Wood's lamp appearance, anchored at the differential diagnosis of hypopigmented and depigmented lesions.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
   },
   {
     "sdl_slug": "sdl-dr-vitiligo-diagnosis-and-treatment-planning-1780419991403",
     "after_block_index": 8,
-    "activity_slug": "dr-papulosquamous-p14-multichoice",
-    "type": "MultiChoice",
-    "rationale": "Tests knowledge of the essential prerequisite for surgical repigmentation after the block that stratifies vitiligo treatment by extent and stability.",
-    "needs_refinement": false
+    "activity_slug": "dr-papulosquamous-p23-dragtext",
+    "type": "DragText",
+    "rationale": "Tests matching vitiligo treatment to extent and stability of disease, anchored at the treatment planning block.",
+    "needs_refinement": false,
+    "rationale_backfilled": false
   }
 ]
