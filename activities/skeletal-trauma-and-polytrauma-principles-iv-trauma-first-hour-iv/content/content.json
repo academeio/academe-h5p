@@ -3,8 +3,8 @@
     "video": {
       "files": [
         {
-          "path": "https://vdo.cbme.in/55936c85-3a79-4d15-9102-47a14e88a0e4/playlist.m3u8",
-          "mime": "application/vnd.apple.mpegurl",
+          "path": "https://cdn.cbme.in/videos/skeletal-trauma-and-polytrauma-principles-iv-trauma-first-hour/v2/video.mp4",
+          "mime": "video/mp4",
           "copyright": {
             "license": "U"
           }
@@ -13,7 +13,7 @@
       "startScreenOptions": {
         "title": "OR1.1-6 | Skeletal Trauma and Polytrauma Principles — Interactive Lecture",
         "hideStartTitle": false,
-        "shortStartDescription": "Interactive lecture with 5 embedded questions for OR1.1-OR1.6."
+        "shortStartDescription": "Interactive lecture with 8 embedded questions for OR1.1-OR1.5."
       },
       "textTracks": {
         "videoTrack": [
@@ -22,31 +22,7 @@
             "kind": "subtitles",
             "srcLang": "en",
             "track": {
-              "path": "https://orthopaedics.cbme.in/cc/videos/skeletal-trauma-and-polytrauma-principles-iv-trauma-first-hour/v1/cc-en.vtt",
-              "mime": "text/vtt",
-              "copyright": {
-                "license": "U"
-              }
-            }
-          },
-          {
-            "label": "Hindi",
-            "kind": "subtitles",
-            "srcLang": "hi",
-            "track": {
-              "path": "https://orthopaedics.cbme.in/cc/videos/skeletal-trauma-and-polytrauma-principles-iv-trauma-first-hour/v1/cc-hi.vtt",
-              "mime": "text/vtt",
-              "copyright": {
-                "license": "U"
-              }
-            }
-          },
-          {
-            "label": "Tamil",
-            "kind": "subtitles",
-            "srcLang": "ta",
-            "track": {
-              "path": "https://orthopaedics.cbme.in/cc/videos/skeletal-trauma-and-polytrauma-principles-iv-trauma-first-hour/v1/cc-ta.vtt",
+              "path": "https://orthopaedics.cbme.in/cc/videos/skeletal-trauma-and-polytrauma-principles-iv-trauma-first-hour/v2/cc-en.vtt",
               "mime": "text/vtt",
               "copyright": {
                 "license": "U"
@@ -61,13 +37,13 @@
       "interactions": [
         {
           "duration": {
-            "from": 245.45,
-            "to": 255.45
+            "from": 242.53341666666662,
+            "to": 252.53341666666662
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Trunkey's trimodal distribution describes three peaks of trauma death. Which pea</p>",
+          "label": "<p>In the START triage system, which single finding is sufficient to classify a pat</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -76,41 +52,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>Trunkey's trimodal distribution describes three peaks of trauma death. Which peak is MOST directly targeted by the ATLS system and emergency room resuscitation?</p>",
+              "question": "<p>In the START triage system, which single finding is sufficient to classify a patient as Red (Immediate)?</p>",
               "answers": [
                 {
-                  "text": "<div>First peak (seconds to minutes after injury)</div>",
+                  "text": "<div>The patient can walk but has a visible long-bone deformity</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>The first peak involves immediately fatal injuries such as aortic rupture or high cervical cord transection — these are rarely survivable regardless of intervention.</div>",
+                    "chosenFeedback": "<div>A patient who can walk is classified Green (minor/walking wounded) regardless of visible injuries. Walking ability is the very first sorting step in START.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Second peak (minutes to hours after injury)</div>",
+                  "text": "<div>The patient has a respiratory rate above thirty per minute</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct! The second peak includes expanding intracranial haematomas, tension pneumothorax, and major haemorrhage — injuries where timely ATLS-guided intervention is most effective.</div>",
+                    "chosenFeedback": "<div>Correct. Any one Red criterion alone is enough: respiratory rate &gt;30, absent radial pulse or capillary refill &gt;2 seconds, inability to follow commands, or breathing only after airway repositioning.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Third peak (days to weeks after injury)</div>",
+                  "text": "<div>The patient has a radial pulse but cannot walk due to pain</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>The third peak, caused by sepsis and multi-organ failure, is addressed by sustained intensive care, not the initial ATLS response.</div>",
+                    "chosenFeedback": "<div>A patient who cannot walk but has a radial pulse, breathes ≤30/min, and follows commands is Yellow (Delayed), not Red. The inability to walk alone does not make a patient Red.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>All three peaks are targeted equally by ATLS</div>",
+                  "text": "<div>The patient is conscious and has a wound longer than five centimetres</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>ATLS specifically targets the second peak, where systematic airway, breathing, and circulation management prevents the largest number of potentially survivable deaths.</div>",
+                    "chosenFeedback": "<div>Wound size is not one of the START criteria. START uses only breathing status, circulation (radial pulse/capillary refill), and mental status (ability to follow commands).</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -119,12 +95,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The second peak (minutes to hours) is where ATLS has its greatest impact. Injuries like tension pneumothorax, haemorrhage, and expanding intracranial haematomas are survivable with rapid, systematic intervention."
+                  "feedback": "Review the START algorithm. It checks three things in order: breathing (rate and whether spontaneous), circulation (radial pulse or capillary refill), and mental status (following commands). Any single abnormality on these checks makes the patient Red."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Well done. ATLS is designed to reduce preventable deaths in the second peak (minutes to hours), where rapid stabilisation of airway, breathing, and circulation saves the most lives."
+                  "feedback": "Exactly right. START uses a strict decision tree: any one of four criteria — respiratory rate >30, absent radial pulse or slow capillary refill, inability to follow commands, or breathing only after airway repositioning — is enough to classify a patient as Red."
                 }
               ],
               "behaviour": {
@@ -151,11 +127,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "84962068-01f7-44f2-ad19-fa471c933365",
+            "subContentId": "58e7d9ef-db78-480a-a648-a4bf30074eba",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "Trunkey's trimodal distribution describe",
+              "title": "In the START triage system, which single",
               "authors": [],
               "changes": []
             }
@@ -171,13 +147,123 @@
         },
         {
           "duration": {
-            "from": 401.42499999999995,
-            "to": 411.42499999999995
+            "from": 338.2231249999999,
+            "to": 348.2231249999999
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>The secondary survey should be started alongside the primary survey to save time</p>",
+          "label": "<p>In the ATLS primary survey, what is the very first priority addressed before sec</p>",
+          "x": 30,
+          "y": 30,
+          "width": 40,
+          "height": 25,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>In the ATLS primary survey, what is the very first priority addressed before securing the airway?</p>",
+              "answers": [
+                {
+                  "text": "<div>Catastrophic external haemorrhage control</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Correct. The modern sequence is C-A-B-C-D-E: catastrophic bleeding is controlled first (direct pressure or tourniquet), because rapid exsanguination from a limb can kill before any airway intervention takes effect.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Breathing assessment by chest auscultation</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Breathing (B) is assessed after the airway (A) is secured, not before it. The sequence addresses threats in the order they kill — airway obstruction kills faster than most breathing problems.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Disability assessment using the Glasgow Coma Scale</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Disability (D) comes after Circulation in the primary survey. It is a quick neurological screen — GCS and pupil check — but it is not the first step.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Exposure and log-roll to examine the back</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Exposure (E) is the final step of the primary survey. The patient is fully undressed and log-rolled only after life-threatening problems in C, A, B, C, and D have been addressed.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "The modern ATLS sequence is C-A-B-C-D-E. The first C stands for catastrophic external haemorrhage, addressed before the airway because rapid external bleeding can kill fastest of all."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Well done. The 'C' for catastrophic haemorrhage was added to the traditional ABCDE sequence because a patient exsanguinating from an external wound can die within minutes — faster than airway obstruction in many cases."
+                }
+              ],
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry"
+              }
+            },
+            "subContentId": "281d1f77-1053-4b86-af30-48fd8e33e804",
+            "metadata": {
+              "contentType": "Multiple Choice",
+              "license": "U",
+              "title": "In the ATLS primary survey, what is the",
+              "authors": [],
+              "changes": []
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "goto": {
+            "type": "timecode",
+            "visualize": false
+          }
+        },
+        {
+          "duration": {
+            "from": 444.5766249999999,
+            "to": 454.5766249999999
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "label": "<p>In hypovolaemic shock, a drop in systolic blood pressure is one of the earliest </p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -186,7 +272,7 @@
           "action": {
             "library": "H5P.TrueFalse 1.8",
             "params": {
-              "question": "<p>The secondary survey should be started alongside the primary survey to save time and avoid missing injuries.</p>",
+              "question": "<p>In hypovolaemic shock, a drop in systolic blood pressure is one of the earliest detectable signs.</p>",
               "correct": "false",
               "behaviour": {
                 "enableRetry": true,
@@ -204,16 +290,16 @@
                 "submitAnswer": "Submit",
                 "showSolutionButton": "Show solution",
                 "tryAgain": "Retry",
-                "wrongAnswerMessage": "This statement is actually false. The secondary survey must wait until the primary survey is complete and the patient is haemodynamically responding. If the patient needs immediate surgery, they go straight to theatre — the secondary survey is deferred entirely.",
-                "correctAnswerMessage": "Correct — this statement is false. The secondary survey only begins after the primary survey is complete and the patient is responding to resuscitation. Starting it too early risks distracting the team from life-saving interventions in A, B, and C.",
+                "wrongAnswerMessage": "This statement is false. The sympathetic nervous system compensates for blood loss by increasing heart rate and constricting blood vessels, which holds systolic blood pressure steady for a surprisingly long time. Tachycardia and narrowed pulse pressure appear much earlier. A young motorcyclist can lose 1.5 litres into a fractured femur while systolic BP barely changes.",
+                "correctAnswerMessage": "Correct — this statement is false. Tachycardia and a narrowing pulse pressure are detectable well before systolic blood pressure drops. Sympathetic compensation (vasoconstriction and increased heart rate) can maintain systolic BP even after 1–1.5 litres of blood loss, especially in young patients. A serum lactate above 2 mmol/L often unmasks this compensated shock.",
                 "scoreBarLabel": "You got :num out of :total points"
               }
             },
-            "subContentId": "2de4d8f4-ea24-40c8-993d-050739b501d9",
+            "subContentId": "5fce10d4-e357-4a54-949f-770a7a82be67",
             "metadata": {
               "contentType": "True/False Question",
               "license": "U",
-              "title": "The secondary survey should be started a",
+              "title": "In hypovolaemic shock, a drop in systoli",
               "authors": [],
               "changes": []
             }
@@ -229,13 +315,13 @@
         },
         {
           "duration": {
-            "from": 572.65,
-            "to": 582.65
+            "from": 567.6739999999999,
+            "to": 577.6739999999999
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A 30-year-old motorcyclist with a closed femoral shaft fracture has a heart rate</p>",
+          "label": "<p>Why is massive crystalloid infusion avoided in modern damage control resuscitati</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -244,41 +330,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A 30-year-old motorcyclist with a closed femoral shaft fracture has a heart rate of 130/min, blood pressure of 85/55 mmHg, and cold peripheries. His initial haemoglobin returns as 13.5 g/dL. Which statement BEST explains this finding?</p>",
+              "question": "<p>Why is massive crystalloid infusion avoided in modern damage control resuscitation of haemorrhagic shock?</p>",
               "answers": [
                 {
-                  "text": "<div>The patient is not significantly bleeding and the shock is likely neurogenic in origin</div>",
+                  "text": "<div>Crystalloid raises blood pressure too rapidly and causes rebleeding at the injury site</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>A closed femoral fracture alone can cause 1–2 litres of hidden blood loss. The tachycardia, hypotension, and cold peripheries strongly indicate haemorrhagic shock, not neurogenic.</div>",
+                    "chosenFeedback": "<div>Permissive hypotension (target systolic 80–90 mmHg) does aim to prevent rebleeding, but the primary reason crystalloid is limited is its effect on the lethal triad, not the blood pressure response alone.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Laboratory error is likely and the test should be repeated before acting</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>A normal haemoglobin is expected in early haemorrhage. Delaying treatment to repeat laboratory tests in a haemodynamically unstable patient could prove fatal.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Haemoglobin remains falsely normal in early haemorrhage because haemodilution takes several hours to develop</div>",
+                  "text": "<div>Crystalloid worsens the lethal triad of coagulopathy, hypothermia, and acidosis</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct! In acute blood loss, whole blood is lost — both red cells and plasma. The haemoglobin concentration stays deceptively normal until interstitial fluid shifts into the vascular space over hours.</div>",
+                    "chosenFeedback": "<div>Correct. Large volumes of cold crystalloid dilute clotting factors (coagulopathy), lower core temperature (hypothermia), and promote tissue acidosis. Each element of this triad reinforces the other two, creating a self-perpetuating cycle that becomes harder to break the longer it runs.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>The haemoglobin is elevated due to haemoconcentration from dehydration</div>",
+                  "text": "<div>Crystalloid cannot carry oxygen to ischaemic tissues</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>While dehydration can raise haemoglobin, the clinical picture of tachycardia, hypotension, and a femoral fracture points to acute haemorrhage, not dehydration.</div>",
+                    "chosenFeedback": "<div>While crystalloid carries no haemoglobin, that alone is not why it is avoided. The danger lies in worsening the lethal triad. The preferred alternative — blood products in a 1:1:1 ratio — both carries oxygen and preserves clotting capacity.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Crystalloid triggers an immune response that increases the risk of sepsis</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Crystalloid does not trigger a clinically significant immune response in this setting. The key concern is the lethal triad of coagulopathy, hypothermia, and acidosis, which crystalloid exacerbates through dilution and cooling.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -287,12 +373,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Haemoglobin stays falsely normal in early haemorrhage because whole blood (cells and plasma) is lost proportionally. Serum lactate and base deficit are more reliable early indicators of significant blood loss."
+                  "feedback": "The main concern with crystalloid is the lethal triad: coagulopathy (diluted clotting factors), hypothermia (cold fluid), and acidosis. These three reinforce each other in a vicious cycle. Damage control resuscitation uses balanced blood products (1:1:1 ratio) and permissive hypotension instead."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Exactly. In early trauma, serum lactate (above 2 mmol/L) and base deficit (worse than −6) are far more reliable markers of occult shock than haemoglobin, which may take hours to fall."
+                  "feedback": "Exactly. Modern resuscitation uses blood products (packed red cells, plasma, platelets in a 1:1:1 ratio) plus tranexamic acid within three hours, while keeping systolic BP at 80–90 mmHg until the bleeding source is controlled."
                 }
               ],
               "behaviour": {
@@ -319,11 +405,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "3f32382e-5dec-4bff-9c8c-e4344267f05d",
+            "subContentId": "e52c83ad-14ee-4297-bb13-eaaec8748d68",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A 30-year-old motorcyclist with a closed",
+              "title": "Why is massive crystalloid infusion avoi",
               "authors": [],
               "changes": []
             }
@@ -339,13 +425,13 @@
         },
         {
           "duration": {
-            "from": 809,
-            "to": 819
+            "from": 705.3044999999998,
+            "to": 715.3044999999998
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A patient presents with an open tibial fracture with a 3 cm wound and moderate c</p>",
+          "label": "<p>What is the definitive treatment for compartment syndrome?</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -354,41 +440,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A patient presents with an open tibial fracture with a 3 cm wound and moderate contamination. Which single intervention is MOST time-critical in initial management?</p>",
+              "question": "<p>What is the definitive treatment for compartment syndrome?</p>",
               "answers": [
                 {
-                  "text": "<div>Surgical debridement within six hours</div>",
+                  "text": "<div>Limb elevation with ice and close observation for six hours</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Debridement is important but is performed once the patient is stable. It does not carry the same minute-to-minute urgency as antibiotic administration.</div>",
+                    "chosenFeedback": "<div>There is no safe six-hour observation period. Irreversible muscle damage can develop within hours, and the exact onset is unpredictable. Elevation alone cannot reverse rising compartment pressure.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Obtaining a CT scan to plan the surgical fixation strategy</div>",
+                  "text": "<div>Intravenous mannitol to reduce intra-compartmental oedema</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>CT planning is part of definitive management, not the emergency phase. Plain radiographs suffice initially and should not delay more urgent interventions.</div>",
+                    "chosenFeedback": "<div>Mannitol is an osmotic diuretic used for raised intracranial pressure, not compartment syndrome. It does not lower pressure within a closed osteofascial compartment.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Administering intravenous antibiotics within one hour of injury</div>",
+                  "text": "<div>Emergency fasciotomy</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct! Every hour of antibiotic delay raises infection risk. Antibiotics within one hour are more time-critical than even surgical debridement for open fractures.</div>",
+                    "chosenFeedback": "<div>Correct. Surgically opening the affected compartment is the only way to relieve the rising pressure and restore perfusion to the trapped muscle and nerves. Once compartment syndrome is diagnosed, this is done as an emergency.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Immediate wound exploration to assess the fracture pattern</div>",
+                  "text": "<div>Application of a compressive bandage and splinting</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>The wound should be photographed once and covered with saline-soaked gauze — not repeatedly explored. Repeated exposure increases contamination and infection risk.</div>",
+                    "chosenFeedback": "<div>A compressive bandage would worsen compartment syndrome by adding external pressure. In fact, any circumferential dressing or cast should be split open immediately if compartment syndrome is suspected.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -397,12 +483,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Intravenous antibiotics within one hour is the single most time-critical intervention for open fractures. The Gustilo-Anderson grade then guides the extent of subsequent debridement and definitive fixation planning."
+                  "feedback": "Emergency fasciotomy — surgically opening the compartment — is the only definitive treatment. Waiting, elevating, or applying compression will not relieve pressure within a closed osteofascial compartment and risks irreversible muscle death."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Well done. The initial management sequence is: photograph the wound once, cover with saline gauze, administer IV antibiotics within one hour, splint the limb, and plan debridement when the patient is stable."
+                  "feedback": "Right. Emergency fasciotomy is the only definitive treatment. Remember: pain out of proportion to the injury and pain on passive stretch are early warnings — do not wait for loss of pulses, as that is a late and ominous sign."
                 }
               ],
               "behaviour": {
@@ -429,11 +515,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "ac42e455-64f6-4741-b985-d252097c046b",
+            "subContentId": "40f6e23e-c9e1-4d3f-8975-1d066848ca4a",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A patient presents with an open tibial f",
+              "title": "What is the definitive treatment for com",
               "authors": [],
               "changes": []
             }
@@ -449,13 +535,13 @@
         },
         {
           "duration": {
-            "from": 989.8000000000001,
-            "to": 999.8000000000001
+            "from": 855.6768749999998,
+            "to": 865.6768749999998
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A junior resident prepares to reduce an anterior shoulder dislocation. After obt</p>",
+          "label": "<p>In a patient with crush injury and suspected rhabdomyolysis, which complication </p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -464,41 +550,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A junior resident prepares to reduce an anterior shoulder dislocation. After obtaining consent and providing adequate sedation, what must be done IMMEDIATELY before attempting the reduction manoeuvre?</p>",
+              "question": "<p>In a patient with crush injury and suspected rhabdomyolysis, which complication can cause death most rapidly?</p>",
               "answers": [
                 {
-                  "text": "<div>Obtaining a post-reduction radiograph</div>",
+                  "text": "<div>Acute kidney injury from myoglobin precipitating in renal tubules</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>A post-reduction radiograph confirms successful reduction AFTER the manoeuvre — it is a post-procedure step, not a pre-procedure one.</div>",
+                    "chosenFeedback": "<div>Myoglobin-induced acute kidney injury is a serious complication, but it develops over hours to days. It is managed with aggressive IV fluids targeting urine output &gt;200 mL/hour when CK exceeds 5,000 U/L.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Applying a shoulder immobiliser for temporary stabilisation</div>",
+                  "text": "<div>Wound infection progressing to sepsis</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Immobilisation is part of post-reduction care to prevent re-dislocation. It is not part of the pre-reduction sequence.</div>",
+                    "chosenFeedback": "<div>Infection is a concern in open injuries, but it takes days to develop into sepsis. The immediate life-threat from rhabdomyolysis is metabolic, not infective.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Requesting a senior orthopaedic surgeon to be present</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>While seeking senior guidance is prudent in complex cases, the universal sequence specifies a clinical assessment step — not a consultation — immediately before reduction.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Assessing the neurovascular status of the affected limb</div>",
+                  "text": "<div>Hyperkalaemia causing fatal cardiac arrhythmias</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct! Checking pulses, sensation, and motor function before reduction documents any pre-existing nerve or vessel injury and provides a baseline for post-reduction comparison.</div>",
+                    "chosenFeedback": "<div>Correct. Massive muscle breakdown releases potassium directly into the bloodstream. Dangerously high potassium can trigger fatal cardiac arrhythmias within minutes, making it the fastest-killing complication. This is why an ECG should be checked immediately when rhabdomyolysis is suspected.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Fat embolism syndrome causing respiratory failure</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Fat embolism syndrome classically follows long-bone fractures and presents 24–72 hours after injury with respiratory distress, petechiae, and confusion. It is not the acute threat from crush-related rhabdomyolysis.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -507,12 +593,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The universal reduction sequence requires assessing neurovascular status BEFORE and AFTER reduction. This documents pre-existing injuries and immediately detects any new damage caused by the manoeuvre."
+                  "feedback": "The fastest killer in rhabdomyolysis is hyperkalaemia — not kidney failure. Massive potassium release from destroyed muscle can cause fatal arrhythmias within minutes. Always check the ECG promptly."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Exactly. The universal sequence — consent, analgesia, neurovascular check, reduce, recheck neurovascular status, confirm with X-ray — must never be abbreviated, even under time pressure."
+                  "feedback": "Exactly. Hyperkalaemia from muscle breakdown can trigger lethal cardiac arrhythmias within minutes. Always check an ECG early when rhabdomyolysis is suspected, and monitor serum potassium closely."
                 }
               ],
               "behaviour": {
@@ -539,11 +625,231 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "e7c1d874-f014-4157-ad60-0846e00b145b",
+            "subContentId": "8b5ee1ec-fe23-4b4a-b813-308e12620852",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A junior resident prepares to reduce an",
+              "title": "In a patient with crush injury and suspe",
+              "authors": [],
+              "changes": []
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "goto": {
+            "type": "timecode",
+            "visualize": false
+          }
+        },
+        {
+          "duration": {
+            "from": 972.7940416666664,
+            "to": 982.7940416666664
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "label": "<p>Which structure is most at risk following a knee dislocation, making it a potent</p>",
+          "x": 30,
+          "y": 30,
+          "width": 40,
+          "height": 25,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>Which structure is most at risk following a knee dislocation, making it a potentially limb-threatening injury?</p>",
+              "answers": [
+                {
+                  "text": "<div>Axillary nerve</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>The axillary nerve is at risk in anterior shoulder dislocation, where it wraps around the surgical neck of the humerus. It is tested by checking sensation over the regimental badge area.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Common peroneal nerve</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>The common peroneal nerve is at risk with proximal fibula fractures. While nerve injury can occur with knee dislocation, the critical structure that makes it limb-threatening is vascular, not neural.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Popliteal artery</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Correct. The popliteal artery runs directly behind the knee joint and is injured in up to 40% of knee dislocations. Loss of arterial flow to the leg makes this a true vascular emergency requiring urgent assessment.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Sciatic nerve</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>The sciatic nerve is the at-risk structure in posterior hip dislocation, particularly its common peroneal branch. It is tested by checking foot dorsiflexion.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "Each dislocated joint has its own at-risk structure. For the knee, it is the popliteal artery (injured in up to 40% of dislocations). The four key pairings are: shoulder → axillary nerve, hip → sciatic nerve, knee → popliteal artery, finger → digital nerves."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Right. Knee dislocation threatens the popliteal artery in up to 40% of cases. Remember the four key pairings: shoulder → axillary nerve, hip → sciatic nerve, knee → popliteal artery, finger → digital nerves."
+                }
+              ],
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry"
+              }
+            },
+            "subContentId": "90157126-e7f1-4382-a94c-df566448382c",
+            "metadata": {
+              "contentType": "Multiple Choice",
+              "license": "U",
+              "title": "Which structure is most at risk followin",
+              "authors": [],
+              "changes": []
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "goto": {
+            "type": "timecode",
+            "visualize": false
+          }
+        },
+        {
+          "duration": {
+            "from": 1103.9250416666666,
+            "to": 1113.9250416666666
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "label": "<p>Which step must be completed and documented before any attempt at closed reducti</p>",
+          "x": 30,
+          "y": 30,
+          "width": 40,
+          "height": 25,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>Which step must be completed and documented before any attempt at closed reduction of a dislocated joint?</p>",
+              "answers": [
+                {
+                  "text": "<div>Administration of prophylactic intravenous antibiotics</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Prophylactic antibiotics within one hour are critical for open fractures, but they are not a required pre-reduction step for a closed dislocation without an open wound.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Pre-reduction neurovascular examination</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Correct. Checking and recording pulses, sensation, and motor function before reduction establishes a baseline. This is both a clinical standard — so you can detect any new deficit caused by the reduction — and a medicolegal requirement.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Obtaining a CT scan to assess for associated fractures</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Imaging may be done, but a CT scan is not required before reduction. In fact, delaying reduction for advanced imaging can worsen outcomes, especially for hip dislocations where the six-hour avascular necrosis window applies.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Applying a temporary splint to immobilise the joint</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Immobilisation is done after reduction, not before. Pre-reduction, the priority is the neurovascular exam, then providing adequate analgesia and muscle relaxation to allow a safe reduction attempt.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "Before any reduction attempt, you must perform and document a neurovascular examination (pulses, sensation, motor function). This baseline lets you detect any new deficit after reduction and is a medicolegal standard of care."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Exactly. The reduction sequence is: consent → pre-reduction neurovascular exam (documented) → adequate analgesia/relaxation → reduction technique → post-reduction neurovascular exam → confirmatory X-ray → immobilisation."
+                }
+              ],
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry"
+              }
+            },
+            "subContentId": "cd392487-9976-400d-903e-da7283d298c2",
+            "metadata": {
+              "contentType": "Multiple Choice",
+              "license": "U",
+              "title": "Which step must be completed and documen",
               "authors": [],
               "changes": []
             }
@@ -565,48 +871,44 @@
         },
         {
           "time": 4,
-          "label": "At eleven PM, a call comes in to the district hospital."
+          "label": "It is eleven p.m."
         },
         {
-          "time": 139,
-          "label": "Pre-hospital trauma care covers everything done for a pat…"
+          "time": 84,
+          "label": "When resources run out, the rules of medicine change."
         },
         {
-          "time": 246,
-          "label": "The ATLS system, developed by the American College of Sur…"
+          "time": 243,
+          "label": "In trauma care, we don't check a patient alphabetically."
         },
         {
-          "time": 328,
-          "label": "The secondary survey only begins once the primary survey…"
+          "time": 339,
+          "label": "A motorcyclist comes in with an obviously deformed femur."
         },
         {
-          "time": 402,
-          "label": "Orthopaedic injuries rarely threaten the airway or breath…"
+          "time": 445,
+          "label": "Managing haemorrhagic shock in trauma means doing two thi…"
         },
         {
-          "time": 466,
-          "label": "When a trauma patient is in shock, every investigation yo…"
+          "time": 568,
+          "label": "Picture a tense, shiny leg after a tibial fracture."
         },
         {
-          "time": 573,
-          "label": "Soft tissue injuries in orthopaedic trauma range widely i…"
+          "time": 706,
+          "label": "A fractured bone counting as \"open\" isn't about size."
         },
         {
-          "time": 736,
-          "label": "An open fracture, also called a compound fracture, is one…"
+          "time": 856,
+          "label": "Picture a footballer on the pitch: the shoulder contour s…"
         },
         {
-          "time": 810,
-          "label": "Shoulder dislocation is the most common major joint dislo…"
-        },
-        {
-          "time": 890,
-          "label": "Before we get into technique, remember the sequence that…"
+          "time": 973,
+          "label": "Reducing a dislocated joint follows the same sequence, wh…"
         }
       ],
       "endscreens": [
         {
-          "time": 1016,
+          "time": 1165,
           "label": "End"
         }
       ]
@@ -618,7 +920,7 @@
           "intro": "Course summary",
           "summaries": [
             {
-              "subContentId": "65f7662a-ba57-41db-b1cf-652ebd4da624",
+              "subContentId": "30f6953d-942e-4c83-9785-116f17c9c8df",
               "tip": "",
               "summary": [
                 "Review the video interactions to check your understanding."
@@ -641,7 +943,7 @@
           "tipButtonLabel": "Show tip",
           "scoreLabel": "False statements:"
         },
-        "subContentId": "2c55f4c0-c2f5-4a51-ba99-ee5fc82fd248",
+        "subContentId": "f946d068-b8a4-4554-aaa9-524c9dfd8526",
         "metadata": {
           "contentType": "Summary",
           "license": "U",

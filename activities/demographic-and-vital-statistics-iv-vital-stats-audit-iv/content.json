@@ -3,8 +3,8 @@
     "video": {
       "files": [
         {
-          "path": "https://vdo.cbme.in/99fca91f-b4c4-4946-8b25-0e9e7702800b/playlist.m3u8",
-          "mime": "application/vnd.apple.mpegurl",
+          "path": "https://cdn.cbme.in/videos/demographic-and-vital-statistics-iv-vital-stats-audit/v2/video.mp4",
+          "mime": "video/mp4",
           "copyright": {
             "license": "U"
           }
@@ -13,7 +13,7 @@
       "startScreenOptions": {
         "title": "OG1.1-5 | Demographic and Vital Statistics — Interactive Lecture",
         "hideStartTitle": false,
-        "shortStartDescription": "Interactive lecture with 4 embedded questions for OG1.1-OG1.5."
+        "shortStartDescription": "Interactive lecture with 6 embedded questions for OG1.1-OG1.5."
       },
       "textTracks": {
         "videoTrack": [
@@ -22,31 +22,7 @@
             "kind": "subtitles",
             "srcLang": "en",
             "track": {
-              "path": "https://obstetrics-and-gynaecology.cbme.in/cc/videos/demographic-and-vital-statistics-iv-vital-stats-audit/v1/cc-en.vtt",
-              "mime": "text/vtt",
-              "copyright": {
-                "license": "U"
-              }
-            }
-          },
-          {
-            "label": "Hindi",
-            "kind": "subtitles",
-            "srcLang": "hi",
-            "track": {
-              "path": "https://obstetrics-and-gynaecology.cbme.in/cc/videos/demographic-and-vital-statistics-iv-vital-stats-audit/v1/cc-hi.vtt",
-              "mime": "text/vtt",
-              "copyright": {
-                "license": "U"
-              }
-            }
-          },
-          {
-            "label": "Tamil",
-            "kind": "subtitles",
-            "srcLang": "ta",
-            "track": {
-              "path": "https://obstetrics-and-gynaecology.cbme.in/cc/videos/demographic-and-vital-statistics-iv-vital-stats-audit/v1/cc-ta.vtt",
+              "path": "https://obstetrics-and-gynaecology.cbme.in/cc/videos/demographic-and-vital-statistics-iv-vital-stats-audit/v2/cc-en.vtt",
               "mime": "text/vtt",
               "copyright": {
                 "license": "U"
@@ -61,13 +37,123 @@
       "interactions": [
         {
           "duration": {
-            "from": 297.7385416666666,
-            "to": 307.7385416666666
+            "from": 248.58379166666666,
+            "to": 258.5837916666667
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A woman who dies from injuries sustained in a road traffic accident at 36 weeks </p>",
+          "label": "<p>The maternal mortality ratio (MMR) uses which of the following as its denominato</p>",
+          "x": 30,
+          "y": 30,
+          "width": 40,
+          "height": 25,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>The maternal mortality ratio (MMR) uses which of the following as its denominator?</p>",
+              "answers": [
+                {
+                  "text": "<div>Mid-year total population</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>The mid-year total population is used for the crude death rate. The MMR specifically uses live births, expressed per 100,000.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Live births</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Correct. The MMR divides the number of maternal deaths by live births and multiplies by 100,000. India's MMR for 2018–2020 was 97 per 100,000 live births.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Total births including stillbirths</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Total births including stillbirths is the denominator for the perinatal mortality rate, not the MMR. Mixing up these denominators is one of the three common errors highlighted in this topic.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Women of reproductive age (15–49 years)</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Women aged 15–49 is the denominator for the maternal mortality rate, which is a different measure from the maternal mortality ratio. The ratio uses live births.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "The MMR uses live births as its denominator, expressed per 100,000. Women of reproductive age gives the maternal mortality rate instead, and total births including stillbirths gives the perinatal mortality rate."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Well done. MMR = (maternal deaths ÷ live births) × 100,000. Keeping the denominator straight is essential — using the wrong one changes the measure entirely."
+                }
+              ],
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry"
+              }
+            },
+            "subContentId": "e833786e-d98a-4b3b-85f0-b27bfe74aec3",
+            "metadata": {
+              "contentType": "Multiple Choice",
+              "license": "U",
+              "title": "The maternal mortality ratio (MMR) uses",
+              "authors": [],
+              "changes": []
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "goto": {
+            "type": "timecode",
+            "visualize": false
+          }
+        },
+        {
+          "duration": {
+            "from": 366.21508333333327,
+            "to": 376.21508333333327
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "label": "<p>Admission to the intensive care unit is required to classify a case as a materna</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -76,7 +162,7 @@
           "action": {
             "library": "H5P.TrueFalse 1.8",
             "params": {
-              "question": "<p>A woman who dies from injuries sustained in a road traffic accident at 36 weeks of pregnancy is classified as a maternal death.</p>",
+              "question": "<p>Admission to the intensive care unit is required to classify a case as a maternal near-miss under the WHO criteria.</p>",
               "correct": "false",
               "behaviour": {
                 "enableRetry": true,
@@ -94,16 +180,16 @@
                 "submitAnswer": "Submit",
                 "showSolutionButton": "Show solution",
                 "tryAgain": "Retry",
-                "wrongAnswerMessage": "Incorrect. The WHO definition requires the cause of death to be related to or aggravated by the pregnancy or its management. Deaths from accidental or incidental causes — such as a road traffic accident — are explicitly excluded. They do not enter either the direct or indirect obstetric death category.",
-                "correctAnswerMessage": "Correct. The WHO definition specifies that a maternal death must be caused by or related to the pregnancy or its management. Accidental or incidental causes such as road traffic injuries are explicitly excluded, even if the woman was pregnant at the time of death.",
+                "wrongAnswerMessage": "ICU admission is not required. The WHO defines a near-miss by organ dysfunction markers (cardiac, respiratory, renal, hepatic, neurological, uterine, or coagulation) or by receipt of specific life-saving interventions — not by where the patient is admitted.",
+                "correctAnswerMessage": "Correct — ICU admission is not part of the WHO near-miss criteria. A woman qualifies by meeting specific markers of organ dysfunction or by receiving one of six defined life-saving interventions, such as hysterectomy for haemorrhage or transfusion of five or more units of red cells.",
                 "scoreBarLabel": "You got :num out of :total points"
               }
             },
-            "subContentId": "a019e9ad-b67c-44ec-aae3-e79a32dd900d",
+            "subContentId": "35df1429-c03f-4a86-9c28-b25ee9c852d5",
             "metadata": {
               "contentType": "True/False Question",
               "license": "U",
-              "title": "A woman who dies from injuries sustained",
+              "title": "Admission to the intensive care unit is",
               "authors": [],
               "changes": []
             }
@@ -119,13 +205,13 @@
         },
         {
           "duration": {
-            "from": 455.6799166666666,
-            "to": 465.6799166666666
+            "from": 480.6198749999999,
+            "to": 490.6198749999999
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A pregnant woman develops severe postpartum haemorrhage in a remote village. Her</p>",
+          "label": "<p>A baby born at 30 weeks of gestation with no heartbeat and no skin changes is cl</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -134,41 +220,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A pregnant woman develops severe postpartum haemorrhage in a remote village. Her family recognises the danger and calls an ambulance immediately, but it takes three hours to arrive due to poor roads. She reaches the district hospital alive but dies because no blood is available for transfusion. Which delays from the Thaddeus-Maine model contributed to this death?</p>",
+              "question": "<p>A baby born at 30 weeks of gestation with no heartbeat and no skin changes is classified as:</p>",
               "answers": [
                 {
-                  "text": "<div>Delay I only — the family failed to recognise the danger signs in time</div>",
+                  "text": "<div>Spontaneous abortion</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>The scenario states the family recognised the danger and called an ambulance immediately. There was no delay in deciding to seek care (Delay I).</div>",
+                    "chosenFeedback": "<div>Abortion is defined as pregnancy loss before 20 weeks or below 500 grams. At 30 weeks, this baby is well beyond the abortion threshold and meets the stillbirth definition (≥28 completed weeks).</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Delay II only — the ambulance took three hours due to poor roads</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>While Delay II (reaching a facility) was present due to geographic isolation, the absence of blood at the hospital is a separate failure — Delay III (receiving adequate care at the facility).</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Delays II and III — delayed transport to the facility and inadequate care on arrival</div>",
+                  "text": "<div>Fresh stillbirth</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. The three-hour journey represents Delay II (reaching a facility), caused by geographic isolation and poor roads. The lack of blood for transfusion represents Delay III (receiving adequate care at the facility). Most Indian maternal deaths involve more than one delay simultaneously.</div>",
+                    "chosenFeedback": "<div>Correct. At 30 weeks (≥28 completed weeks), a baby born with no signs of life is a stillbirth. The absence of skin breakdown indicates death occurred shortly before or during labour — this is a fresh stillbirth.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Delays I, II, and III — all three delays contributed to this death</div>",
+                  "text": "<div>Macerated stillbirth</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Delay I is a delay in deciding to seek care, often due to failure to recognise danger signs or financial barriers. Here the family acted immediately — no Delay I occurred. Only Delays II (transport) and III (facility care) contributed.</div>",
+                    "chosenFeedback": "<div>A macerated stillbirth shows skin breakdown — peeling and discolouration — indicating the baby died well before delivery. No skin changes points to a fresh stillbirth instead.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Early neonatal death</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>An early neonatal death applies to a baby born alive who dies within the first 7 days. This baby showed no heartbeat at birth, so it is classified as a stillbirth, not a neonatal death.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -177,12 +263,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Review the three delays model: Delay I = deciding to seek care, Delay II = reaching a facility, Delay III = receiving adequate care at the facility. In this case the family acted promptly (no Delay I), but the ambulance took hours (Delay II) and the hospital lacked blood (Delay III)."
+                  "feedback": "At ≥28 weeks with no signs of life at birth, this is a stillbirth. The absence of skin breakdown (no peeling or discolouration) makes it a fresh stillbirth, pointing to death during or just before labour."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Well done. Identifying which specific delays apply is the first step in a structured maternal death review, guiding targeted interventions at the community, transport, or facility level."
+                  "feedback": "Well done. A fresh stillbirth means no skin changes — the baby likely died during or just before labour, which directs the perinatal audit toward intrapartum care."
                 }
               ],
               "behaviour": {
@@ -209,11 +295,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "06973cc7-f44f-4862-b02c-39f4f9f48a02",
+            "subContentId": "1861226f-d7d9-4826-b8e4-25aef0bc7da1",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A pregnant woman develops severe postpar",
+              "title": "A baby born at 30 weeks of gestation wit",
               "authors": [],
               "changes": []
             }
@@ -229,13 +315,13 @@
         },
         {
           "duration": {
-            "from": 653.6114583333332,
-            "to": 663.6114583333332
+            "from": 697.5032083333333,
+            "to": 707.5032083333333
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>You are setting up a caesarean section audit at your district hospital using the</p>",
+          "label": "<p>A woman with postpartum haemorrhage reaches a district hospital, but there is no</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -244,41 +330,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>You are setting up a caesarean section audit at your district hospital using the Robson classification. A colleague suggests recording only the mode of delivery and maternal age for each patient. What essential obstetric information would this approach fail to capture?</p>",
+              "question": "<p>A woman with postpartum haemorrhage reaches a district hospital, but there is no blood available for transfusion. This scenario illustrates which delay in the Thaddeus and Maine model?</p>",
               "answers": [
                 {
-                  "text": "<div>Blood group, Rh status, and maternal haemoglobin level</div>",
+                  "text": "<div>First delay — deciding to seek care</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>These are important clinical parameters, but they are not among the six characteristics used in the Robson classification. The system uses purely obstetric variables to sort patients into its ten mutually exclusive groups.</div>",
+                    "chosenFeedback": "<div>The first delay involves recognising danger signs and deciding to go to a facility. Here, the woman has already arrived — the failure is in what the facility can provide.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Fetal presentation, onset of labour, and previous caesarean section history</div>",
+                  "text": "<div>Second delay — reaching the health facility</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>The second delay covers barriers to reaching care — poor roads, distance, or lack of transport. This woman has already reached the hospital; the problem lies in the care available after arrival.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Third delay — receiving adequate care at the facility</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. The Robson system classifies every delivery using six obstetric characteristics: parity, previous caesarean section, fetal presentation, onset of labour (spontaneous, induced, or pre-labour caesarean), gestational age, and number of fetuses. Neither mode of delivery nor maternal age is a classification variable.</div>",
+                    "chosenFeedback": "<div>Correct. The third delay occurs when a woman arrives at a facility but adequate treatment is unavailable — due to missing supplies like blood, staff shortages, or insufficient skills.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Neonatal birth weight, Apgar scores, and NICU admission status</div>",
+                  "text": "<div>This scenario falls outside the three delays framework</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>These are neonatal outcome measures, not classification inputs. The Robson system classifies patients prospectively using maternal and obstetric characteristics known before or at the time of delivery.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Surgeon's experience level, duration of surgery, and anaesthesia type</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>These are operative details, not Robson classification variables. The system groups patients by obstetric profile — parity, previous caesarean, presentation, labour onset, gestational age, and fetal number — not by surgical factors.</div>",
+                    "chosenFeedback": "<div>In-facility failures are central to the model. The third delay specifically addresses inadequate care after arrival — and in India, most maternal deaths involve more than one delay simultaneously.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -287,12 +373,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The Robson Ten-Group Classification uses six obstetric characteristics: parity, previous caesarean section, fetal presentation, onset of labour, gestational age, and number of fetuses. Maternal age and mode of delivery are not classification parameters."
+                  "feedback": "This is the third delay — the woman reached the facility, but adequate care (blood for transfusion) was unavailable. The three delays model classifies this as a failure in receiving care after arrival."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Exactly. Accurate Robson classification depends on prospective recording of all six obstetric parameters at the time of delivery — a clinical responsibility, not an administrative one."
+                  "feedback": "Well done. Lack of blood at the facility is a classic third-delay problem. Each delay maps to a different point in the care-seeking pathway and requires a different intervention."
                 }
               ],
               "behaviour": {
@@ -319,11 +405,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "983bccf2-4295-41fb-9b29-3004e1d4dfb3",
+            "subContentId": "3ef1ffc7-c162-4119-9d39-1825a4430184",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "You are setting up a caesarean section a",
+              "title": "A woman with postpartum haemorrhage reac",
               "authors": [],
               "changes": []
             }
@@ -339,13 +425,13 @@
         },
         {
           "duration": {
-            "from": 880.1585416666666,
-            "to": 890.1585416666666
+            "from": 894.098625,
+            "to": 904.098625
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A pregnant woman delivers at a government hospital and receives a direct cash pa</p>",
+          "label": "<p>In the Robson Ten-Group Classification, which group is the single largest contri</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -354,41 +440,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A pregnant woman delivers at a government hospital and receives a direct cash payment afterwards. Her ASHA worker also receives a separate incentive for facilitating the institutional delivery. Under which national programme were these cash transfers made?</p>",
+              "question": "<p>In the Robson Ten-Group Classification, which group is the single largest contributor to India's overall caesarean section rate?</p>",
               "answers": [
                 {
-                  "text": "<div>Janani Shishu Suraksha Karyakram (JSSK) — which provides free delivery and newborn care services</div>",
+                  "text": "<div>Group 1 — nulliparous, term, cephalic, spontaneous labour</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>JSSK (2011) removes costs by making delivery, drugs, diagnostics, blood transfusions, meals, and transport entirely free. It does not provide cash payments — it eliminates out-of-pocket expenditure.</div>",
+                    "chosenFeedback": "<div>Group 1 is large in number but generally has a lower caesarean rate. While it contributes to the overall figure, it is not the primary driver of India's rising CS rate.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Janani Suraksha Yojana (JSY) — which provides conditional cash transfers for institutional delivery</div>",
+                  "text": "<div>Group 5 — previous caesarean, term, cephalic, singleton</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. JSY, launched in 2005 under the National Rural Health Mission, is a conditional cash transfer scheme. Both the mother and the ASHA worker receive cash incentives for institutional delivery. This scheme is credited with raising India's institutional delivery rate from around 40% in 2005 to over 80% by the mid-2010s.</div>",
+                    "chosenFeedback": "<div>Correct. Group 5 drives India's caesarean rate more than any other group, largely because trial of labour after caesarean (TOLAC) remains underused in most facilities.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Surakshit Matritva Aashwasan (SUMAN) — which guarantees respectful maternity care</div>",
+                  "text": "<div>Group 2 — nulliparous, term, cephalic, induced or pre-labour CS</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>SUMAN (2019) guarantees respectful, dignified, free care with specific entitlements such as four antenatal visits, a skilled birth attendant, and 48-hour postnatal care. It is a rights and quality guarantee built on top of JSSK's free services, not a cash transfer programme.</div>",
+                    "chosenFeedback": "<div>Group 2 has a significant CS rate, but its overall contribution is smaller than Group 5, where nearly every patient undergoes a repeat caesarean by default.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Anaemia Mukt Bharat (AMB) — which provides iron and folic acid supplementation</div>",
+                  "text": "<div>Group 10 — all preterm singleton cephalic pregnancies</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>AMB (2018) is a national strategy to reduce anaemia using a 6×6×6 framework — six beneficiary groups, six interventions, and six institutional mechanisms. It provides supplementation and deworming, not cash transfers.</div>",
+                    "chosenFeedback": "<div>Group 10 is a relatively small group numerically and does not drive the overall caesarean rate in the way Group 5 does.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -397,12 +483,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Remember the core mechanism of each programme: JSY (2005) = cash transfer for institutional delivery, JSSK (2011) = free services including delivery, drugs, blood, and transport, AMB (2018) = anaemia reduction through the 6×6×6 framework, SUMAN (2019) = rights guarantee for respectful, free care."
+                  "feedback": "Group 5 (previous caesarean) is the largest contributor. Most women with a prior CS receive a repeat CS by default, and increasing the uptake of trial of labour after caesarean is the key intervention."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Well identified. JSY is India's cash incentive scheme; JSSK removes costs; SUMAN guarantees rights and quality. Knowing which programme applies to which entitlement is part of your clinical responsibility."
+                  "feedback": "Well done. Addressing Group 5 — by offering TOLAC to eligible women — is the single most effective lever for reducing a facility's caesarean rate."
                 }
               ],
               "behaviour": {
@@ -429,11 +515,121 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "0bee4cdd-1b08-4ffd-8dbe-aedc53ad17f9",
+            "subContentId": "1a61f11c-7820-41cf-9eaf-a8bd06c38dbf",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A pregnant woman delivers at a governmen",
+              "title": "In the Robson Ten-Group Classification,",
+              "authors": [],
+              "changes": []
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "goto": {
+            "type": "timecode",
+            "visualize": false
+          }
+        },
+        {
+          "duration": {
+            "from": 996.6190833333333,
+            "to": 1006.6190833333333
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "label": "<p>Which programme entitles pregnant women to completely free delivery — including </p>",
+          "x": 30,
+          "y": 30,
+          "width": 40,
+          "height": 25,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>Which programme entitles pregnant women to completely free delivery — including caesarean section — along with free drugs, diagnostics, diet, blood, and transport at government facilities?</p>",
+              "answers": [
+                {
+                  "text": "<div>Janani Suraksha Yojana</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>JSY (2005) provides a cash incentive for institutional delivery but does not itself cover the costs of care. JSSK was launched in 2011 to remove those costs entirely.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Anaemia Mukt Bharat</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Anaemia Mukt Bharat focuses on preventing and treating anaemia through iron supplementation, deworming, and dietary improvement — it does not cover delivery-related costs.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Janani Shishu Suraksha Karyakram</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Correct. JSSK (2011) removes all costs from institutional delivery — covering the procedure itself, drugs, diagnostics, diet during the stay, blood, and transport both ways.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>SUMAN</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>SUMAN focuses on respectful, dignified maternity care with a grievance mechanism. While it guarantees zero denial of services, the specific free-entitlement package for delivery was established under JSSK.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "The Janani Shishu Suraksha Karyakram (JSSK), launched in 2011, removes all costs from institutional delivery. JSY provides cash to encourage facility delivery; JSSK removes the cost barriers directly."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Well done. JSSK goes beyond JSY's cash incentive by making the entire delivery experience — including caesarean section — cost-free for the mother."
+                }
+              ],
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry"
+              }
+            },
+            "subContentId": "8cf168d7-6bda-4075-9bc3-8dcacac5de46",
+            "metadata": {
+              "contentType": "Multiple Choice",
+              "license": "U",
+              "title": "Which programme entitles pregnant women",
               "authors": [],
               "changes": []
             }
@@ -458,45 +654,45 @@
           "label": "It is two AM."
         },
         {
-          "time": 122,
-          "label": "A maternal death, according to the World Health Organizat…"
+          "time": 74,
+          "label": "Vital statistics in obstetrics serve three purposes."
         },
         {
-          "time": 220,
-          "label": "Maternal morbidity means any condition or complication du…"
+          "time": 249,
+          "label": "Maternal morbidity covers any condition linked to pregnan…"
         },
         {
-          "time": 298,
-          "label": "A stillbirth is the birth of a baby who shows no signs of…"
+          "time": 367,
+          "label": "Let's begin with the time window that defines this whole…"
         },
         {
-          "time": 374,
-          "label": "Understanding why maternal deaths happen starts with the…"
+          "time": 481,
+          "label": "In the Indian lesson framework, abortion is defined as pr…"
         },
         {
-          "time": 456,
-          "label": "Imagine you're the medical officer in charge of the obste…"
+          "time": 601,
+          "label": "Let's think about how maternal deaths actually happen, no…"
         },
         {
-          "time": 555,
-          "label": "The Robson Ten-Group Classification System was first publ…"
+          "time": 698,
+          "label": "You are the medical officer in charge of the obstetrics w…"
         },
         {
-          "time": 654,
-          "label": "Janani Suraksha Yojana, or J S Y, was launched in April 2…"
+          "time": 774,
+          "label": "Let's see where every patient fits in a birth record and…"
         },
         {
-          "time": 764,
-          "label": "Anaemia Mukt Bharat, launched in 2018 under the National…"
+          "time": 895,
+          "label": "Two schemes support mothers around childbirth, and one la…"
         },
         {
-          "time": 881,
-          "label": "For a practising obstetrician, everything in this module…"
+          "time": 997,
+          "label": "Anaemia Mukt Bharat and SUMAN work together to close two…"
         }
       ],
       "endscreens": [
         {
-          "time": 1036,
+          "time": 1199,
           "label": "End"
         }
       ]
@@ -508,7 +704,7 @@
           "intro": "Course summary",
           "summaries": [
             {
-              "subContentId": "41378c79-ff63-45c4-88ff-3dae2a26c3f1",
+              "subContentId": "62e44207-cf4c-4bdb-9b8f-f4dcc58922e4",
               "tip": "",
               "summary": [
                 "Review the video interactions to check your understanding."
@@ -531,7 +727,7 @@
           "tipButtonLabel": "Show tip",
           "scoreLabel": "False statements:"
         },
-        "subContentId": "b888092e-25a8-4dcb-8e74-8e90bd87e5a5",
+        "subContentId": "da3d1b06-c4a0-4ca5-aed9-68701114af17",
         "metadata": {
           "contentType": "Summary",
           "license": "U",

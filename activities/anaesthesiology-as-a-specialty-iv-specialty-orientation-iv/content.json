@@ -3,8 +3,8 @@
     "video": {
       "files": [
         {
-          "path": "https://vdo.cbme.in/67d14cb0-793c-434b-ae6a-9a03a307a828/playlist.m3u8",
-          "mime": "application/vnd.apple.mpegurl",
+          "path": "https://cdn.cbme.in/videos/anaesthesiology-as-a-specialty-iv-specialty-orientation/v2/video.mp4",
+          "mime": "video/mp4",
           "copyright": {
             "license": "U"
           }
@@ -22,31 +22,7 @@
             "kind": "subtitles",
             "srcLang": "en",
             "track": {
-              "path": "https://anaesthesiology.cbme.in/cc/videos/anaesthesiology-as-a-specialty-iv-specialty-orientation/v1/cc-en.vtt",
-              "mime": "text/vtt",
-              "copyright": {
-                "license": "U"
-              }
-            }
-          },
-          {
-            "label": "Hindi",
-            "kind": "subtitles",
-            "srcLang": "hi",
-            "track": {
-              "path": "https://anaesthesiology.cbme.in/cc/videos/anaesthesiology-as-a-specialty-iv-specialty-orientation/v1/cc-hi.vtt",
-              "mime": "text/vtt",
-              "copyright": {
-                "license": "U"
-              }
-            }
-          },
-          {
-            "label": "Tamil",
-            "kind": "subtitles",
-            "srcLang": "ta",
-            "track": {
-              "path": "https://anaesthesiology.cbme.in/cc/videos/anaesthesiology-as-a-specialty-iv-specialty-orientation/v1/cc-ta.vtt",
+              "path": "https://anaesthesiology.cbme.in/cc/videos/anaesthesiology-as-a-specialty-iv-specialty-orientation/v2/cc-en.vtt",
               "mime": "text/vtt",
               "copyright": {
                 "license": "U"
@@ -61,101 +37,49 @@
       "interactions": [
         {
           "duration": {
-            "from": 60.925,
-            "to": 70.925
+            "from": 201.27520833333332,
+            "to": 211.27520833333332
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>What was the anaesthetic agent William Morton administered during his historic d</p>",
+          "label": "<p>The first successful public demonstration of surgical anaesthesia in 1846 used c</p>",
           "x": 30,
           "y": 30,
           "width": 40,
           "height": 25,
-          "libraryTitle": "Multiple Choice",
+          "libraryTitle": "True/False Question",
           "action": {
-            "library": "H5P.MultiChoice 1.16",
+            "library": "H5P.TrueFalse 1.8",
             "params": {
-              "question": "<p>What was the anaesthetic agent William Morton administered during his historic demonstration at the Ether Dome in 1846?</p>",
-              "answers": [
-                {
-                  "text": "<div>Chloroform</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Chloroform was introduced the following year (1847) as a more manageable alternative. Morton's demonstration used a different agent.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Diethyl ether</div>",
-                  "correct": true,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Correct. Morton administered diethyl ether, enabling surgeon Warren to painlessly remove a neck tumour — the event that founded anaesthesiology as a specialty.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Nitrous oxide</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Nitrous oxide ('laughing gas') was explored earlier for dental procedures, but Morton's landmark demonstration used diethyl ether.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Curare</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Curare is a muscle relaxant, not an anaesthetic agent. It was introduced nearly a century later (1942) to complete the anaesthetic triad.</div>",
-                    "notChosenFeedback": ""
-                  }
-                }
-              ],
-              "overallFeedback": [
-                {
-                  "from": 0,
-                  "to": 50,
-                  "feedback": "The narration states that Morton administered diethyl ether at the Ether Dome on 16 October 1846, founding the specialty of anaesthesiology."
-                },
-                {
-                  "from": 51,
-                  "to": 100,
-                  "feedback": "Well done. Diethyl ether was the agent that proved safe, reproducible surgical anaesthesia was possible."
-                }
-              ],
+              "question": "<p>The first successful public demonstration of surgical anaesthesia in 1846 used chloroform.</p>",
+              "correct": "false",
               "behaviour": {
                 "enableRetry": true,
                 "enableSolutionsButton": true,
                 "enableCheckButton": true,
-                "type": "auto",
-                "singlePoint": false,
-                "randomAnswers": true,
-                "showSolutionsRequiresInput": true,
                 "confirmCheckDialog": false,
                 "confirmRetryDialog": false,
-                "autoCheck": false,
-                "passPercentage": 100,
-                "showScorePoints": true
+                "autoCheck": false
               },
-              "media": {
-                "disableImageZooming": false
-              },
-              "UI": {
-                "checkAnswerButton": "Check",
-                "submitAnswerButton": "Submit",
+              "l10n": {
+                "trueText": "True",
+                "falseText": "False",
+                "score": "You got @score of @total points",
+                "checkAnswer": "Check",
+                "submitAnswer": "Submit",
                 "showSolutionButton": "Show solution",
-                "tryAgainButton": "Retry"
+                "tryAgain": "Retry",
+                "wrongAnswerMessage": "Not quite. The agent used was diethyl ether, not chloroform. William Morton demonstrated ether anaesthesia at Massachusetts General Hospital in October 1846; chloroform followed within a year.",
+                "correctAnswerMessage": "Correct. William Morton used diethyl ether, not chloroform, at Massachusetts General Hospital. Chloroform was introduced within a year after ether's success.",
+                "scoreBarLabel": "You got :num out of :total points"
               }
             },
-            "subContentId": "c0ea3591-4ec7-4232-b8ba-2130392d87b8",
+            "subContentId": "f0377928-7a24-4329-a503-5404e8660cfa",
             "metadata": {
-              "contentType": "Multiple Choice",
+              "contentType": "True/False Question",
               "license": "U",
-              "title": "What was the anaesthetic agent William M",
+              "title": "The first successful public demonstratio",
               "authors": [],
               "changes": []
             }
@@ -171,13 +95,13 @@
         },
         {
           "duration": {
-            "from": 340.025,
-            "to": 350.025
+            "from": 316.3660833333333,
+            "to": 326.3660833333333
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>According to the narration, why are anaesthesiologists among the most common spe</p>",
+          "label": "<p>The ASA Physical Status Classification and Mallampati grading are both part of t</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -186,41 +110,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>According to the narration, why are anaesthesiologists among the most common specialists leading intensive care units?</p>",
+              "question": "<p>The ASA Physical Status Classification and Mallampati grading are both part of the pre-operative assessment. What does each scale measure?</p>",
               "answers": [
                 {
-                  "text": "<div>Their hospital seniority grants them ICU leadership by convention</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>ICU leadership is not determined by seniority. It is driven by the relevance of a specialist's clinical training to the demands of critical care.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Their training in airway management, mechanical ventilation, and resuscitation maps directly onto the demands of critical illness</div>",
+                  "text": "<div>ASA grades overall patient health; Mallampati grades potential airway difficulty</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. The narration explains that these core anaesthesia skills — airway management, ventilation, and resuscitation — transfer directly to managing critically ill patients.</div>",
+                    "chosenFeedback": "<div>Exactly. ASA grades how healthy or unwell the patient is overall, while Mallampati assesses how difficult the airway might be to manage — two distinct scales for two different purposes.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Intensive care medicine and anaesthesiology share the same postgraduate qualification</div>",
+                  "text": "<div>ASA grades airway difficulty; Mallampati grades overall fitness</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Critical care medicine is a separate subspecialty with its own fellowship training. The link lies in transferable clinical skills, not a shared degree.</div>",
+                    "chosenFeedback": "<div>This reverses the two scales. ASA grades overall patient health, not airway difficulty. Mallampati specifically assesses airway management difficulty based on visible pharyngeal structures.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>All ICU patients are post-surgical and therefore require continued anaesthetic management</div>",
+                  "text": "<div>Both scales assess the patient's overall health from different angles</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>ICUs admit medical, trauma, and surgical patients alike. The anaesthesiologist's value in the ICU comes from broadly applicable critical care skills, not from continuing anaesthesia.</div>",
+                    "chosenFeedback": "<div>They assess two different things entirely. ASA grades overall health status, while Mallampati specifically predicts airway management difficulty — not the same variable from two angles.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>ASA predicts surgical risk; Mallampati predicts post-operative pain</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>ASA grades overall patient health, not surgical risk alone, and Mallampati assesses airway difficulty, not post-operative pain. Both are pre-operative tools used before the procedure begins.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -229,12 +153,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Revisit the five domains: the narration states that training in airway management, ventilation, and resuscitation maps directly onto the demands of critical illness."
+                  "feedback": "Remember: ASA = overall health status; Mallampati = airway difficulty. They are two distinct pre-operative tools measuring completely different things."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Exactly. Airway expertise, ventilator management, and resuscitation skills make the anaesthesiologist a natural fit for intensive care."
+                  "feedback": "Well done. Keeping the ASA and Mallampati scales distinct is important — one assesses overall health, the other predicts airway difficulty."
                 }
               ],
               "behaviour": {
@@ -261,11 +185,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "e9a9d7a4-e21b-4615-a931-4a718f7914ab",
+            "subContentId": "ca2bf56b-528b-45e7-828a-facc2961c718",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "According to the narration, why are anae",
+              "title": "The ASA Physical Status Classification a",
               "authors": [],
               "changes": []
             }
@@ -281,13 +205,13 @@
         },
         {
           "duration": {
-            "from": 445.125,
-            "to": 455.125
+            "from": 436.6475833333333,
+            "to": 446.6475833333333
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>An adult Jehovah's Witness with full decision-making capacity consents to major </p>",
+          "label": "<p>A patient consents to knee replacement surgery but refuses spinal anaesthesia, p</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -296,41 +220,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>An adult Jehovah's Witness with full decision-making capacity consents to major surgery but refuses blood transfusion, even if refusal risks death. What is the anaesthesiologist's correct course of action?</p>",
+              "question": "<p>A patient consents to knee replacement surgery but refuses spinal anaesthesia, preferring general anaesthesia instead. What should the anaesthesiologist do?</p>",
               "answers": [
                 {
-                  "text": "<div>Proceed with surgery and transfuse blood if clinically required, as the duty of care overrides patient preference</div>",
+                  "text": "<div>Proceed with spinal anaesthesia as it is the standard of care for this surgery</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Overriding a competent adult's informed refusal violates the principle of autonomy. A patient's right to refuse even life-saving treatment must be respected.</div>",
+                    "chosenFeedback": "<div>This violates the patient's autonomy. Even when a technique is the standard, the patient retains the right to refuse it — consent for anaesthesia is separate from consent for surgery.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Cancel the surgery entirely, as operating without the option of transfusion is unsafe</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Blanket cancellation is not the correct response. The anaesthesiologist should explore bloodless alternatives and support the patient's wish to proceed where possible.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Document the refusal, explore bloodless surgical alternatives, and respect the patient's autonomous decision</div>",
+                  "text": "<div>Respect the patient's refusal and arrange an alternative anaesthetic technique</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. The narration states clearly: document the refusal, explore bloodless alternatives, and respect the competent adult's choice — even when refusal risks death.</div>",
+                    "chosenFeedback": "<div>Correct. The patient's autonomy must be respected. Consent for anaesthesia is legally and ethically separate from consent for surgery — a patient may agree to the operation and still refuse a specific anaesthetic technique.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Obtain a court order to override the patient's refusal before proceeding with surgery</div>",
+                  "text": "<div>Postpone the surgery until the patient agrees to spinal anaesthesia</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Court orders are not appropriate for overriding a competent adult's informed refusal. Autonomy protects the patient's right to decide, even against medical advice.</div>",
+                    "chosenFeedback": "<div>Postponing surgery to pressure the patient into agreeing undermines genuine informed consent. The anaesthesiologist should respect the refusal and offer a workable alternative.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Obtain consent from the next of kin to override the patient's preference</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>A competent adult patient's own decision takes precedence. Seeking family consent to override a capable patient's refusal violates the principle of autonomy.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -339,12 +263,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Review the ethics section: a competent adult may refuse transfusion even at risk of death. The correct response is to document, explore alternatives, and respect the choice."
+                  "feedback": "Key principle: consent for anaesthesia is separate from consent for surgery. A patient can agree to the operation and still refuse a specific anaesthetic technique — the anaesthesiologist must respect that refusal."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct. Respecting autonomy means documenting the informed refusal, exploring alternatives, and honouring the patient's decision."
+                  "feedback": "Excellent. Respecting the patient's right to refuse a specific anaesthetic technique, even when it is the recommended one, is fundamental to ethical anaesthetic practice."
                 }
               ],
               "behaviour": {
@@ -371,11 +295,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "2625ddca-29de-4536-bfc0-49a1c64760f3",
+            "subContentId": "0099ccf2-da92-4c4c-bd5b-75ea27aaa2ea",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "An adult Jehovah's Witness with full dec",
+              "title": "A patient consents to knee replacement s",
               "authors": [],
               "changes": []
             }
@@ -391,13 +315,13 @@
         },
         {
           "duration": {
-            "from": 537.6750000000001,
-            "to": 547.6750000000001
+            "from": 552.8045416666666,
+            "to": 562.8045416666666
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>What makes the core skill set built during anaesthesiology training particularly</p>",
+          "label": "<p>Which subspecialty is described as the most common single destination for anaest</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -406,41 +330,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>What makes the core skill set built during anaesthesiology training particularly versatile, according to the narration?</p>",
+              "question": "<p>Which subspecialty is described as the most common single destination for anaesthesiologists in India?</p>",
               "answers": [
                 {
-                  "text": "<div>Anaesthesiologists complete mandatory rotations in every surgical subspecialty during training</div>",
+                  "text": "<div>Cardiac anaesthesia</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>The narration does not mention mandatory rotations across all surgical subspecialties. Versatility comes from the nature of the core skills themselves.</div>",
+                    "chosenFeedback": "<div>Cardiac anaesthesia is an important subspecialty supporting open-heart surgery and transplants, but it is not the most common destination. Critical care medicine draws the largest single group.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Airway management, vascular access, and haemodynamic monitoring transfer to almost every acute care setting</div>",
+                  "text": "<div>Neuro-anaesthesia</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Neuro-anaesthesia is a specialised field involving awake craniotomies and neurosurgery, but it is not the most common path. Critical care medicine is the most frequent single destination.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Pain medicine</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Pain medicine is a growing field, but it is not the most common single destination. Critical care medicine attracts the largest group of anaesthesiologists in India.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Critical care medicine</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. The narration highlights these three core competencies as skills that 'travel well' — applicable in the ICU, emergency settings, and acute care environments in India and abroad.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>The MD in Anaesthesiology is shorter than most other postgraduate degrees, allowing early career entry</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Both MD Anaesthesiology and DNB take three years, which is standard for postgraduate medical training. Versatility arises from the skills, not the duration.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Anaesthesiologists are legally authorised to practise in more clinical settings than other specialists</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>The narration describes no special legal scope. Versatility is clinical — the core skills are inherently transferable, not a function of regulatory privilege.</div>",
+                    "chosenFeedback": "<div>Correct. Critical care medicine is the most common single subspecialty destination for anaesthesiologists in India, because their training in airway management, monitoring, and haemodynamic control transfers directly to intensive care.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -449,12 +373,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Review scene 7: the narration identifies airway management, vascular access, and haemodynamic monitoring as core skills that transfer across acute care settings."
+                  "feedback": "Critical care medicine is the most common single subspecialty destination for anaesthesiologists in India. Their training in airway management and monitoring translates directly to ICU care."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Well done. Airway management, vascular access, and haemodynamic monitoring equip anaesthesiologists for diverse acute care roles."
+                  "feedback": "Right. The anaesthesiologist's core skills — airway control, continuous monitoring, and haemodynamic management — make intensive care a natural and common career progression."
                 }
               ],
               "behaviour": {
@@ -481,11 +405,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "af8d6d7f-09a4-4c34-a232-4882143809e7",
+            "subContentId": "e7a3068e-e2ce-4e24-8bd9-ceb27b0fb0e2",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "What makes the core skill set built duri",
+              "title": "Which subspecialty is described as the m",
               "authors": [],
               "changes": []
             }
@@ -507,32 +431,32 @@
         },
         {
           "time": 4,
-          "label": "On the sixteenth of October, 1846, a dentist named Willia…"
+          "label": "On the morning of 16 October 1846, in the Ether Dome at M…"
         },
         {
-          "time": 61,
-          "label": "Anaesthesiology is the specialty concerned with the total…"
+          "time": 86,
+          "label": "The history of anaesthesiology is one of the most dramati…"
         },
         {
-          "time": 217,
-          "label": "The anaesthesiologist is far more than an intraoperative…"
+          "time": 202,
+          "label": "Many people think of the anaesthesiologist as just the pe…"
         },
         {
-          "time": 341,
-          "label": "Anaesthesiology occupies a distinctive ethical position i…"
+          "time": 317,
+          "label": "Anaesthesiology sits in a unique ethical position."
         },
         {
-          "time": 446,
-          "label": "As you near the end of your MBBS, it helps to see where a…"
+          "time": 437,
+          "label": "So you're approaching the end of MBBS and starting to thi…"
         },
         {
-          "time": 538,
-          "label": "Before we move on, pause and actively retrieve what you h…"
+          "time": 553,
+          "label": "Take a moment to pause before moving on."
         }
       ],
       "endscreens": [
         {
-          "time": 660,
+          "time": 653,
           "label": "End"
         }
       ]
@@ -544,7 +468,7 @@
           "intro": "Course summary",
           "summaries": [
             {
-              "subContentId": "a7dde554-3fd9-4253-b4ad-ab5e5489990b",
+              "subContentId": "f8440c1b-e676-490b-b441-f7cb3abaa78c",
               "tip": "",
               "summary": [
                 "Review the video interactions to check your understanding."
@@ -567,7 +491,7 @@
           "tipButtonLabel": "Show tip",
           "scoreLabel": "False statements:"
         },
-        "subContentId": "cd1aa72f-ba0b-49fb-bbbe-8b09c3d81e9d",
+        "subContentId": "de50106b-4aad-428d-8461-43cec7690755",
         "metadata": {
           "contentType": "Summary",
           "license": "U",
