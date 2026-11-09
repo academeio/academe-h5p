@@ -3,8 +3,8 @@
     "video": {
       "files": [
         {
-          "path": "https://vdo.cbme.in/64217875-3b38-4b87-b42c-a88d0eb3b674/playlist.m3u8",
-          "mime": "application/vnd.apple.mpegurl",
+          "path": "https://cdn.cbme.in/videos/core-ent-clinical-skills-iv-ent-safe-action/v2/video.mp4",
+          "mime": "video/mp4",
           "copyright": {
             "license": "U"
           }
@@ -13,7 +13,7 @@
       "startScreenOptions": {
         "title": "EN2.1-12 | Core ENT Clinical Skills — Interactive Lecture",
         "hideStartTitle": false,
-        "shortStartDescription": "Interactive lecture with 5 embedded questions for EN2.1-EN2.9."
+        "shortStartDescription": "Interactive lecture with 6 embedded questions for EN2.9-EN2.12."
       },
       "textTracks": {
         "videoTrack": [
@@ -22,31 +22,7 @@
             "kind": "subtitles",
             "srcLang": "en",
             "track": {
-              "path": "https://otorhinolaryngology-ent.cbme.in/cc/videos/core-ent-clinical-skills-iv-ent-safe-action/v1/cc-en.vtt",
-              "mime": "text/vtt",
-              "copyright": {
-                "license": "U"
-              }
-            }
-          },
-          {
-            "label": "Hindi",
-            "kind": "subtitles",
-            "srcLang": "hi",
-            "track": {
-              "path": "https://otorhinolaryngology-ent.cbme.in/cc/videos/core-ent-clinical-skills-iv-ent-safe-action/v1/cc-hi.vtt",
-              "mime": "text/vtt",
-              "copyright": {
-                "license": "U"
-              }
-            }
-          },
-          {
-            "label": "Tamil",
-            "kind": "subtitles",
-            "srcLang": "ta",
-            "track": {
-              "path": "https://otorhinolaryngology-ent.cbme.in/cc/videos/core-ent-clinical-skills-iv-ent-safe-action/v1/cc-ta.vtt",
+              "path": "https://otorhinolaryngology-ent.cbme.in/cc/videos/core-ent-clinical-skills-iv-ent-safe-action/v2/cc-en.vtt",
               "mime": "text/vtt",
               "copyright": {
                 "license": "U"
@@ -61,13 +37,13 @@
       "interactions": [
         {
           "duration": {
-            "from": 186.92279166666668,
-            "to": 196.92279166666668
+            "from": 172.16175,
+            "to": 182.16175
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>In the opening scenario, the child with stridor and cyanosis is triaged before t</p>",
+          "label": "<p>Why is the airway always assessed first in ENT emergencies, even when the presen</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -76,41 +52,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>In the opening scenario, the child with stridor and cyanosis is triaged before the adult with facial trauma and gurgling. Both have airway compromise. What clinical finding makes the child's situation more immediately life-threatening?</p>",
+              "question": "<p>Why is the airway always assessed first in ENT emergencies, even when the presenting complaint appears straightforward?</p>",
               "answers": [
                 {
-                  "text": "<div>Stridor always indicates complete airway obstruction requiring immediate surgical intervention</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Stridor indicates turbulent airflow through a partially obstructed airway, not complete obstruction. The critical finding here is cyanosis, which signals that tissue oxygenation has failed.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Cyanosis indicates active tissue hypoxia with imminent cardiac arrest</div>",
+                  "text": "<div>Critical anatomy — airway, major vessels, and nerves — is densely packed in the head and neck, making obstruction immediately life-threatening</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Cyanosis means oxygen delivery has fallen below the threshold for tissue survival. Cardiac arrest follows within minutes, making this child the most time-critical patient under the ABCDE framework.</div>",
+                    "chosenFeedback": "<div>Correct. The head and neck region concentrates the sole airway, the carotid arteries, and irreplaceable nerves in a small space, so even a seemingly minor problem can escalate to airway compromise rapidly.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>A child's airway is anatomically narrower, so any foreign body causes total obstruction instantly</div>",
+                  "text": "<div>ENT emergencies are always classified as immediately life-threatening by triage protocols</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>While paediatric airways are narrower, the triage priority is based on clinical signs of hypoxia, not anatomy alone. The adult also has airway compromise; what differentiates them is the cyanosis indicating active oxygen failure.</div>",
+                    "chosenFeedback": "<div>Not all ENT emergencies are immediately life-threatening. Epistaxis, for example, is usually triaged as urgent (tier two), not tier one.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Foreign body aspiration is inherently more dangerous than traumatic airway injuries</div>",
+                  "text": "<div>Airway assessment is the quickest step in the primary survey and can be completed without any equipment</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Both mechanisms can be equally lethal. Triage priority is determined by clinical signs — consciousness, colour, and respiratory effort — not by the cause of the obstruction.</div>",
+                    "chosenFeedback": "<div>Speed is not the reason. The airway is assessed first because its compromise is the fastest route to death — not because the check itself is quick.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Most ENT patients present with breathing difficulty as their chief complaint</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Many ENT emergencies present with bleeding or pain rather than breathing difficulty, yet the airway is still assessed first because of the anatomical proximity of critical structures.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -119,12 +95,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Cyanosis is the key differentiator. It signals that tissue oxygenation has failed and cardiac arrest is imminent. The ABCDE framework prioritises the most immediately life-threatening presentation based on clinical signs, not mechanism of injury."
+                  "feedback": "The key reason is anatomical: the sole airway, carotid arteries, and vital nerves all occupy a small space in the head and neck, so any obstruction can become life-threatening within minutes."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct! Cyanosis signals active hypoxia with imminent cardiac arrest. Under the ABCDE framework, this makes the child the highest priority, ahead of the adult whose airway is compromised but still partially maintained."
+                  "feedback": "Exactly right. The dense concentration of the airway, major vessels, and cranial nerves in the head and neck is why the ABCDE framework always starts with A — airway."
                 }
               ],
               "behaviour": {
@@ -151,11 +127,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "5123927b-24a3-49c0-8df3-a6311a8512de",
+            "subContentId": "108a06dc-9089-479f-afc6-304d19f980eb",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "In the opening scenario, the child with",
+              "title": "Why is the airway always assessed first",
               "authors": [],
               "changes": []
             }
@@ -171,13 +147,13 @@
         },
         {
           "duration": {
-            "from": 306.38374999999996,
-            "to": 316.38374999999996
+            "from": 288.45933333333335,
+            "to": 298.45933333333335
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A 4-year-old child has a button battery lodged in the left nostril. The object i</p>",
+          "label": "<p>A bystander leans an epistaxis patient backward before arrival at casualty. Why </p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -186,41 +162,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A 4-year-old child has a button battery lodged in the left nostril. The object is not clearly visible on anterior rhinoscopy. What is the correct course of action?</p>",
+              "question": "<p>A bystander leans an epistaxis patient backward before arrival at casualty. Why is this position harmful?</p>",
               "answers": [
                 {
-                  "text": "<div>Refer for removal under general anaesthesia, as the standard rule requires visualisation before attempting extraction</div>",
+                  "text": "<div>It raises venous pressure in the nasal cavity, converting an anterior bleed into a posterior one</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>This is the correct approach for inert foreign bodies, but button batteries are the explicit exception. Chemical and electrical necrosis begins within 1–2 hours and cannot wait for an elective theatre slot.</div>",
+                    "chosenFeedback": "<div>The backward lean does not convert the bleed site. The danger is about where the blood goes, not where it comes from.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Apply a topical decongestant to reduce mucosal swelling and improve visualisation before attempting removal</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Applying a decongestant wastes critical time. Button battery injury is time-dependent — every minute of mucosal contact worsens the chemical and electrical burn.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Remove immediately, as button battery necrosis begins within 1–2 hours and overrides the standard referral rule</div>",
+                  "text": "<div>Blood runs down the throat, masking the true volume of blood loss and risking aspiration or vomiting</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. A button battery generates an electrical current and leaks alkali, causing full-thickness mucosal necrosis within 1–2 hours. This is the one scenario where immediate removal overrides the general rule of referring unseen foreign bodies.</div>",
+                    "chosenFeedback": "<div>Correct. Swallowed blood hides the severity of the bleed, can trigger vomiting, and may be aspirated into the airway — all avoidable by leaning the patient forward instead.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Instil olive oil to insulate the battery from the mucosa while arranging elective removal the next morning</div>",
+                  "text": "<div>The position compresses the internal jugular veins, reducing venous return and causing syncope</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Olive oil does not neutralise the electrochemical injury from a button battery. Any delay risks septal perforation, and elective scheduling is inappropriate for this emergency.</div>",
+                    "chosenFeedback": "<div>Leaning backward does not significantly compress the jugular veins. The harm comes from blood flowing posteriorly into the pharynx.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>It stretches the nasal mucosa, tearing Little's area and worsening the primary bleed</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Head position does not stretch Little's area or worsen the mucosal tear. The problem is blood draining into the throat rather than out through the nostrils.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -229,12 +205,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "For inert foreign bodies, you stop and refer if you cannot visualise the object. But button batteries are the explicit exception — alkaline leakage and electrical current cause mucosal necrosis within 1–2 hours, so immediate removal is mandatory."
+                  "feedback": "Leaning backward lets blood run down the throat, where it is swallowed — hiding how much blood has been lost, causing nausea and vomiting, and risking aspiration. The correct position is forward lean."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct! Button batteries are the one exception to the 'stop and refer if unseen' rule. Electrical and chemical necrosis begins within 1–2 hours, so immediate removal is mandatory regardless of site or visualisation."
+                  "feedback": "Well done. Always lean an epistaxis patient forward — this lets blood drain out through the nostrils, making the volume visible and keeping the airway clear."
                 }
               ],
               "behaviour": {
@@ -261,11 +237,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "2db9afed-4405-4066-a6b7-ebe08e1b37e4",
+            "subContentId": "a46def23-101e-44b9-b30a-dc32287141de",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A 4-year-old child has a button battery",
+              "title": "A bystander leans an epistaxis patient b",
               "authors": [],
               "changes": []
             }
@@ -281,13 +257,13 @@
         },
         {
           "duration": {
-            "from": 454.61612499999995,
-            "to": 464.61612499999995
+            "from": 444.75612500000005,
+            "to": 454.75612500000005
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A 35-year-old woman with chronic suppurative otitis media and a known central pe</p>",
+          "label": "<p>Why are aminoglycoside ear drops such as neomycin strictly contraindicated in ch</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -296,41 +272,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A 35-year-old woman with chronic suppurative otitis media and a known central perforation of the tympanic membrane presents with otorrhoea. Which prescription and technique is appropriate?</p>",
+              "question": "<p>Why are aminoglycoside ear drops such as neomycin strictly contraindicated in chronic suppurative otitis media?</p>",
               "answers": [
                 {
-                  "text": "<div>Neomycin–dexamethasone drops instilled with the affected ear facing up</div>",
+                  "text": "<div>Purulent discharge inactivates the aminoglycoside, making the drug therapeutically useless</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Neomycin is an aminoglycoside. With a perforated tympanic membrane, it passes through to the round window and can damage the cochlea, causing iatrogenic sensorineural hearing loss.</div>",
+                    "chosenFeedback": "<div>Aminoglycosides are not simply ineffective in CSOM — they are actively dangerous. The contraindication is about toxicity, not efficacy.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Ciprofloxacin drops warmed in the palms, instilled with the affected ear up, followed by tragal pumping</div>",
+                  "text": "<div>The perforated eardrum allows the drug to reach the cochlea via the round window, causing permanent sensorineural hearing loss</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Ciprofloxacin is a quinolone — safe with perforation as it is not ototoxic at topical concentrations. Warming prevents caloric dizziness, and tragal pumping drives drops deeper into the canal.</div>",
+                    "chosenFeedback": "<div>Correct. In CSOM the eardrum is always perforated, removing the pharmacological barrier. Aminoglycosides then contact the round window membrane and enter the cochlea, where they destroy hair cells irreversibly.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Gentamicin drops applied after pulling the pinna downward and backward</div>",
+                  "text": "<div>Aminoglycosides promote fungal colonisation in the warm, moist middle ear cavity</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Two errors: gentamicin is an aminoglycoside, contraindicated with perforation due to cochlear toxicity. Also, in adults the pinna is pulled upward and backward to straighten the canal; downward and backward is for young children.</div>",
+                    "chosenFeedback": "<div>While fungal otitis can complicate antibiotic use, the specific reason aminoglycosides are contraindicated here is their direct cochleotoxicity through the perforated eardrum.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Ciprofloxacin drops taken directly from the refrigerator, instilled with the affected ear facing down</div>",
+                  "text": "<div>They cause a severe allergic reaction when they contact exposed middle ear mucosa</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Cold drops trigger caloric vertigo, causing the patient to stop using them. The affected ear must face upward so the drops enter and remain in the canal rather than draining out immediately.</div>",
+                    "chosenFeedback": "<div>Contact allergy is not the primary concern. The danger is cochleotoxicity — the drug reaching the inner ear through the round window and permanently damaging hearing.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -339,12 +315,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Two principles apply together: first, only quinolone drops (not aminoglycosides like neomycin or gentamicin) are safe when the tympanic membrane is perforated. Second, warm the drops, position the affected ear up, pull the adult pinna upward and backward, and use tragal pumping."
+                  "feedback": "The eardrum is always perforated in CSOM. Without this barrier, aminoglycoside drops reach the middle ear, contact the round window membrane, and enter the cochlea — causing permanent sensorineural hearing loss. Safe alternatives are quinolone drops (e.g. ciprofloxacin) or saline."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct! With a perforated tympanic membrane, only quinolone drops (such as ciprofloxacin) are safe. Warm the bottle, position the affected ear up, instil without touching the skin, and use tragal pumping to drive drops deeper."
+                  "feedback": "Exactly. The intact eardrum normally acts as a pharmacological barrier. Once perforated, aminoglycoside drops can reach the round window and cause irreversible cochlear damage. Use quinolone drops or saline instead."
                 }
               ],
               "behaviour": {
@@ -371,11 +347,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "aa2c686c-6263-48d7-935f-c6f5e6af1c8d",
+            "subContentId": "f70da8c8-49e5-48d5-829e-b63125dbed87",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A 35-year-old woman with chronic suppura",
+              "title": "Why are aminoglycoside ear drops such as",
               "authors": [],
               "changes": []
             }
@@ -391,13 +367,13 @@
         },
         {
           "duration": {
-            "from": 599.7001666666666,
-            "to": 609.7001666666666
+            "from": 578.8029583333333,
+            "to": 588.8029583333333
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>While consenting a patient for mastoidectomy, you state: 'There is a very small </p>",
+          "label": "<p>Which specific risk must always be explicitly disclosed when consenting a patien</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -406,41 +382,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>While consenting a patient for mastoidectomy, you state: 'There is a very small risk of facial nerve injury.' The patient appears satisfied. What is the most critical element missing from your disclosure?</p>",
+              "question": "<p>Which specific risk must always be explicitly disclosed when consenting a patient for mastoidectomy?</p>",
               "answers": [
                 {
-                  "text": "<div>The exact percentage of facial nerve injury from published surgical audits</div>",
+                  "text": "<div>Graft failure in 5–20% of cases</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>A percentage alone is still incomplete. The patient needs to understand what the injury would mean for them functionally, not just the statistical odds.</div>",
+                    "chosenFeedback": "<div>Graft failure is the key risk to disclose for tympanoplasty, not mastoidectomy.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>The specific consequence: inability to close the eye and drooping of the mouth corner</div>",
+                  "text": "<div>Facial nerve injury, including both temporary weakness and permanent paralysis</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Stating a risk without naming its consequence is the most dangerous consent error. The patient must understand that facial nerve injury means difficulty closing the eye, mouth asymmetry, and potential need for further corrective surgery.</div>",
+                    "chosenFeedback": "<div>Correct. The facial nerve runs through the mastoid, and its injury — ranging from temporary weakness to permanent paralysis — must always be named explicitly during mastoidectomy consent.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>The name and experience level of the operating surgeon</div>",
+                  "text": "<div>Orbital injury through the lamina papyracea</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>While relevant to general consent, this is not the critical missing element in risk disclosure. The core deficiency is failing to describe what facial nerve injury would mean for the patient's daily life.</div>",
+                    "chosenFeedback": "<div>Orbital injury through the lamina papyracea is the specific risk for functional endoscopic sinus surgery (FESS), not mastoidectomy.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>A written comparison of complication rates between mastoidectomy and conservative management</div>",
+                  "text": "<div>Secondary haemorrhage within fourteen days</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Comparative statistics are not a standard component of risk disclosure. The fundamental requirement is that every named risk is paired with its functional consequence for the patient.</div>",
+                    "chosenFeedback": "<div>Primary and secondary haemorrhage are the key risks to disclose for adenotonsillectomy, not mastoidectomy.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -449,12 +425,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Frequency alone is not enough. Saying 'very small risk' without naming what it means for the patient is the most dangerous consent error. Facial nerve injury means difficulty closing the eye and drooping of the mouth corner — the patient must hear both the odds and the outcome."
+                  "feedback": "The must-disclose risk for mastoidectomy is facial nerve injury — both temporary weakness and permanent paralysis. Remember: graft failure = tympanoplasty, orbital injury = FESS, haemorrhage = adenotonsillectomy."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct! 'Very small risk' without naming the consequence is the most dangerous consent error. Always pair the frequency with what the patient would experience — facial nerve injury means inability to close the eye and asymmetry of the mouth."
+                  "feedback": "Right. Each ENT operation has its own must-disclose risk: facial nerve for mastoidectomy, graft failure for tympanoplasty, orbital injury for FESS, and haemorrhage for adenotonsillectomy."
                 }
               ],
               "behaviour": {
@@ -481,11 +457,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "ed33d6af-cce1-431d-802d-a20959bd2785",
+            "subContentId": "b44149f2-42e4-454c-8294-213525f5844d",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "While consenting a patient for mastoidec",
+              "title": "Which specific risk must always be expli",
               "authors": [],
               "changes": []
             }
@@ -501,13 +477,13 @@
         },
         {
           "duration": {
-            "from": 741.2185833333332,
-            "to": 751.2185833333332
+            "from": 756.79975,
+            "to": 766.79975
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>At a factory screening camp, a 42-year-old worker's audiogram shows a dip at 4 k</p>",
+          "label": "<p>What is the earliest audiometric finding in noise-induced hearing loss?</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -516,41 +492,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>At a factory screening camp, a 42-year-old worker's audiogram shows a dip at 4 kHz with normal thresholds at other frequencies. His otoacoustic emissions are abnormal. What is the most appropriate action?</p>",
+              "question": "<p>What is the earliest audiometric finding in noise-induced hearing loss?</p>",
               "answers": [
                 {
-                  "text": "<div>Reassure the worker that an isolated frequency dip is a normal variant and schedule routine annual review</div>",
+                  "text": "<div>A flat sensorineural loss across all frequencies, indicating widespread cochlear damage</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>A 4 kHz notch in a noise-exposed worker is NOT a normal variant. It is the earliest sign of noise-induced hearing loss and a key marker for occupational compensation. Reassurance is inappropriate.</div>",
+                    "chosenFeedback": "<div>A flat loss pattern suggests generalised cochlear or retrocochlear pathology such as presbycusis, not the early selective damage of noise exposure.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Recommend hearing protection and refer for auditory brainstem response testing to confirm the diagnosis</div>",
+                  "text": "<div>Absent otoacoustic emissions at 2 kHz, confirming outer hair cell loss</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>OAE testing can detect outer hair cell damage, but the characteristic early sign of NIHL is seen on pure tone audiometry at a different frequency.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>A notch at 4 kHz on the audiogram, which also carries medicolegal weight in occupational claims</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. The 4 kHz notch requires immediate protective measures. An abnormal OAE does not confirm hearing loss — it calls for a repeat test or ABR referral. Protection must begin now while diagnosis is being confirmed.</div>",
+                    "chosenFeedback": "<div>Correct. The 4 kHz notch is the hallmark of early noise-induced hearing loss because the cochlear region encoding this frequency is most vulnerable. It is a key finding in occupational compensation cases.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Diagnose noise-induced sensorineural hearing loss and immediately fit a hearing aid</div>",
+                  "text": "<div>A conductive hearing loss at low frequencies due to stiffening of the ossicular chain</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>A hearing aid is premature. An abnormal OAE alone does not confirm hearing loss — ABR is needed for diagnostic confirmation. A 4 kHz notch with preserved other frequencies does not yet indicate hearing-aid-level impairment.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Advise the worker to change occupation immediately, as noise-induced hearing loss always progresses to profound deafness</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>While noise-induced hearing loss is irreversible, it does not always progress to profound deafness. With adequate hearing protection and exposure kept below 85 dB, further damage can be prevented without necessarily changing occupation.</div>",
+                    "chosenFeedback": "<div>Noise-induced hearing loss is sensorineural (hair cell damage), not conductive. Ossicular chain changes are seen in conditions like otosclerosis.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -559,12 +535,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "A worker with a 4 kHz notch needs protection and follow-up, not reassurance. An abnormal OAE does not confirm hearing loss — it calls for a repeat test or ABR referral. The 4 kHz notch is the earliest sign and a medicolegal marker for occupational compensation."
+                  "feedback": "The earliest sign is a notch at 4 kHz on the pure tone audiogram. This frequency is affected first because its region of the cochlea is most vulnerable to noise damage. The finding also has medicolegal significance in occupational hearing loss claims."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct! The 4 kHz notch is the earliest audiometric marker of noise-induced hearing loss. An abnormal OAE warrants ABR referral for confirmation, not immediate diagnosis. Hearing protection must begin right away."
+                  "feedback": "Exactly. The 4 kHz audiometric notch is the earliest and most characteristic finding in noise-induced hearing loss, and it carries real medicolegal weight in workers' compensation claims."
                 }
               ],
               "behaviour": {
@@ -591,11 +567,69 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "a810d710-48cc-402a-974f-071e5f53fac2",
+            "subContentId": "ab717ff0-c044-495f-a861-5c61ba204d39",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "At a factory screening camp, a 42-year-o",
+              "title": "What is the earliest audiometric finding",
+              "authors": [],
+              "changes": []
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "goto": {
+            "type": "timecode",
+            "visualize": false
+          }
+        },
+        {
+          "duration": {
+            "from": 851.848625,
+            "to": 861.848625
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "label": "<p>A 'refer' result on otoacoustic emission screening in a newborn confirms that th</p>",
+          "x": 30,
+          "y": 30,
+          "width": 40,
+          "height": 25,
+          "libraryTitle": "True/False Question",
+          "action": {
+            "library": "H5P.TrueFalse 1.8",
+            "params": {
+              "question": "<p>A 'refer' result on otoacoustic emission screening in a newborn confirms that the child has sensorineural hearing loss.</p>",
+              "correct": "false",
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false
+              },
+              "l10n": {
+                "trueText": "True",
+                "falseText": "False",
+                "score": "You got @score of @total points",
+                "checkAnswer": "Check",
+                "submitAnswer": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgain": "Retry",
+                "wrongAnswerMessage": "A 'refer' result means the outer hair cells did not produce a detectable response that day — it is not a confirmed diagnosis of hearing loss. Transient causes such as middle ear fluid or vernix can produce a 'refer.' The correct pathway is to repeat the OAE and, if still abnormal, confirm with auditory brainstem response testing.",
+                "correctAnswerMessage": "Good — you recognised that a 'refer' result is not a diagnosis. It simply means the outer hair cells did not produce a detectable response, which can happen due to middle ear fluid, vernix in the canal, or other transient factors. The next step is to repeat the OAE, then confirm with auditory brainstem response if still abnormal.",
+                "scoreBarLabel": "You got :num out of :total points"
+              }
+            },
+            "subContentId": "f2971ee7-053e-42e8-a4c0-8c698cbbe913",
+            "metadata": {
+              "contentType": "True/False Question",
+              "license": "U",
+              "title": "A 'refer' result on otoacoustic emission",
               "authors": [],
               "changes": []
             }
@@ -617,44 +651,44 @@
         },
         {
           "time": 4,
-          "label": "It is eleven PM in casualty."
+          "label": "It's eleven at night in casualty, and three emergencies a…"
         },
         {
-          "time": 72,
-          "label": "The critical airway decision comes down to two procedures."
+          "time": 57,
+          "label": "ENT emergencies are defined by one idea: delayed or wrong…"
         },
         {
-          "time": 188,
-          "label": "For epistaxis, the sequence begins before any equipment i…"
+          "time": 173,
+          "label": "If a nosebleed won't stop with simple first aid, lean the…"
         },
         {
-          "time": 307,
-          "label": "Earlier we saw a patient with chronic suppurative otitis…"
+          "time": 289,
+          "label": "Remember our capsule one patient, given neomycin ear drop…"
         },
         {
-          "time": 383,
-          "label": "Correct instillation matters as much as the right drug."
+          "time": 378,
+          "label": "Let's get started with ear drops."
         },
         {
-          "time": 455,
-          "label": "Prescribing is one thing; consenting a patient for surger…"
+          "time": 445,
+          "label": "Picture this."
         },
         {
-          "time": 538,
-          "label": "Good consent counselling is a dialogue, not a monologue."
+          "time": 579,
+          "label": "Patients rarely ask these questions in a vacuum — they as…"
         },
         {
-          "time": 600,
-          "label": "Think about a six-year-old whose teacher says she doesn't…"
+          "time": 629,
+          "label": "A six-year-old at a World Hearing Day camp has just scree…"
         },
         {
-          "time": 685,
-          "label": "Noise-induced hearing loss is irreversible, so the only s…"
+          "time": 757,
+          "label": "Doctors who take part in prevention programs meet patient…"
         }
       ],
       "endscreens": [
         {
-          "time": 784,
+          "time": 879,
           "label": "End"
         }
       ]
@@ -666,7 +700,7 @@
           "intro": "Course summary",
           "summaries": [
             {
-              "subContentId": "970c189b-194e-44e4-9696-6ef46cf08a69",
+              "subContentId": "0eed666a-c4c6-471f-b8af-95486e1081d0",
               "tip": "",
               "summary": [
                 "Review the video interactions to check your understanding."
@@ -689,7 +723,7 @@
           "tipButtonLabel": "Show tip",
           "scoreLabel": "False statements:"
         },
-        "subContentId": "473fc883-ec11-4eb5-ae67-6d84be18a89d",
+        "subContentId": "cc2b747f-15d4-4a2a-9b2c-85938c6846c5",
         "metadata": {
           "contentType": "Summary",
           "license": "U",

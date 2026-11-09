@@ -3,8 +3,8 @@
     "video": {
       "files": [
         {
-          "path": "https://vdo.cbme.in/a052b526-573f-492e-80f0-c4a9d04e14fa/playlist.m3u8",
-          "mime": "application/vnd.apple.mpegurl",
+          "path": "https://cdn.cbme.in/videos/radiation-safety-and-legal-requirements-iv-rad-hazard-alara/v2/video.mp4",
+          "mime": "video/mp4",
           "copyright": {
             "license": "U"
           }
@@ -13,7 +13,7 @@
       "startScreenOptions": {
         "title": "RD3.1-4 | Radiation Safety and Legal Requirements — Interactive Lecture",
         "hideStartTitle": false,
-        "shortStartDescription": "Interactive lecture with 5 embedded questions for RD3.1-RD3.3."
+        "shortStartDescription": "Interactive lecture with 6 embedded questions for RD3.1-RD3.3."
       },
       "textTracks": {
         "videoTrack": [
@@ -22,31 +22,7 @@
             "kind": "subtitles",
             "srcLang": "en",
             "track": {
-              "path": "https://radiodiagnosis.cbme.in/cc/videos/radiation-safety-and-legal-requirements-iv-rad-hazard-alara/v1/cc-en.vtt",
-              "mime": "text/vtt",
-              "copyright": {
-                "license": "U"
-              }
-            }
-          },
-          {
-            "label": "Hindi",
-            "kind": "subtitles",
-            "srcLang": "hi",
-            "track": {
-              "path": "https://radiodiagnosis.cbme.in/cc/videos/radiation-safety-and-legal-requirements-iv-rad-hazard-alara/v1/cc-hi.vtt",
-              "mime": "text/vtt",
-              "copyright": {
-                "license": "U"
-              }
-            }
-          },
-          {
-            "label": "Tamil",
-            "kind": "subtitles",
-            "srcLang": "ta",
-            "track": {
-              "path": "https://radiodiagnosis.cbme.in/cc/videos/radiation-safety-and-legal-requirements-iv-rad-hazard-alara/v1/cc-ta.vtt",
+              "path": "https://radiodiagnosis.cbme.in/cc/videos/radiation-safety-and-legal-requirements-iv-rad-hazard-alara/v2/cc-en.vtt",
               "mime": "text/vtt",
               "copyright": {
                 "license": "U"
@@ -61,13 +37,13 @@
       "interactions": [
         {
           "duration": {
-            "from": 180.03058333333334,
-            "to": 190.03058333333334
+            "from": 183.4344583333333,
+            "to": 193.4344583333333
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Which of the following is a key characteristic of stochastic effects of ionising</p>",
+          "label": "<p>Which of the following imaging modalities exposes the patient to ionising radiat</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -76,41 +52,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>Which of the following is a key characteristic of stochastic effects of ionising radiation?</p>",
+              "question": "<p>Which of the following imaging modalities exposes the patient to ionising radiation?</p>",
               "answers": [
                 {
-                  "text": "<div>They occur only above a threshold dose</div>",
+                  "text": "<div>MRI</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>A threshold dose is the hallmark of deterministic effects such as skin burns and cataracts. Stochastic effects follow the linear no-threshold model — any dose carries some non-zero risk.</div>",
+                    "chosenFeedback": "<div>MRI uses strong magnetic fields and radiofrequency pulses, not ionising radiation. It is a non-ionising modality and is preferred when it can answer the clinical question, especially in pregnancy and children.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Their severity increases with increasing dose</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Increasing severity with dose characterises deterministic effects. With stochastic effects, it is the probability of harm that rises, not the severity.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Their probability increases with dose, but severity does not</div>",
+                  "text": "<div>CT scan</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Stochastic effects such as carcinogenesis and hereditary mutations become more probable at higher doses, but a radiation-induced cancer is no less severe whether the causative dose was small or large.</div>",
+                    "chosenFeedback": "<div>Correct. CT scanning uses X-rays, which are ionising. Along with plain radiography, fluoroscopy, and nuclear medicine, CT exposes the patient to ionising radiation capable of damaging DNA.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>They appear within hours of exposure</div>",
+                  "text": "<div>Ultrasound</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Early onset is characteristic of deterministic effects. Stochastic effects are typically late, often manifesting decades after exposure — the basis for long-term dosimetric monitoring.</div>",
+                    "chosenFeedback": "<div>Ultrasound uses high-frequency sound waves, not ionising radiation. Along with MRI, it is a non-ionising modality preferred when it can answer the clinical question adequately.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Doppler ultrasonography</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Doppler ultrasonography still uses sound waves and is non-ionising. It adds velocity information to standard ultrasound but does not involve ionising radiation.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -119,12 +95,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Review the two categories: stochastic effects are probabilistic with no threshold (cancer, hereditary effects), while deterministic effects are severity-graded above a threshold (burns, cataracts, sterility)."
+                  "feedback": "Remember: X-ray–based studies (plain films, CT, fluoroscopy) and nuclear medicine (gamma rays) are ionising. Ultrasound and MRI are non-ionising and should be preferred when they can answer the clinical question."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Well done. The 'random probability, no threshold' nature of stochastic effects underpins the linear no-threshold model and drives all radiation protection policy."
+                  "feedback": "Well done. CT, plain radiography, fluoroscopy, and nuclear medicine all use ionising radiation (X-rays or gamma rays), while ultrasound and MRI are non-ionising."
                 }
               ],
               "behaviour": {
@@ -151,11 +127,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "c9185001-b7b7-411f-bb8a-961eee821b0a",
+            "subContentId": "13b879fe-9d46-4fad-a87b-5386cf38841a",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "Which of the following is a key characte",
+              "title": "Which of the following imaging modalitie",
               "authors": [],
               "changes": []
             }
@@ -171,123 +147,13 @@
         },
         {
           "duration": {
-            "from": 368.3370416666666,
-            "to": 378.3370416666666
+            "from": 334.2076666666666,
+            "to": 344.2076666666666
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A thermoluminescent dosimeter (TLD) badge is heated in the laboratory and emits </p>",
-          "x": 30,
-          "y": 30,
-          "width": 40,
-          "height": 25,
-          "libraryTitle": "Multiple Choice",
-          "action": {
-            "library": "H5P.MultiChoice 1.16",
-            "params": {
-              "question": "<p>A thermoluminescent dosimeter (TLD) badge is heated in the laboratory and emits light. What does the intensity of that light represent?</p>",
-              "answers": [
-                {
-                  "text": "<div>The type of radiation the worker was exposed to</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>TLD badges measure accumulated dose through energy stored in their crystal. They do not identify the type of radiation that caused the exposure.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>The cumulative radiation dose received since the badge was last read</div>",
-                  "correct": true,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Correct. The TLD crystal stores energy proportional to radiation exposure. When heated, it releases this stored energy as light — the brighter the emission, the higher the cumulative dose since the last reading.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>The instantaneous dose rate at the moment of reading</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>The TLD records total accumulated dose over the wearing period, not the dose rate at any single moment. It functions as a cumulative recorder, reviewed quarterly.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>The effective dose in Sieverts for the specific tissue where the badge was worn</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Converting absorbed dose to effective dose (Sievert) requires weighting factors for radiation type and tissue sensitivity. The TLD itself measures physical dose accumulation, not biological risk.</div>",
-                    "notChosenFeedback": ""
-                  }
-                }
-              ],
-              "overallFeedback": [
-                {
-                  "from": 0,
-                  "to": 50,
-                  "feedback": "Remember: Gray measures the physics (energy deposited), Sievert measures the risk (biological harm). The TLD crystal stores radiation energy and releases it as light when heated — brightness reflects cumulative dose."
-                },
-                {
-                  "from": 51,
-                  "to": 100,
-                  "feedback": "Exactly. TLD badges are cumulative dose recorders — the crystal stores energy from radiation, then releases it as measurable light when heated."
-                }
-              ],
-              "behaviour": {
-                "enableRetry": true,
-                "enableSolutionsButton": true,
-                "enableCheckButton": true,
-                "type": "auto",
-                "singlePoint": false,
-                "randomAnswers": true,
-                "showSolutionsRequiresInput": true,
-                "confirmCheckDialog": false,
-                "confirmRetryDialog": false,
-                "autoCheck": false,
-                "passPercentage": 100,
-                "showScorePoints": true
-              },
-              "media": {
-                "disableImageZooming": false
-              },
-              "UI": {
-                "checkAnswerButton": "Check",
-                "submitAnswerButton": "Submit",
-                "showSolutionButton": "Show solution",
-                "tryAgainButton": "Retry"
-              }
-            },
-            "subContentId": "4b28af29-7fdc-43ee-825f-f8ba1c5a4dea",
-            "metadata": {
-              "contentType": "Multiple Choice",
-              "license": "U",
-              "title": "A thermoluminescent dosimeter (TLD) badg",
-              "authors": [],
-              "changes": []
-            }
-          },
-          "visuals": {
-            "backgroundColor": "rgb(255, 255, 255)",
-            "boxShadow": true
-          },
-          "goto": {
-            "type": "timecode",
-            "visualize": false
-          }
-        },
-        {
-          "duration": {
-            "from": 592.35275,
-            "to": 602.35275
-          },
-          "pause": true,
-          "displayType": "poster",
-          "buttonOnMobile": false,
-          "label": "<p>Patients undergoing diagnostic imaging are subject to the same annual dose limit</p>",
+          "label": "<p>According to the linear no-threshold model, there is a dose threshold below whic</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -296,7 +162,7 @@
           "action": {
             "library": "H5P.TrueFalse 1.8",
             "params": {
-              "question": "<p>Patients undergoing diagnostic imaging are subject to the same annual dose limit of 20 millisieverts that applies to occupationally exposed workers.</p>",
+              "question": "<p>According to the linear no-threshold model, there is a dose threshold below which ionising radiation carries zero risk of inducing cancer.</p>",
               "correct": "false",
               "behaviour": {
                 "enableRetry": true,
@@ -314,16 +180,16 @@
                 "submitAnswer": "Submit",
                 "showSolutionButton": "Show solution",
                 "tryAgain": "Retry",
-                "wrongAnswerMessage": "Incorrect. There is no annual dose limit for patients' diagnostic exposures. Patient protection comes from justification (ensuring each study offers a net clinical benefit) and optimisation (keeping dose ALARA). The 20 mSv/year limit applies only to occupationally exposed workers.",
-                "correctAnswerMessage": "Correct. Occupational dose limits (20 mSv/year averaged over 5 years) and public limits (1 mSv/year) do not apply to a patient's own diagnostic exposure. Patient protection relies entirely on the principles of justification and optimisation (ALARA), not a dose ceiling.",
+                "wrongAnswerMessage": "That statement is false. A dose threshold exists for deterministic effects (skin burns, cataracts, hair loss), but NOT for stochastic effects. The LNT model states that any dose, however small, carries some probability of inducing cancer. This is why the ALARA principle demands minimising every exposure.",
+                "correctAnswerMessage": "Correct. The linear no-threshold (LNT) model holds that even the smallest dose of ionising radiation carries some probability of inducing cancer — there is no safe lower limit. A dose threshold exists only for deterministic effects (burns, cataracts, hair loss), not for stochastic effects like cancer.",
                 "scoreBarLabel": "You got :num out of :total points"
               }
             },
-            "subContentId": "0333979c-ea68-409d-a5fa-de863eaf372c",
+            "subContentId": "e9b40176-31d3-40c6-8dd8-8697a04e2a1f",
             "metadata": {
               "contentType": "True/False Question",
               "license": "U",
-              "title": "Patients undergoing diagnostic imaging a",
+              "title": "According to the linear no-threshold mod",
               "authors": [],
               "changes": []
             }
@@ -339,13 +205,13 @@
         },
         {
           "duration": {
-            "from": 699.0500416666667,
-            "to": 709.0500416666667
+            "from": 484.20425,
+            "to": 494.20425
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>During fluoroscopy, a clinician doubles their distance from the X-ray source. Ac</p>",
+          "label": "<p>Which personal dosimeter is the most widely used for monitoring radiation exposu</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -354,41 +220,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>During fluoroscopy, a clinician doubles their distance from the X-ray source. According to the inverse-square law, what happens to their radiation exposure?</p>",
+              "question": "<p>Which personal dosimeter is the most widely used for monitoring radiation exposure in healthcare workers?</p>",
               "answers": [
                 {
-                  "text": "<div>It is reduced to one half of the original exposure</div>",
+                  "text": "<div>Film badge</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Radiation intensity does not decrease linearly with distance. The inverse-square law dictates a much steeper drop-off than a simple halving.</div>",
+                    "chosenFeedback": "<div>Film badges use photographic film that darkens with exposure and are still in use. However, the thermoluminescent dosimeter has become the most widely used type in current practice.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>It is reduced to one quarter of the original exposure</div>",
+                  "text": "<div>Thermoluminescent dosimeter (TLD)</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. The inverse-square law states that radiation intensity falls in proportion to the square of the distance. Doubling the distance reduces dose to 1/(2²) = one quarter — making stepping back one of the most powerful and cost-free protection measures.</div>",
+                    "chosenFeedback": "<div>Correct. The TLD is the most widely used personal dosimeter. It stores energy when irradiated and releases it as measurable light when heated in a reader, providing an accurate cumulative dose record.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>It is reduced to one eighth of the original exposure</div>",
+                  "text": "<div>Optically stimulated luminescence (OSL) badge</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>This would imply an inverse-cube relationship. Radiation from a point source follows an inverse-square law: doubling distance gives one quarter, not one eighth.</div>",
+                    "chosenFeedback": "<div>OSL badges are a newer alternative that uses laser light for readout instead of heat. While gaining popularity, the TLD remains the most widely used type for personnel monitoring.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>It remains unchanged because the lead apron absorbs the radiation</div>",
+                  "text": "<div>Pocket ionisation chamber</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Distance and shielding are independent components of the ALARA triad. Increasing distance reduces dose regardless of whether a lead apron is also worn — all three measures must be applied together.</div>",
+                    "chosenFeedback": "<div>Pocket ionisation chambers provide real-time dose readings but are not the standard device for routine personnel monitoring. The TLD is the most widely used type for official exposure records.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -397,12 +263,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The inverse-square law: intensity is proportional to 1/distance². Double the distance → one quarter the dose. Triple it → one ninth. This makes stepping back the cheapest, most powerful radiation protection available."
+                  "feedback": "The thermoluminescent dosimeter (TLD) is the most widely used personal dosimeter. It stores radiation energy and releases it as measurable light when heated. Film badges and OSL badges are alternatives, but the TLD remains the standard."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Well done. Distance is the most powerful of the three ALARA levers — doubling distance cuts dose to a quarter, and it costs nothing to step back."
+                  "feedback": "Well done. The TLD is the standard personal dosimeter, worn at chest level beneath the lead apron. Its cumulative reading becomes the worker's official exposure record."
                 }
               ],
               "behaviour": {
@@ -429,11 +295,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "5e07e89e-caac-409c-8935-210528a69b88",
+            "subContentId": "9e1da06f-842b-4dd3-9ea8-50290e808660",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "During fluoroscopy, a clinician doubles",
+              "title": "Which personal dosimeter is the most wid",
               "authors": [],
               "changes": []
             }
@@ -449,13 +315,13 @@
         },
         {
           "duration": {
-            "from": 811.4900833333334,
-            "to": 821.4900833333334
+            "from": 617.1137083333334,
+            "to": 627.1137083333334
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A surgical registrar routinely wears a lead apron during fluoroscopy but does no</p>",
+          "label": "<p>Annual dose limits set by AERB apply to occupationally exposed workers and the g</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -464,41 +330,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A surgical registrar routinely wears a lead apron during fluoroscopy but does not limit screening time or maintain distance from the beam. Which radiation protection principle is most directly violated?</p>",
+              "question": "<p>Annual dose limits set by AERB apply to occupationally exposed workers and the general public. To whom do these limits NOT apply?</p>",
               "answers": [
                 {
-                  "text": "<div>Justification, because the procedures are not clinically indicated</div>",
+                  "text": "<div>Radiographers working in the X-ray department</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Justification applies to the decision to perform the imaging procedure. Here the procedures are clinically indicated — the issue is how the registrar protects themselves during the procedure.</div>",
+                    "chosenFeedback": "<div>Radiographers are occupationally exposed workers and are subject to annual dose limits. Their cumulative exposure is tracked through personal dosimeters.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Dose limitation, because the annual occupational limit of 20 mSv will certainly be exceeded</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>While dose may be higher than necessary, the core breach is of optimisation (ALARA). Dose limitation sets a regulatory ceiling; ALARA demands that exposure be minimised well below that ceiling using all available measures.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Optimisation (ALARA), because shielding alone is insufficient without time and distance</div>",
+                  "text": "<div>Patients undergoing justified diagnostic imaging</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. ALARA requires all three practical measures — time, distance, and shielding — to be applied together. Relying on a lead apron while ignoring screening time and distance from the source is incomplete optimisation and the most common real-world ALARA failure.</div>",
+                    "chosenFeedback": "<div>Correct. Dose limits do not apply to a patient's own diagnostic exposure. Patient protection relies instead on justification (is the scan needed?) and optimisation (ALARA — the lowest dose that answers the clinical question).</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>The linear no-threshold model, because any exposure without all protective measures is unacceptable</div>",
+                  "text": "<div>Nurses assisting during fluoroscopy procedures</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>The linear no-threshold model is a scientific basis for understanding radiation risk, not a protection principle. The three principles are justification, optimisation (ALARA), and dose limitation. The registrar's practice specifically violates ALARA.</div>",
+                    "chosenFeedback": "<div>Nurses who assist in radiation procedures are occupationally exposed and subject to dose limits. They must wear appropriate dosimeters and protective equipment.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Nuclear medicine technologists</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Nuclear medicine technologists handle radioactive materials and are occupationally exposed workers, fully subject to annual dose limits under AERB regulations.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -507,12 +373,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The three radiation protection principles are justification, optimisation (ALARA), and dose limitation. The registrar's error is one of optimisation — relying on shielding (lead apron) while neglecting time and distance."
+                  "feedback": "Dose limits apply to workers and the public, but critically NOT to patients undergoing their own diagnostic procedures. Patient protection relies on the first two ICRP principles: justification and optimisation (ALARA)."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Exactly. ALARA is a daily habit: time, distance, and shielding together. A lead apron without the other two measures is the classic — and most common — protection failure."
+                  "feedback": "Exactly. Patient doses are governed by justification and ALARA optimisation, not by annual caps. This allows clinically necessary high-dose procedures when the diagnostic benefit outweighs the radiation risk."
                 }
               ],
               "behaviour": {
@@ -539,11 +405,231 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "a148782f-f6de-4b64-8616-a8ddbdbefdba",
+            "subContentId": "3b32afef-691e-4b09-ac9f-eee25cd9f9de",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A surgical registrar routinely wears a l",
+              "title": "Annual dose limits set by AERB apply to",
+              "authors": [],
+              "changes": []
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "goto": {
+            "type": "timecode",
+            "visualize": false
+          }
+        },
+        {
+          "duration": {
+            "from": 726.9713750000001,
+            "to": 736.9713750000001
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "label": "<p>During a fluoroscopy procedure, a surgical registrar steps back to double their </p>",
+          "x": 30,
+          "y": 30,
+          "width": 40,
+          "height": 25,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>During a fluoroscopy procedure, a surgical registrar steps back to double their distance from the X-ray source. By what factor does their radiation dose decrease?</p>",
+              "answers": [
+                {
+                  "text": "<div>It halves (drops to one-half)</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>A linear reduction would mean halving, but radiation follows the inverse-square law, not a linear relationship. The actual drop is much greater.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>It drops to one-quarter</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Correct. The inverse-square law states that radiation intensity falls with the square of the distance. Doubling your distance reduces the dose to 1/(2²) = one-quarter. This is why distance is called 'king' among the three protective measures.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>It drops to one-eighth</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>This would be an inverse-cube relationship. The correct law is inverse-square: doubling distance gives 1/(2²) = one-quarter, not one-eighth.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>It remains the same because shielding, not distance, determines dose</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Distance is actually the most powerful protection — 'distance is king'. A lead apron helps, but stepping back is the cheapest and most effective dose reduction available. Relying on shielding alone is a common and dangerous error.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "By the inverse-square law, doubling the distance reduces dose to one-quarter (1/2² = 1/4). Tripling it reduces dose to one-ninth. Distance is the cheapest and most powerful lever in the ALARA triad."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Well done. The inverse-square law makes distance the single most powerful protective measure. Triple your distance and the dose drops to one-ninth — always combine distance with time reduction and shielding."
+                }
+              ],
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry"
+              }
+            },
+            "subContentId": "eaf79bd5-59b1-49cb-a7e9-52b9bd2ac4ab",
+            "metadata": {
+              "contentType": "Multiple Choice",
+              "license": "U",
+              "title": "During a fluoroscopy procedure, a surgic",
+              "authors": [],
+              "changes": []
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "goto": {
+            "type": "timecode",
+            "visualize": false
+          }
+        },
+        {
+          "duration": {
+            "from": 867.8050416666667,
+            "to": 877.8050416666667
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "label": "<p>A CT scan of the abdomen delivers approximately how much effective dose compared</p>",
+          "x": 30,
+          "y": 30,
+          "width": 40,
+          "height": 25,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>A CT scan of the abdomen delivers approximately how much effective dose compared to annual natural background radiation in India (2–3 mSv)?</p>",
+              "answers": [
+                {
+                  "text": "<div>About the same as one year of background radiation</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>A CT abdomen delivers 8–10 mSv, which is three to five times the annual background dose of 2–3 mSv — considerably more than one year's worth.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>About three to five times the annual background dose</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Correct. A CT abdomen delivers roughly 8–10 mSv, while natural background radiation in India is about 2–3 mSv per year. One CT scan therefore equals three to five years of background exposure.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>About the same as a single chest X-ray</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>A chest X-ray delivers only about 0.02 mSv — roughly 400 to 500 times less than a CT abdomen (8–10 mSv). These two investigations are vastly different in radiation cost.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>About one-tenth of the annual background dose</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>This would mean only 0.2–0.3 mSv, far too low for a CT abdomen. A CT abdomen delivers 8–10 mSv — a substantial dose that must always be justified against the diagnostic benefit.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "Key figures to remember: chest X-ray ≈ 0.02 mSv, CT abdomen ≈ 8–10 mSv, annual Indian background ≈ 2–3 mSv. One CT abdomen therefore equals about three to five years of natural background radiation."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Exactly. A single CT abdomen delivers the equivalent of several years of background radiation. This is why choosing between modalities is never a free choice — every imaging order carries a real radiation cost."
+                }
+              ],
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry"
+              }
+            },
+            "subContentId": "adff0868-be6c-41e0-98aa-b488a302d894",
+            "metadata": {
+              "contentType": "Multiple Choice",
+              "license": "U",
+              "title": "A CT scan of the abdomen delivers approx",
               "authors": [],
               "changes": []
             }
@@ -565,40 +651,36 @@
         },
         {
           "time": 4,
-          "label": "Should anyone worry about a radiographer whose film badge…"
+          "label": "A radiographer in your hospital has worn the same film ba…"
         },
         {
-          "time": 63,
-          "label": "Ionising radiation damages tissue in two biologically dis…"
+          "time": 71,
+          "label": "Medical imaging is the biggest man-made source of radiati…"
         },
         {
-          "time": 181,
-          "label": "Ionising radiation harms cells primarily by damaging DNA."
+          "time": 184,
+          "label": "Radiation injures tissue in two biologically distinct way…"
         },
         {
-          "time": 283,
-          "label": "To measure radiation exposure, we work with two key units."
+          "time": 335,
+          "label": "Two units are used to measure radiation, and mixing them…"
         },
         {
-          "time": 369,
-          "label": "All that radiation theory becomes practical the moment yo…"
+          "time": 485,
+          "label": "Picture two interns on the same fluoroscopy procedure."
         },
         {
-          "time": 467,
-          "label": "Cast your mind back to the two interns from earlier."
+          "time": 618,
+          "label": "There are three practical ways to put ALARA into action,…"
         },
         {
-          "time": 593,
-          "label": "The ALARA principle rests on three practical levers: time…"
-        },
-        {
-          "time": 700,
-          "label": "Think about the surgical registrar on a long fluoroscopy…"
+          "time": 728,
+          "label": "Think about how much radiation a test actually costs the…"
         }
       ],
       "endscreens": [
         {
-          "time": 841,
+          "time": 976,
           "label": "End"
         }
       ]
@@ -610,7 +692,7 @@
           "intro": "Course summary",
           "summaries": [
             {
-              "subContentId": "d80d811a-26c8-40e5-bcab-0f1f9bc99baa",
+              "subContentId": "0c14bff3-6701-42dc-b48f-fe74a250fdd2",
               "tip": "",
               "summary": [
                 "Review the video interactions to check your understanding."
@@ -633,7 +715,7 @@
           "tipButtonLabel": "Show tip",
           "scoreLabel": "False statements:"
         },
-        "subContentId": "03f61d2f-eff2-4cb2-a30f-0c4539110dbe",
+        "subContentId": "3c5874a9-da24-455c-86fe-3c46e3e011be",
         "metadata": {
           "contentType": "Summary",
           "license": "U",

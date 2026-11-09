@@ -3,8 +3,8 @@
     "video": {
       "files": [
         {
-          "path": "https://vdo.cbme.in/f3bd0021-61d6-476a-8622-dcd39c92cf4c/playlist.m3u8",
-          "mime": "application/vnd.apple.mpegurl",
+          "path": "https://cdn.cbme.in/videos/general-microbiology-ii-laboratory-diagnosis-specimens-and-p-iv-diagnostic-stewardship/v3/video.mp4",
+          "mime": "video/mp4",
           "copyright": {
             "license": "U"
           }
@@ -13,7 +13,7 @@
       "startScreenOptions": {
         "title": "MI1.{3-9,11} | General Microbiology II: Laboratory Diagnosis, Specimens & Professionalism — Interactive Lecture",
         "hideStartTitle": false,
-        "shortStartDescription": "Interactive lecture with 4 embedded questions for MI1.1-MI1.9."
+        "shortStartDescription": "Interactive lecture with 5 embedded questions for MI1.3-MI1.11."
       },
       "textTracks": {
         "videoTrack": [
@@ -22,31 +22,7 @@
             "kind": "subtitles",
             "srcLang": "en",
             "track": {
-              "path": "https://microbiology.cbme.in/cc/videos/general-microbiology-ii-laboratory-diagnosis-specimens-and-p-iv-diagnostic-stewardship/v2/cc-en.vtt",
-              "mime": "text/vtt",
-              "copyright": {
-                "license": "U"
-              }
-            }
-          },
-          {
-            "label": "Hindi",
-            "kind": "subtitles",
-            "srcLang": "hi",
-            "track": {
-              "path": "https://microbiology.cbme.in/cc/videos/general-microbiology-ii-laboratory-diagnosis-specimens-and-p-iv-diagnostic-stewardship/v2/cc-hi.vtt",
-              "mime": "text/vtt",
-              "copyright": {
-                "license": "U"
-              }
-            }
-          },
-          {
-            "label": "Tamil",
-            "kind": "subtitles",
-            "srcLang": "ta",
-            "track": {
-              "path": "https://microbiology.cbme.in/cc/videos/general-microbiology-ii-laboratory-diagnosis-specimens-and-p-iv-diagnostic-stewardship/v2/cc-ta.vtt",
+              "path": "https://microbiology.cbme.in/cc/videos/general-microbiology-ii-laboratory-diagnosis-specimens-and-p-iv-diagnostic-stewardship/v3/cc-en.vtt",
               "mime": "text/vtt",
               "copyright": {
                 "license": "U"
@@ -61,13 +37,13 @@
       "interactions": [
         {
           "duration": {
-            "from": 193.66645833333334,
-            "to": 203.66645833333334
+            "from": 195.271375,
+            "to": 205.271375
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Which property of bacteriological culture makes it irreplaceable by molecular me</p>",
+          "label": "<p>Why is culture still considered the gold standard for laboratory diagnosis of in</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -76,41 +52,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>Which property of bacteriological culture makes it irreplaceable by molecular methods such as PCR for guiding targeted antibiotic therapy?</p>",
+              "question": "<p>Why is culture still considered the gold standard for laboratory diagnosis of infectious diseases, despite being slower than molecular and antigen-based methods?</p>",
               "answers": [
                 {
-                  "text": "<div>Culture identifies organisms by their colony morphology on selective media</div>",
+                  "text": "<div>It is the cheapest method available in district hospitals</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>While colony morphology aids identification, molecular methods can also identify organisms. The critical advantage of culture is that it provides viable organisms for phenotypic susceptibility testing — something no molecular method fully replaces.</div>",
+                    "chosenFeedback": "<div>Cost varies widely by setting, and several rapid tests are equally affordable. The real reason culture holds gold-standard status is that it provides live organisms for antibiotic susceptibility testing — guiding targeted therapy.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Culture yields live organisms that can undergo antibiotic susceptibility testing</div>",
+                  "text": "<div>It detects the pathogen's nucleic acid with the highest sensitivity</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Nucleic acid detection is the domain of molecular methods like PCR, not culture. Culture's unique strength is that it yields live organisms, allowing direct antibiotic susceptibility testing.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>It provides live organisms that can be tested for antibiotic susceptibility</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct! Only live organisms can be tested against antibiotics to determine phenotypic susceptibility. This is the essential step in guiding targeted therapy, and no molecular method replaces it.</div>",
+                    "chosenFeedback": "<div>Exactly. Only live organisms can be tested against antibiotics to determine which drugs will work. This makes culture indispensable for guiding targeted antimicrobial therapy.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Culture provides results faster than molecular methods in most clinical laboratories</div>",
+                  "text": "<div>It gives results within two hours using automated systems</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Culture is actually one of the slower methods — standard blood cultures take 24–72 hours, and Löwenstein-Jensen medium requires 3–8 weeks for M. tuberculosis. Molecular methods such as PCR deliver results in hours.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Culture detects the patient's rising antibody titre against the infecting pathogen</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Serology, not culture, measures the patient's antibody response. Culture detects the pathogen directly by growing live organisms from the clinical specimen.</div>",
+                    "chosenFeedback": "<div>Culture is one of the slower methods — blood cultures typically take 24–48 hours or longer. Rapid turnaround belongs to molecular tests like CBNAAT. Culture's value lies in providing live organisms for susceptibility testing.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -119,12 +95,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Culture remains the gold standard specifically because it yields live organisms. Only viable organisms can be tested against antibiotics to determine susceptibility — something no molecular method fully replaces."
+                  "feedback": "Culture remains the gold standard because it is the only method that provides live organisms for direct antibiotic susceptibility testing — essential for choosing the right antimicrobial."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct! Culture is the only routine method that provides viable organisms for phenotypic antibiotic susceptibility testing — the essential step in guiding targeted therapy."
+                  "feedback": "Well done. Culture is the gold standard because it provides live organisms for direct antibiotic susceptibility testing, which no other method can replace."
                 }
               ],
               "behaviour": {
@@ -151,11 +127,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "989d26f3-df32-4a86-8abe-60e7dbe7f279",
+            "subContentId": "20c22af0-e3cf-4ec5-9d1d-d315ff74fb93",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "Which property of bacteriological cultur",
+              "title": "Why is culture still considered the gold",
               "authors": [],
               "changes": []
             }
@@ -171,101 +147,49 @@
         },
         {
           "duration": {
-            "from": 299.6135,
-            "to": 309.6135
+            "from": 316.88804166666665,
+            "to": 326.88804166666665
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A patient with pulmonary tuberculosis has completed six months of directly obser</p>",
+          "label": "<p>A positive PCR result for Mycobacterium tuberculosis always indicates an active,</p>",
           "x": 30,
           "y": 30,
           "width": 40,
           "height": 25,
-          "libraryTitle": "Multiple Choice",
+          "libraryTitle": "True/False Question",
           "action": {
-            "library": "H5P.MultiChoice 1.16",
+            "library": "H5P.TrueFalse 1.8",
             "params": {
-              "question": "<p>A patient with pulmonary tuberculosis has completed six months of directly observed therapy and is clinically improving. A follow-up sputum PCR for Mycobacterium tuberculosis returns positive. What is the most appropriate interpretation?</p>",
-              "answers": [
-                {
-                  "text": "<div>Treatment has failed and multidrug-resistant tuberculosis should be suspected</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>A positive PCR does not confirm treatment failure. PCR detects DNA regardless of organism viability — dead bacilli shed DNA fragments that persist for weeks after successful treatment.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>The patient has been reinfected with a new strain of M. tuberculosis</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>PCR positivity alone cannot distinguish residual DNA from the original infection and a new infection. In a clinically improving patient, persistent DNA from killed organisms is far more likely than reinfection.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>PCR is detecting residual DNA from non-viable organisms; correlate with clinical improvement and sputum culture</div>",
-                  "correct": true,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Correct! PCR amplifies DNA regardless of organism viability. After successful treatment, DNA fragments from killed bacilli persist for weeks. A negative sputum culture alongside clinical improvement confirms cure.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>The PCR result is a laboratory false positive and the test should be repeated with a fresh sample</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>This is not a false positive — the PCR is correctly detecting real M. tuberculosis DNA. The limitation is that PCR cannot tell whether that DNA comes from living or dead organisms.</div>",
-                    "notChosenFeedback": ""
-                  }
-                }
-              ],
-              "overallFeedback": [
-                {
-                  "from": 0,
-                  "to": 50,
-                  "feedback": "PCR amplifies DNA regardless of organism viability. A positive result after successful treatment most likely reflects residual DNA from killed bacilli, not ongoing infection. Always correlate molecular results with clinical improvement and culture."
-                },
-                {
-                  "from": 51,
-                  "to": 100,
-                  "feedback": "Correct! PCR does not distinguish live from dead organisms. After successful treatment, DNA from killed bacilli keeps the PCR positive for weeks — always correlate with clinical response and culture viability."
-                }
-              ],
+              "question": "<p>A positive PCR result for Mycobacterium tuberculosis always indicates an active, ongoing infection.</p>",
+              "correct": "false",
               "behaviour": {
                 "enableRetry": true,
                 "enableSolutionsButton": true,
                 "enableCheckButton": true,
-                "type": "auto",
-                "singlePoint": false,
-                "randomAnswers": true,
-                "showSolutionsRequiresInput": true,
                 "confirmCheckDialog": false,
                 "confirmRetryDialog": false,
-                "autoCheck": false,
-                "passPercentage": 100,
-                "showScorePoints": true
+                "autoCheck": false
               },
-              "media": {
-                "disableImageZooming": false
-              },
-              "UI": {
-                "checkAnswerButton": "Check",
-                "submitAnswerButton": "Submit",
+              "l10n": {
+                "trueText": "True",
+                "falseText": "False",
+                "score": "You got @score of @total points",
+                "checkAnswer": "Check",
+                "submitAnswer": "Submit",
                 "showSolutionButton": "Show solution",
-                "tryAgainButton": "Retry"
+                "tryAgain": "Retry",
+                "wrongAnswerMessage": "Not quite. PCR cannot distinguish live organisms from dead ones — it amplifies any matching DNA sequence. A successfully treated TB patient can remain PCR-positive for weeks because dead mycobacterial DNA persists. This is why molecular results must always be interpreted alongside clinical findings.",
+                "correctAnswerMessage": "Correct. PCR amplifies DNA regardless of whether the organism is alive or dead. A tuberculosis patient who has completed successful treatment may still test PCR-positive for weeks, because dead mycobacterial DNA persists in the sample. Always correlate molecular results with the patient's clinical response.",
+                "scoreBarLabel": "You got :num out of :total points"
               }
             },
-            "subContentId": "c64d4cb2-cfb3-4f68-a786-af29707398a1",
+            "subContentId": "af48ccc8-fef3-44c4-835c-a698eb2c4c6a",
             "metadata": {
-              "contentType": "Multiple Choice",
+              "contentType": "True/False Question",
               "license": "U",
-              "title": "A patient with pulmonary tuberculosis ha",
+              "title": "A positive PCR result for Mycobacterium",
               "authors": [],
               "changes": []
             }
@@ -281,13 +205,13 @@
         },
         {
           "duration": {
-            "from": 498.53549999999996,
-            "to": 508.53549999999996
+            "from": 543.263875,
+            "to": 553.263875
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A resident collects cerebrospinal fluid from a patient with suspected meningococ</p>",
+          "label": "<p>A lumbar puncture is performed on a patient with suspected bacterial meningitis.</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -296,41 +220,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A resident collects cerebrospinal fluid from a patient with suspected meningococcal meningitis. The laboratory is located in a different building. Which transport instruction is most critical to ensure an accurate culture result?</p>",
+              "question": "<p>A lumbar puncture is performed on a patient with suspected bacterial meningitis. How should the cerebrospinal fluid specimen be transported to the laboratory?</p>",
               "answers": [
                 {
-                  "text": "<div>Refrigerate the specimen at 4°C to prevent overgrowth of contaminants</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Refrigeration would kill Neisseria meningitidis, which is extremely cold-sensitive and dies within minutes at low temperatures. CSF is one specimen that must never be refrigerated.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Add Cary-Blair transport medium to maintain organism viability during transit</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Cary-Blair medium is a transport medium designed for stool specimens, not cerebrospinal fluid. CSF requires prompt transport at body temperature, not a specialised transport medium.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Transport immediately at room temperature or body temperature without delay</div>",
+                  "text": "<div>At warm temperature, since meningococci die quickly in the cold</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct! Neisseria meningitidis dies rapidly in cold. CSF must travel warm and reach the laboratory immediately. The temperature rule in microbiology is: CSF warm, urine cold, anaerobes sealed.</div>",
+                    "chosenFeedback": "<div>Correct. Neisseria meningitidis is extremely sensitive to cold and dies rapidly at low temperatures. CSF specimens must be transported warm to preserve organism viability for culture.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Hold the specimen at the ward until the next batch of samples is scheduled for laboratory pick-up</div>",
+                  "text": "<div>On ice to preserve cell counts and protein levels</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Any delay reduces the viability of fastidious organisms like N. meningitidis. CSF is the most time-critical specimen in microbiology — it must reach the laboratory without waiting for batch transport.</div>",
+                    "chosenFeedback": "<div>Ice would kill Neisseria meningitidis, which is very sensitive to cold. While some biochemical analyses prefer cold transport, microbiological culture of CSF for suspected meningitis requires warm transport.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>In a refrigerated transport box at 4°C</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Refrigeration kills meningococci rapidly. CSF for suspected meningitis must be transported at warm temperature so the organisms remain viable for culture and identification.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>In a formalin-fixed container to prevent contamination</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Formalin fixation kills all organisms and is used for histopathology specimens, not microbiological culture. CSF must be sent warm and promptly to the laboratory.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -339,12 +263,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "CSF is one of the most time-critical specimens. Neisseria meningitidis dies rapidly in cold, so the specimen must reach the laboratory warm and without delay. Remember: CSF warm, urine cold, anaerobes sealed."
+                  "feedback": "CSF for suspected meningitis must be transported at warm temperature. Neisseria meningitidis dies rapidly in the cold, so refrigeration or ice would destroy the very organism you need to culture."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct! CSF must travel warm and immediately. Neisseria meningitidis is extremely cold-sensitive and dies within minutes if the specimen is refrigerated or left standing."
+                  "feedback": "Correct! Meningococci are killed by cold — always transport CSF warm for viable culture in suspected meningitis."
                 }
               ],
               "behaviour": {
@@ -371,11 +295,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "1f2bd6ac-af5a-455e-a38c-d26b14d5a2fa",
+            "subContentId": "4e288eff-a9d7-431e-89b1-e9134f4d5a37",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A resident collects cerebrospinal fluid",
+              "title": "A lumbar puncture is performed on a pati",
               "authors": [],
               "changes": []
             }
@@ -391,13 +315,13 @@
         },
         {
           "duration": {
-            "from": 683.3860833333332,
-            "to": 693.3860833333332
+            "from": 740.2557083333332,
+            "to": 750.2557083333332
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A laboratory technician applies stricter biosafety measures when handling specim</p>",
+          "label": "<p>A laboratory technician receives two blood samples. One is labelled 'suspected H</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -406,41 +330,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A laboratory technician applies stricter biosafety measures when handling specimens labelled 'HIV-positive' but uses standard precautions for all unlabelled specimens. What is the most significant problem with this practice?</p>",
+              "question": "<p>A laboratory technician receives two blood samples. One is labelled 'suspected HIV' and the other 'routine check-up.' Which of the following is the correct approach to handling these specimens?</p>",
               "answers": [
                 {
-                  "text": "<div>It wastes personal protective equipment on specimens whose infection status is already known</div>",
+                  "text": "<div>Apply additional precautions only to the specimen labelled 'suspected HIV'</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Resource use is a valid concern, but the fundamental problem is more serious: differential handling based on diagnosis labels is discriminatory and creates a false sense of safety with unlabelled specimens that may equally carry blood-borne pathogens.</div>",
+                    "chosenFeedback": "<div>Applying extra precautions only to labelled specimens implies that unlabelled ones are safe — a dangerous assumption. Many blood-borne infections remain undiagnosed, which is precisely why universal precautions exist.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>It is both discriminatory and irrational, since any unlabelled specimen may equally carry blood-borne pathogens</div>",
+                  "text": "<div>Process the 'routine check-up' sample first as it is safer to handle</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Prioritising based on perceived safety violates the principle of universal precautions. Every specimen should be treated as potentially infectious and processed according to clinical urgency, not its diagnostic label.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Inform the ward that HIV-suspected specimens should be sent in a separate batch</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Segregating specimens by diagnosis adds stigma and provides a false sense of security with other samples. Universal precautions applied uniformly to all specimens are the correct standard.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Apply identical universal precautions to both specimens regardless of labelling</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct! Universal precautions exist because any specimen can harbour blood-borne pathogens. Applying stricter measures only to labelled HIV specimens stigmatises patients and dangerously implies that unlabelled specimens are safe.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>HIV-positive specimens require lower biosafety levels than specimens with other blood-borne infections</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>This is incorrect and dangerous. All specimens, regardless of label, require the same universal precautions. No blood-borne pathogen warrants lower precautions than another.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>It delays the processing of HIV-positive specimens, adversely affecting turnaround time</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>While processing delays are undesirable, they are not the core problem. The fundamental issue is that differential handling violates the principle of universal precautions and discriminates against patients based on their diagnosis.</div>",
+                    "chosenFeedback": "<div>Correct. Universal precautions mean treating every specimen as potentially infectious, regardless of the clinical label. This protects the handler consistently and avoids the stigma of singling out specimens by diagnosis.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -449,12 +373,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The principle of universal precautions means that ALL specimens are handled with identical safety measures. Selectively upgrading precautions for HIV-labelled specimens is discriminatory and irrational — any specimen can carry blood-borne pathogens, regardless of its label."
+                  "feedback": "Universal precautions must be applied identically to every specimen. Treating labelled specimens differently creates a false sense of security with unlabelled ones and adds diagnostic stigma."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct! Universal precautions apply equally to every specimen. Differential handling based on diagnostic labels is discriminatory, violates professional standards, and creates a false sense of safety with unlabelled specimens."
+                  "feedback": "Correct. Universal precautions treat every specimen as potentially infectious — this is both safer and free of diagnostic stigma."
                 }
               ],
               "behaviour": {
@@ -481,11 +405,121 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "9863a35c-5ce9-4969-b415-b3add88c69f2",
+            "subContentId": "c1e94e96-b742-4f84-9e42-6e07a45b2298",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A laboratory technician applies stricter",
+              "title": "A laboratory technician receives two blo",
+              "authors": [],
+              "changes": []
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "goto": {
+            "type": "timecode",
+            "visualize": false
+          }
+        },
+        {
+          "duration": {
+            "from": 849.7053749999999,
+            "to": 859.7053749999999
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "label": "<p>A ward nurse who is NOT part of a patient's treating team asks for the patient's</p>",
+          "x": 30,
+          "y": 30,
+          "width": 40,
+          "height": 25,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>A ward nurse who is NOT part of a patient's treating team asks for the patient's hepatitis B test result, saying she wants to 'take extra precautions' before drawing blood. What is the correct response?</p>",
+              "answers": [
+                {
+                  "text": "<div>Share the result since the nurse has a legitimate safety concern</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Safety during blood draws is ensured by universal precautions, not by knowing a patient's specific diagnosis. A nurse outside the treating team does not have a legitimate clinical purpose to access the result.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Refuse and explain that universal precautions protect all staff equally, and result access is restricted to the treating team</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Correct. Universal precautions already protect every healthcare worker during every procedure. Access to laboratory results is legally restricted to the patient, the treating team, and authorised laboratory personnel.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Share the result only if the nurse signs a confidentiality agreement</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>A signed form does not create a legitimate purpose where none exists. The nurse is not part of the treating team, and universal precautions already cover her safety — disclosure is neither necessary nor lawful.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Ask the patient's permission and share the result if consent is given</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>While patient consent can authorise some disclosures, the correct first response is to explain that universal precautions make specific diagnosis knowledge unnecessary. Seeking consent for an unnecessary disclosure normalises breaches of the minimum necessary principle.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "A healthcare worker not on the treating team has no legitimate purpose to access a patient's specific test result. Universal precautions protect all staff equally — knowing a patient's diagnosis is unnecessary for routine care procedures."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Correct. Universal precautions protect all healthcare workers equally, and laboratory results are accessible only to the treating team and authorised laboratory personnel."
+                }
+              ],
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry"
+              }
+            },
+            "subContentId": "ab58319e-5f9d-4aeb-9a93-de3bd99d7600",
+            "metadata": {
+              "contentType": "Multiple Choice",
+              "license": "U",
+              "title": "A ward nurse who is NOT part of a patien",
               "authors": [],
               "changes": []
             }
@@ -507,40 +541,44 @@
         },
         {
           "time": 7,
-          "label": "A 19-year-old engineering student from Chennai arrives af…"
+          "label": "A nineteen-year-old engineering student from Chennai come…"
         },
         {
-          "time": 60,
-          "label": "Conventional laboratory methods still form the backbone o…"
+          "time": 74,
+          "label": "Doctors have relied on these conventional methods for dec…"
         },
         {
-          "time": 194,
-          "label": "Molecular methods look directly at genetic sequence rathe…"
+          "time": 196,
+          "label": "Molecular diagnostics work differently from the methods w…"
         },
         {
-          "time": 300,
-          "label": "Building on the methods we have explored, the real clinic…"
+          "time": 317,
+          "label": "Here is a doctor seeing a patient with suspected typhoid…"
         },
         {
-          "time": 406,
-          "label": "Cast your mind back to the Pune ICU case."
+          "time": 453,
+          "label": "Picture an ICU in Pune: a patient is spiking fevers, and…"
         },
         {
-          "time": 499,
-          "label": "To understand why infection strikes this patient, in this…"
+          "time": 544,
+          "label": "Epidemiology is the study of how disease spreads through…"
         },
         {
-          "time": 575,
-          "label": "A resident calls across the ward: \"Can someone check the…"
+          "time": 655,
+          "label": "Picture a resident on the ward in Kolkata, announcing a p…"
         },
         {
-          "time": 684,
-          "label": "Return to Rajan from Chennai, the young man with five day…"
+          "time": 741,
+          "label": "Laboratory results are different from most medical record…"
+        },
+        {
+          "time": 850,
+          "label": "Now let's apply that same thinking to a real decision."
         }
       ],
       "endscreens": [
         {
-          "time": 778,
+          "time": 982,
           "label": "End"
         }
       ]
@@ -552,7 +590,7 @@
           "intro": "Course summary",
           "summaries": [
             {
-              "subContentId": "0560d267-6413-4620-ab21-17177708f3bd",
+              "subContentId": "b44522cd-dfae-44e5-a8dd-9084c95df985",
               "tip": "",
               "summary": [
                 "Review the video interactions to check your understanding."
@@ -575,7 +613,7 @@
           "tipButtonLabel": "Show tip",
           "scoreLabel": "False statements:"
         },
-        "subContentId": "6fcb2728-f598-4090-822e-1ae499098164",
+        "subContentId": "46597526-d475-4f88-bfc2-ce3f6649adf0",
         "metadata": {
           "contentType": "Summary",
           "license": "U",
