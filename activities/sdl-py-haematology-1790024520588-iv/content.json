@@ -3,8 +3,8 @@
     "video": {
       "files": [
         {
-          "path": "https://vdo.cbme.in/8b4e2d5b-550d-4242-b1c2-34b6811ae34b/playlist.m3u8",
-          "mime": "application/vnd.apple.mpegurl",
+          "path": "https://cdn.cbme.in/videos/sdl-py-haematology-1790024520588/v2/video.mp4",
+          "mime": "video/mp4",
           "copyright": {
             "license": "U"
           }
@@ -13,7 +13,7 @@
       "startScreenOptions": {
         "title": "PY2.1-13 | Haematology — Interactive Lecture",
         "hideStartTitle": false,
-        "shortStartDescription": "Interactive lecture with 8 embedded questions for PY2.1-PY2.9."
+        "shortStartDescription": "Interactive lecture with 11 embedded questions for PY2.1-PY2.9."
       },
       "textTracks": {
         "videoTrack": [
@@ -22,31 +22,7 @@
             "kind": "subtitles",
             "srcLang": "en",
             "track": {
-              "path": "https://physiology.cbme.in/cc/videos/sdl-py-haematology-1790024520588/v1/cc-en.vtt",
-              "mime": "text/vtt",
-              "copyright": {
-                "license": "U"
-              }
-            }
-          },
-          {
-            "label": "Hindi",
-            "kind": "subtitles",
-            "srcLang": "hi",
-            "track": {
-              "path": "https://physiology.cbme.in/cc/videos/sdl-py-haematology-1790024520588/v1/cc-hi.vtt",
-              "mime": "text/vtt",
-              "copyright": {
-                "license": "U"
-              }
-            }
-          },
-          {
-            "label": "Tamil",
-            "kind": "subtitles",
-            "srcLang": "ta",
-            "track": {
-              "path": "https://physiology.cbme.in/cc/videos/sdl-py-haematology-1790024520588/v1/cc-ta.vtt",
+              "path": "https://physiology.cbme.in/cc/videos/sdl-py-haematology-1790024520588/v2/cc-en.vtt",
               "mime": "text/vtt",
               "copyright": {
                 "license": "U"
@@ -61,13 +37,13 @@
       "interactions": [
         {
           "duration": {
-            "from": 229.4175416666667,
-            "to": 239.4175416666667
+            "from": 178.37825,
+            "to": 188.37825
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A patient with cirrhosis develops ascites. Which change in plasma proteins most </p>",
+          "label": "<p>Serum differs from plasma in that serum lacks:</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -76,41 +52,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A patient with cirrhosis develops ascites. Which change in plasma proteins most directly explains this finding?</p>",
+              "question": "<p>Serum differs from plasma in that serum lacks:</p>",
               "answers": [
                 {
-                  "text": "<div>Increased gamma globulins leading to a raised erythrocyte sedimentation rate</div>",
+                  "text": "<div>Albumin and globulins</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Gamma globulins come from plasma cells, not the liver, so they may be preserved in cirrhosis. A raised ESR reflects rouleaux formation, not fluid shifts into the peritoneum.</div>",
+                    "chosenFeedback": "<div>Albumin and globulins remain in serum. They are not consumed during clot formation and are present in both plasma and serum.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Decreased albumin leading to reduced colloid osmotic pressure</div>",
+                  "text": "<div>Electrolytes and dissolved gases</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Electrolytes and dissolved gases are small solutes that stay in both plasma and serum. The difference lies in the coagulation proteins.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Fibrinogen and clotting factors</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Albumin supplies about 80% of the plasma colloid osmotic pressure that holds water inside capillaries. In cirrhosis the liver's albumin output falls, COP drops, and fluid shifts into the interstitial and peritoneal spaces.</div>",
+                    "chosenFeedback": "<div>Correct. When blood clots, fibrinogen and clotting factors are consumed to form the fibrin meshwork. The fluid that remains — serum — is therefore plasma minus these coagulation proteins.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Decreased fibrinogen leading to impaired clotting</div>",
+                  "text": "<div>White blood cells and platelets</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Fibrinogen may fall in severe cirrhosis, impairing the coagulation cascade, but this causes bleeding tendency, not ascites.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Increased alpha globulins leading to raised blood viscosity</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Alpha globulins carry transport proteins such as ceruloplasmin and alpha-1 antitrypsin. A change in these proteins does not explain the fluid shift that produces ascites.</div>",
+                    "chosenFeedback": "<div>White cells and platelets are formed elements, not dissolved plasma components. They are separated by centrifugation in the buffy coat, not by the clotting process that distinguishes serum from plasma.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -119,12 +95,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Review the relationship between albumin and colloid osmotic pressure. Albumin contributes ~80% of COP; when it falls, fluid leaves the capillaries and collects in tissues and body cavities."
+                  "feedback": "Review: plasma is the fluid from anticoagulated blood; serum is the fluid from clotted blood. Clotting consumes fibrinogen and clotting factors, so serum lacks them."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Exactly. Albumin is the key determinant of plasma colloid osmotic pressure, and its decline in liver disease is the direct driver of oedema and ascites."
+                  "feedback": "Well done. Remembering that serum = plasma minus fibrinogen and clotting factors helps you interpret lab reports that specify a 'serum' versus a 'plasma' sample."
                 }
               ],
               "behaviour": {
@@ -151,11 +127,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "7236ebab-3b7e-4232-90bb-2efbc2fbe793",
+            "subContentId": "383c7cad-355f-458b-8f81-85eb3bf4ecb3",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A patient with cirrhosis develops ascite",
+              "title": "Serum differs from plasma in that serum",
               "authors": [],
               "changes": []
             }
@@ -171,13 +147,13 @@
         },
         {
           "duration": {
-            "from": 418.3808333333334,
-            "to": 428.3808333333334
+            "from": 297.4623333333333,
+            "to": 307.4623333333333
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>What distinguishes thalassaemias from structural haemoglobin variants such as Hb</p>",
+          "label": "<p>Which plasma protein fraction is produced by plasma cells rather than by the liv</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -186,41 +162,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>What distinguishes thalassaemias from structural haemoglobin variants such as HbS?</p>",
+              "question": "<p>Which plasma protein fraction is produced by plasma cells rather than by the liver?</p>",
               "answers": [
                 {
-                  "text": "<div>Thalassaemias cause macrocytic red cells, while HbS causes normocytic cells</div>",
+                  "text": "<div>Albumin</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Thalassaemias produce microcytic (small), hypochromic (pale) red cells because total haemoglobin content per cell is reduced, not macrocytic cells.</div>",
+                    "chosenFeedback": "<div>Albumin is the most abundant plasma protein and is synthesised entirely by the liver, at a rate of about 12 g/day.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Thalassaemias produce an abnormal globin chain, while HbS produces too little of a normal chain</div>",
+                  "text": "<div>Fibrinogen</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>This reverses the two mechanisms. In thalassaemias, the globin chain sequence is normal but quantity is reduced. In HbS, the beta-chain itself carries a point mutation.</div>",
+                    "chosenFeedback": "<div>Fibrinogen is a liver product. It is the soluble precursor of fibrin and is consumed during clot formation.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Thalassaemias produce reduced amounts of a normal globin chain, while HbS has a mutated chain</div>",
+                  "text": "<div>Alpha globulins</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Alpha-1 and alpha-2 globulins are liver-derived transport proteins and acute-phase reactants.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Gamma globulins</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. In thalassaemias the globin chain is structurally normal but synthesised in reduced quantities, giving small, pale cells with too little haemoglobin. In HbS, valine replaces glutamate at position six of the beta chain — a structural mutation that causes sickling.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Thalassaemias affect only foetal haemoglobin, while HbS affects only adult haemoglobin</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Thalassaemias can affect alpha or beta chains and therefore influence both foetal and adult haemoglobins. HbS involves the beta chain, which is part of adult HbA, but this does not mean thalassaemias are limited to foetal haemoglobin.</div>",
+                    "chosenFeedback": "<div>Correct. Gamma globulins (immunoglobulins/antibodies) are produced by plasma cells, which develop from B lymphocytes. This is why gamma globulin levels are preserved in liver failure but lost in agammaglobulinaemia.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -229,12 +205,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Revisit the two categories: in thalassaemias the chain is normal but made in reduced amounts, while in structural variants like HbS a point mutation changes the chain itself."
+                  "feedback": "Remember: all plasma protein fractions except gamma globulins are made by the liver. Gamma globulins come from plasma cells (B lymphocyte progeny), which is why liver failure spares the antibody fraction."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Well done. The key distinction is quantitative (thalassaemia — too little of a normal chain) versus qualitative (structural variant — a mutated chain)."
+                  "feedback": "Exactly. The liver makes albumin, fibrinogen, and alpha/beta globulins; plasma cells make gamma globulins. This explains why different diseases affect different fractions."
                 }
               ],
               "behaviour": {
@@ -261,11 +237,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "97a2f9f9-87b0-4d4f-9752-5599cddd5b14",
+            "subContentId": "4d72aafd-1371-42c1-aeae-c18ba1834ec0",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "What distinguishes thalassaemias from st",
+              "title": "Which plasma protein fraction is produce",
               "authors": [],
               "changes": []
             }
@@ -281,233 +257,13 @@
         },
         {
           "duration": {
-            "from": 592.4539583333334,
-            "to": 602.4539583333334
+            "from": 488.95524999999986,
+            "to": 498.95524999999986
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>During primary haemostasis, what is the role of glycoprotein IIb/IIIa on the act</p>",
-          "x": 30,
-          "y": 30,
-          "width": 40,
-          "height": 25,
-          "libraryTitle": "Multiple Choice",
-          "action": {
-            "library": "H5P.MultiChoice 1.16",
-            "params": {
-              "question": "<p>During primary haemostasis, what is the role of glycoprotein IIb/IIIa on the activated platelet surface?</p>",
-              "answers": [
-                {
-                  "text": "<div>It binds von Willebrand factor to anchor the platelet to exposed collagen</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Anchoring to collagen via von Willebrand factor is the role of glycoprotein Ib, which mediates the adhesion step — the first event in primary haemostasis.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>It activates factor XII to initiate the intrinsic coagulation pathway</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Factor XII activation belongs to the intrinsic coagulation cascade (secondary haemostasis), not to primary platelet plug formation.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>It releases thromboxane A₂ to recruit additional platelets</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Thromboxane A₂ is synthesised via the cyclo-oxygenase pathway during platelet activation. It is not a function of the GP IIb/IIIa receptor.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>It binds fibrinogen to bridge adjacent platelets during aggregation</div>",
-                  "correct": true,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Correct. After activation, GP IIb/IIIa undergoes a conformational change and binds fibrinogen molecules, which bridge neighbouring platelets to build and stabilise the platelet plug.</div>",
-                    "notChosenFeedback": ""
-                  }
-                }
-              ],
-              "overallFeedback": [
-                {
-                  "from": 0,
-                  "to": 50,
-                  "feedback": "Remember the three steps: adhesion (GP Ib + vWF), activation (shape change, TXA₂), aggregation (GP IIb/IIIa + fibrinogen bridges). GP IIb/IIIa acts in the final step."
-                },
-                {
-                  "from": 51,
-                  "to": 100,
-                  "feedback": "Exactly. GP IIb/IIIa is the aggregation receptor — it binds fibrinogen to cross-link activated platelets into a plug."
-                }
-              ],
-              "behaviour": {
-                "enableRetry": true,
-                "enableSolutionsButton": true,
-                "enableCheckButton": true,
-                "type": "auto",
-                "singlePoint": false,
-                "randomAnswers": true,
-                "showSolutionsRequiresInput": true,
-                "confirmCheckDialog": false,
-                "confirmRetryDialog": false,
-                "autoCheck": false,
-                "passPercentage": 100,
-                "showScorePoints": true
-              },
-              "media": {
-                "disableImageZooming": false
-              },
-              "UI": {
-                "checkAnswerButton": "Check",
-                "submitAnswerButton": "Submit",
-                "showSolutionButton": "Show solution",
-                "tryAgainButton": "Retry"
-              }
-            },
-            "subContentId": "5526c1d7-8576-43f6-804f-3dff6503112f",
-            "metadata": {
-              "contentType": "Multiple Choice",
-              "license": "U",
-              "title": "During primary haemostasis, what is the",
-              "authors": [],
-              "changes": []
-            }
-          },
-          "visuals": {
-            "backgroundColor": "rgb(255, 255, 255)",
-            "boxShadow": true
-          },
-          "goto": {
-            "type": "timecode",
-            "visualize": false
-          }
-        },
-        {
-          "duration": {
-            "from": 764.4736666666668,
-            "to": 774.4736666666668
-          },
-          "pause": true,
-          "displayType": "poster",
-          "buttonOnMobile": false,
-          "label": "<p>During normal red cell breakdown, splenic macrophages split haemoglobin into hae</p>",
-          "x": 30,
-          "y": 30,
-          "width": 40,
-          "height": 25,
-          "libraryTitle": "Multiple Choice",
-          "action": {
-            "library": "H5P.MultiChoice 1.16",
-            "params": {
-              "question": "<p>During normal red cell breakdown, splenic macrophages split haemoglobin into haem and globin. If red cells burst inside vessels instead, which laboratory finding specifically distinguishes intravascular from extravascular haemolysis?</p>",
-              "answers": [
-                {
-                  "text": "<div>Decreased serum haptoglobin</div>",
-                  "correct": true,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Correct. In intravascular haemolysis, free haemoglobin spills into plasma and is immediately bound by haptoglobin, which is then cleared by the liver. Serum haptoglobin falls — often to undetectable levels — a finding not seen in normal extravascular breakdown.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Elevated unconjugated bilirubin</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Unconjugated bilirubin rises in both extravascular and intravascular haemolysis because both routes ultimately break down haem to bilirubin. It does not distinguish between the two.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Increased stercobilin in faeces</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Stercobilin increases whenever more bilirubin enters the gut via bile. This happens with any increase in red cell destruction and does not identify the site of haemolysis.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Raised serum ferritin</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Serum ferritin reflects total body iron stores and may rise with any increase in iron recycling from red cell breakdown, regardless of whether it is intravascular or extravascular.</div>",
-                    "notChosenFeedback": ""
-                  }
-                }
-              ],
-              "overallFeedback": [
-                {
-                  "from": 0,
-                  "to": 50,
-                  "feedback": "Revisit the narration: when red cells burst inside vessels, free haemoglobin binds and depletes haptoglobin. This is the specific marker that separates intravascular from extravascular haemolysis."
-                },
-                {
-                  "from": 51,
-                  "to": 100,
-                  "feedback": "Correct — a falling haptoglobin, often with haemoglobinuria, is the hallmark of intravascular haemolysis."
-                }
-              ],
-              "behaviour": {
-                "enableRetry": true,
-                "enableSolutionsButton": true,
-                "enableCheckButton": true,
-                "type": "auto",
-                "singlePoint": false,
-                "randomAnswers": true,
-                "showSolutionsRequiresInput": true,
-                "confirmCheckDialog": false,
-                "confirmRetryDialog": false,
-                "autoCheck": false,
-                "passPercentage": 100,
-                "showScorePoints": true
-              },
-              "media": {
-                "disableImageZooming": false
-              },
-              "UI": {
-                "checkAnswerButton": "Check",
-                "submitAnswerButton": "Submit",
-                "showSolutionButton": "Show solution",
-                "tryAgainButton": "Retry"
-              }
-            },
-            "subContentId": "f5acb62e-8a27-439a-b30d-13172297a7a2",
-            "metadata": {
-              "contentType": "Multiple Choice",
-              "license": "U",
-              "title": "During normal red cell breakdown, spleni",
-              "authors": [],
-              "changes": []
-            }
-          },
-          "visuals": {
-            "backgroundColor": "rgb(255, 255, 255)",
-            "boxShadow": true
-          },
-          "goto": {
-            "type": "timecode",
-            "visualize": false
-          }
-        },
-        {
-          "duration": {
-            "from": 961.0547500000001,
-            "to": 971.0547500000001
-          },
-          "pause": true,
-          "displayType": "poster",
-          "buttonOnMobile": false,
-          "label": "<p>Passive immunity produces lasting immunological memory because the recipient rec</p>",
+          "label": "<p>Thalassaemias are caused by structural mutations in the globin chain that produc</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -516,7 +272,7 @@
           "action": {
             "library": "H5P.TrueFalse 1.8",
             "params": {
-              "question": "<p>Passive immunity produces lasting immunological memory because the recipient receives ready-made antibodies.</p>",
+              "question": "<p>Thalassaemias are caused by structural mutations in the globin chain that produce an abnormal haemoglobin molecule.</p>",
               "correct": "false",
               "behaviour": {
                 "enableRetry": true,
@@ -534,16 +290,16 @@
                 "submitAnswer": "Submit",
                 "showSolutionButton": "Show solution",
                 "tryAgain": "Retry",
-                "wrongAnswerMessage": "The statement is false. Passive immunity provides ready-made antibodies that give immediate protection, but these degrade over weeks and leave no memory cells. Only active immunity — from infection or vaccination — activates the recipient's own B and T cells and produces lasting immunological memory.",
-                "correctAnswerMessage": "Correct. Passive immunity provides immediate but temporary protection. The transferred antibodies — such as maternal IgG crossing the placenta — degrade over weeks, and no memory cells are generated because the recipient's own immune system was never activated. Only active immunity, through infection or vaccination, produces memory.",
+                "wrongAnswerMessage": "This statement is false. Thalassaemias involve reduced quantity of normal globin chains, not structural mutations. HbS and HbC are examples of structural variants with an altered amino acid sequence. In thalassaemia, the chain itself is normal — the problem is under-production, leading to microcytic, hypochromic cells.",
+                "correctAnswerMessage": "Correct — this statement is false. Thalassaemias result from reduced production of structurally normal globin chains. The chains themselves are normal; there are simply too few of them, which is why the red cells come out small and pale. Structural variants like HbS and HbC are the ones with mutated chains.",
                 "scoreBarLabel": "You got :num out of :total points"
               }
             },
-            "subContentId": "53aa8e58-096e-40c3-a2af-16c3327e2139",
+            "subContentId": "c697e9fd-14b6-49ff-8d34-80240ccd5fdb",
             "metadata": {
               "contentType": "True/False Question",
               "license": "U",
-              "title": "Passive immunity produces lasting immuno",
+              "title": "Thalassaemias are caused by structural m",
               "authors": [],
               "changes": []
             }
@@ -559,13 +315,13 @@
         },
         {
           "duration": {
-            "from": 1146.6749583333335,
-            "to": 1156.6749583333335
+            "from": 695.1858333333332,
+            "to": 705.1858333333332
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A patient on heparin therapy has a prolonged activated partial thromboplastin ti</p>",
+          "label": "<p>What is the correct sequence of platelet events during primary haemostasis?</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -574,41 +330,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A patient on heparin therapy has a prolonged activated partial thromboplastin time (aPTT) but a normal prothrombin time (PT). Which part of the coagulation cascade does the aPTT evaluate?</p>",
+              "question": "<p>What is the correct sequence of platelet events during primary haemostasis?</p>",
               "answers": [
                 {
-                  "text": "<div>Extrinsic pathway only</div>",
+                  "text": "<div>Activation → Adhesion → Aggregation</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>The extrinsic pathway (tissue factor + factor VII) is assessed by the prothrombin time, not the aPTT.</div>",
+                    "chosenFeedback": "<div>Activation is not the first step. Platelets must first adhere to the damaged vessel wall before they can become activated and release their granule contents.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Intrinsic and common pathways</div>",
+                  "text": "<div>Aggregation → Activation → Adhesion</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Aggregation is the final step, not the first. Platelets cannot aggregate until they have adhered and been activated to expose the fibrinogen-binding receptor GP IIb/IIIa.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Adhesion → Activation → Aggregation</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. The aPTT evaluates the intrinsic pathway (factors XII, XI, IX, VIII) and the common pathway (factors X, V, prothrombin, fibrinogen). Heparin enhances antithrombin, which inhibits factors in both these segments, prolonging the aPTT while leaving the PT normal.</div>",
+                    "chosenFeedback": "<div>Correct. Platelets first adhere to exposed collagen via von Willebrand factor (GP Ib), then become activated — changing shape, releasing granules, and exposing phospholipid — and finally aggregate via fibrinogen bridges between GP IIb/IIIa receptors.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Common pathway only</div>",
+                  "text": "<div>Adhesion → Aggregation → Activation</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>The common pathway (factors X, V, prothrombin, fibrinogen) is shared by both tests. A defect in the common pathway alone would prolong both PT and aPTT, not just the aPTT.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Extrinsic and common pathways</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>The extrinsic and common pathways are assessed by the prothrombin time, which is used to monitor warfarin, not heparin.</div>",
+                    "chosenFeedback": "<div>Activation must precede aggregation. Platelets need to release ADP and thromboxane A2 from their granules and expose GP IIb/IIIa before fibrinogen can cross-link them into a plug.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -617,12 +373,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Remember the mapping: PT = extrinsic + common (warfarin); aPTT = intrinsic + common (heparin). Both share the common pathway, so a pure common-pathway defect prolongs both tests."
+                  "feedback": "The sequence is: Adhesion (platelets stick via vWF and GP Ib), Activation (shape change, granule release, phospholipid exposure), Aggregation (fibrinogen bridges via GP IIb/IIIa recruit more platelets into a plug)."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Well done. PT monitors warfarin (extrinsic + common) and aPTT monitors heparin (intrinsic + common) — a fundamental mapping for interpreting coagulation screens."
+                  "feedback": "Right. Adhesion → Activation → Aggregation is the foundation of primary haemostasis and is what the bleeding time test measures."
                 }
               ],
               "behaviour": {
@@ -649,11 +405,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "02abbf33-19fa-41fa-94a7-d04d6d1a06f6",
+            "subContentId": "0ddd0e40-b3aa-4260-a3a1-c307e7ed1886",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A patient on heparin therapy has a prolo",
+              "title": "What is the correct sequence of platelet",
               "authors": [],
               "changes": []
             }
@@ -669,13 +425,13 @@
         },
         {
           "duration": {
-            "from": 1426.2790000000002,
-            "to": 1436.2790000000002
+            "from": 897.5447083333332,
+            "to": 907.5447083333332
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A Rh-negative mother delivers her first Rh-positive baby. What is the principal </p>",
+          "label": "<p>In chronic kidney disease, anaemia develops primarily because:</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -684,41 +440,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A Rh-negative mother delivers her first Rh-positive baby. What is the principal reason anti-D immunoglobulin is given within 72 hours of delivery?</p>",
+              "question": "<p>In chronic kidney disease, anaemia develops primarily because:</p>",
               "answers": [
                 {
-                  "text": "<div>To stimulate the mother's immune system to produce her own protective anti-D antibodies</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>The purpose is the opposite — to prevent the mother from mounting her own anti-D response, which would endanger future Rh-positive pregnancies.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>To provide the newborn with passive immunity against haemolytic disease</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Anti-D immunoglobulin is given to the mother, not the newborn. It acts by clearing foetal red cells from the mother's circulation.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>To destroy foetal Rh-positive cells in the mother's circulation before she mounts an immune response</div>",
+                  "text": "<div>Erythropoietin production by the kidney is reduced</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Foetal Rh-positive cells enter the mother's blood at delivery. Anti-D immunoglobulin destroys them before her immune system recognises the D antigen, preventing sensitisation and protecting future Rh-positive pregnancies from haemolytic disease.</div>",
+                    "chosenFeedback": "<div>Correct. The peritubular cells of the renal cortex are the body's oxygen sensor. When they are destroyed in chronic kidney disease, erythropoietin production falls and the bone marrow loses its main stimulus for red cell production.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>To treat anaemia in the newborn caused by ABO incompatibility</div>",
+                  "text": "<div>The bone marrow is replaced by fibrous tissue</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Anti-D immunoglobulin addresses Rh incompatibility, not ABO. It is given to the mother to prevent sensitisation, not to the newborn to treat anaemia.</div>",
+                    "chosenFeedback": "<div>Marrow fibrosis (myelofibrosis) is a separate condition. In chronic kidney disease, the marrow itself is intact but receives inadequate erythropoietin stimulation from the damaged kidneys.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Dietary iron absorption in the gut is blocked</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Iron absorption occurs in the duodenum and is not directly impaired by kidney disease. The primary issue in CKD is the loss of erythropoietin, the hormone that drives red cell production.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Red cells are destroyed more rapidly in the spleen</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Increased splenic destruction (hypersplenism) can cause anaemia, but it is not the mechanism in chronic kidney disease. In CKD, the problem is underproduction of red cells due to insufficient erythropoietin.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -727,12 +483,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Revisit the mechanism: anti-D immunoglobulin given to the mother destroys foetal Rh-positive cells in her circulation before her immune system can produce its own anti-D, thereby preventing sensitisation."
+                  "feedback": "In the erythropoietin feedback loop, the kidney is the oxygen sensor. Chronic kidney disease destroys this sensor, so erythropoietin falls and the marrow cannot maintain adequate red cell production."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Exactly. Anti-D immunoglobulin is prophylaxis — it clears foetal cells before the mother can mount a primary immune response, preventing sensitisation and HDFN in future pregnancies."
+                  "feedback": "Exactly. The erythropoietin feedback loop (kidney senses low O₂ → releases EPO → marrow makes more red cells) breaks at the sensor in CKD, which is why recombinant EPO is a key treatment."
                 }
               ],
               "behaviour": {
@@ -759,11 +515,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "83529795-810b-4d7f-8753-4fb279b3be0a",
+            "subContentId": "355eb18e-db76-47ac-b216-e5a5877cc45c",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A Rh-negative mother delivers her first",
+              "title": "In chronic kidney disease, anaemia devel",
               "authors": [],
               "changes": []
             }
@@ -779,13 +535,71 @@
         },
         {
           "duration": {
-            "from": 1625.3769166666668,
-            "to": 1635.3769166666668
+            "from": 1117.9964166666666,
+            "to": 1127.9964166666666
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A patient with hereditary spherocytosis undergoes an osmotic fragility test. Com</p>",
+          "label": "<p>Passive immunity provides immediate protection but does not leave lasting immuno</p>",
+          "x": 30,
+          "y": 30,
+          "width": 40,
+          "height": 25,
+          "libraryTitle": "True/False Question",
+          "action": {
+            "library": "H5P.TrueFalse 1.8",
+            "params": {
+              "question": "<p>Passive immunity provides immediate protection but does not leave lasting immunological memory.</p>",
+              "correct": "true",
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false
+              },
+              "l10n": {
+                "trueText": "True",
+                "falseText": "False",
+                "score": "You got @score of @total points",
+                "checkAnswer": "Check",
+                "submitAnswer": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgain": "Retry",
+                "wrongAnswerMessage": "This statement is true. Passive immunity is temporary because the antibodies come from an outside source, not from the recipient's own immune system. Without activation of the recipient's B and T lymphocytes, no memory cells are produced, so protection wanes as the transferred antibodies are cleared. Active immunity — from infection or vaccination — is what builds lasting memory.",
+                "correctAnswerMessage": "Correct. Passive immunity delivers ready-made antibodies from an external source — maternal IgG crossing the placenta, protective antibodies in breast milk, or injected antiserum after a dirty wound. It acts at once but fades, because the recipient's own B and T cells were never activated and no memory cells were formed.",
+                "scoreBarLabel": "You got :num out of :total points"
+              }
+            },
+            "subContentId": "0d9c37d1-7717-46a7-904c-ddfe7a8f82de",
+            "metadata": {
+              "contentType": "True/False Question",
+              "license": "U",
+              "title": "Passive immunity provides immediate prot",
+              "authors": [],
+              "changes": []
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "goto": {
+            "type": "timecode",
+            "visualize": false
+          }
+        },
+        {
+          "duration": {
+            "from": 1272.3980833333335,
+            "to": 1282.3980833333335
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "label": "<p>The bleeding time test specifically assesses the adequacy of which stage of haem</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -794,41 +608,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A patient with hereditary spherocytosis undergoes an osmotic fragility test. Compared to normal red cells, spherocytes will:</p>",
+              "question": "<p>The bleeding time test specifically assesses the adequacy of which stage of haemostasis?</p>",
               "answers": [
                 {
-                  "text": "<div>Resist lysis in hypotonic saline because their rigid membrane is mechanically stronger</div>",
+                  "text": "<div>Vascular spasm</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Although spherocytes are rigid, osmotic fragility depends on the surface-area-to-volume ratio, not mechanical strength. A sphere has the smallest surface area for its volume, leaving no spare membrane to accommodate swelling.</div>",
+                    "chosenFeedback": "<div>Vascular spasm is the first stage — smooth muscle contraction driven by local reflexes, endothelin, and platelet substances. It is not directly measured by the bleeding time test.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Lyse at higher saline concentrations because they have less spare membrane to accommodate swelling</div>",
+                  "text": "<div>Platelet plug formation</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. A normal biconcave disc has surplus membrane that allows it to swell considerably before bursting. A spherocyte is already near-spherical with minimal spare membrane, so it lyses at higher (less hypotonic) saline concentrations — that is, its osmotic fragility is increased.</div>",
+                    "chosenFeedback": "<div>Correct. The bleeding time measures how quickly a small skin puncture stops bleeding, which depends on platelets adhering, activating, and aggregating into a plug. It is prolonged when platelet number or function is impaired.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Show no difference because osmotic fragility depends on haemoglobin content, not cell shape</div>",
+                  "text": "<div>Coagulation cascade activation</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Osmotic fragility reflects the cell's surface-area-to-volume ratio, which is determined by shape, not by haemoglobin content. Shape dictates how much a cell can swell before the membrane ruptures.</div>",
+                    "chosenFeedback": "<div>The coagulation cascade (fibrin clot formation) is assessed by the clotting time, prothrombin time, and activated partial thromboplastin time — not by the bleeding time.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Lyse only in distilled water because the spectrin defect blocks all transmembrane ion channels</div>",
+                  "text": "<div>Fibrinolysis</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Spectrin is a cytoskeletal protein, not an ion channel. Spherocytes have increased fragility and lyse well before distilled water is reached — at about 0.65% saline compared to 0.5% for normal cells.</div>",
+                    "chosenFeedback": "<div>Fibrinolysis is the dissolution of the clot after healing. It occurs later and is assessed by different tests such as fibrin degradation products, not by the bleeding time.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -837,12 +651,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Remember: osmotic fragility reflects surface area relative to volume. A normal biconcave disc has surplus membrane and can swell before bursting; a spherocyte has almost none and bursts at milder dilutions."
+                  "feedback": "Remember: the bleeding time test measures the platelet plug — the second stage of haemostasis. The coagulation cascade is measured by clotting time, PT, and aPTT. Matching the correct test to the correct stage helps localise the site of the bleeding defect."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct — the spherocyte's near-spherical shape leaves no spare membrane, so it lyses earlier than a normal biconcave disc. This is the basis of increased osmotic fragility in hereditary spherocytosis."
+                  "feedback": "Right. Bleeding time = platelet plug (primary haemostasis). Clotting time, PT, and aPTT = coagulation cascade (secondary haemostasis). This distinction is essential for localising a bleeding problem."
                 }
               ],
               "behaviour": {
@@ -869,11 +683,451 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "8b2ba46c-92f0-4142-9dd0-9968e798def9",
+            "subContentId": "a5b5e2d6-977c-4aa9-b9c7-dbb6ea16d00e",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A patient with hereditary spherocytosis",
+              "title": "The bleeding time test specifically asse",
+              "authors": [],
+              "changes": []
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "goto": {
+            "type": "timecode",
+            "visualize": false
+          }
+        },
+        {
+          "duration": {
+            "from": 1466.0059583333336,
+            "to": 1476.0059583333336
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "label": "<p>Which of the following is the most common cause of microcytic, hypochromic anaem</p>",
+          "x": 30,
+          "y": 30,
+          "width": 40,
+          "height": 25,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>Which of the following is the most common cause of microcytic, hypochromic anaemia?</p>",
+              "answers": [
+                {
+                  "text": "<div>Vitamin B12 deficiency</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>B12 deficiency causes megaloblastic (macrocytic) anaemia, not microcytic. It disrupts DNA synthesis, producing abnormally large red cell precursors.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Chronic kidney disease</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Chronic kidney disease typically causes normocytic, normochromic anaemia due to reduced erythropoietin. The red cells are normal in size and colour.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Iron deficiency</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Correct. Iron deficiency is the most common cause of microcytic, hypochromic anaemia worldwide. Without adequate iron, haem synthesis is impaired, producing red cells that are both smaller and paler than normal.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Hypothyroidism</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Hypothyroidism causes non-megaloblastic macrocytic anaemia, with red cells that are larger than normal, not smaller.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "Microcytic (small) and hypochromic (pale) red cells point to a defect in haemoglobin synthesis. Iron deficiency is the most common cause; others include thalassaemia, sideroblastic anaemia, and lead poisoning."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Well done. The opening case in this module — the sister with spoon-shaped nails, pale conjunctivae, and small pale cells — is a classic presentation of iron deficiency anaemia."
+                }
+              ],
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry"
+              }
+            },
+            "subContentId": "8b850e43-437b-496b-a998-26411baabbeb",
+            "metadata": {
+              "contentType": "Multiple Choice",
+              "license": "U",
+              "title": "Which of the following is the most commo",
+              "authors": [],
+              "changes": []
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "goto": {
+            "type": "timecode",
+            "visualize": false
+          }
+        },
+        {
+          "duration": {
+            "from": 1611.7498750000004,
+            "to": 1621.7498750000004
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "label": "<p>Anti-D antibodies can cross the placenta and cause haemolytic disease of the new</p>",
+          "x": 30,
+          "y": 30,
+          "width": 40,
+          "height": 25,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>Anti-D antibodies can cross the placenta and cause haemolytic disease of the newborn because they belong to which immunoglobulin class?</p>",
+              "answers": [
+                {
+                  "text": "<div>IgG</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Correct. Anti-D is an IgG antibody, small enough to cross the placenta. In a sensitised Rh-negative mother carrying a Rh-positive foetus, these IgG antibodies enter the foetal circulation and destroy foetal red cells. This is prevented by giving anti-D immunoglobulin at 28 weeks and within 72 hours of delivery.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>IgM</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>ABO antibodies are IgM, which is too large to cross the placenta. This is why ABO incompatibility rarely causes severe haemolytic disease of the newborn, in contrast to Rh incompatibility.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>IgA</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>IgA is the predominant immunoglobulin in mucosal secretions and breast milk. It does not cross the placenta and is not involved in haemolytic disease of the newborn.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>IgE</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>IgE mediates type I hypersensitivity (allergic) reactions by binding to mast cells and basophils. It plays no role in haemolytic disease of the newborn.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "Remember: ABO antibodies are IgM (cannot cross the placenta). Rh anti-D antibodies are IgG (can cross the placenta). This single difference explains why Rh incompatibility, not ABO, is the major cause of haemolytic disease of the foetus and newborn."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Exactly. The IgG class of anti-D antibodies is the key to understanding Rh haemolytic disease — and why anti-D immunoglobulin prophylaxis can prevent sensitisation."
+                }
+              ],
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry"
+              }
+            },
+            "subContentId": "84b7d1db-084e-48a2-8e71-2254667b6bab",
+            "metadata": {
+              "contentType": "Multiple Choice",
+              "license": "U",
+              "title": "Anti-D antibodies can cross the placenta",
+              "authors": [],
+              "changes": []
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "goto": {
+            "type": "timecode",
+            "visualize": false
+          }
+        },
+        {
+          "duration": {
+            "from": 1929.9658333333336,
+            "to": 1939.9658333333336
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "label": "<p>A patient with haemophilia is expected to show which combination of bleeding tim</p>",
+          "x": 30,
+          "y": 30,
+          "width": 40,
+          "height": 25,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>A patient with haemophilia is expected to show which combination of bleeding time (BT) and clotting time (CT)?</p>",
+              "answers": [
+                {
+                  "text": "<div>Prolonged BT, normal CT</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>A prolonged BT with normal CT would point to a platelet or vascular problem, not a clotting factor deficiency. Haemophilia does not affect the platelet plug.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Normal BT, prolonged CT</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Correct. Haemophilia is a clotting factor deficiency. The platelet plug forms normally (so BT is normal), but the fibrin reinforcement fails (so CT is prolonged). This is the hallmark of a factor-type bleeding disorder.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Prolonged BT, prolonged CT</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Both tests prolonged together suggests a combined defect — for example, disseminated intravascular coagulation. In pure haemophilia, platelet function is intact, so BT remains normal.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Normal BT, normal CT</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>A patient with haemophilia has a clotting factor deficiency that must prolong the CT. Normal results for both tests would rule out haemophilia.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "The key distinction: bleeding time measures the platelet plug (normal in haemophilia), while clotting time measures the coagulation cascade (prolonged in haemophilia, because the missing factor prevents fibrin reinforcement of the plug)."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Right. BT tests the platelet plug; CT tests the coagulation cascade. In haemophilia, only the cascade is defective, so BT is normal and CT is prolonged."
+                }
+              ],
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry"
+              }
+            },
+            "subContentId": "57c95f57-079f-4b1d-b806-3de3235b843b",
+            "metadata": {
+              "contentType": "Multiple Choice",
+              "license": "U",
+              "title": "A patient with haemophilia is expected t",
+              "authors": [],
+              "changes": []
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "goto": {
+            "type": "timecode",
+            "visualize": false
+          }
+        },
+        {
+          "duration": {
+            "from": 2360.4510833333334,
+            "to": 2370.4510833333334
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "label": "<p>In an anaemic patient, a persistently low reticulocyte count most likely indicat</p>",
+          "x": 30,
+          "y": 30,
+          "width": 40,
+          "height": 25,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>In an anaemic patient, a persistently low reticulocyte count most likely indicates:</p>",
+              "answers": [
+                {
+                  "text": "<div>Active haemolysis with adequate marrow compensation</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Active haemolysis with adequate marrow compensation would produce a HIGH reticulocyte count, as the marrow increases its output to replace destroyed cells. A low count means the marrow is failing to respond.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Inadequate bone marrow response to the anaemia</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Correct. A low reticulocyte count in an anaemic patient means the marrow is not producing enough new red cells. This pattern is seen in aplastic anaemia, marrow infiltration, chronic kidney disease, and untreated nutritional deficiencies such as B12 or folate deficiency.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Successful response to recent iron therapy</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>A successful response to iron therapy would raise the reticulocyte count — the reticulocyte peak at 5–10 days is the first evidence that the marrow is using the iron, even before haemoglobin rises.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Normal physiological red cell turnover</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Normal reticulocyte count is 0.5–1.5%. In anaemia, the marrow should compensate by increasing output above this range. A count that stays in or below the normal range in an anaemic patient is inappropriately low.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "A low reticulocyte count in anaemia = the marrow is not responding. A rising count = the marrow is compensating (as in haemolysis, blood loss, or response to treatment). This distinction is the main clinical use of the reticulocyte count."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Exactly. The reticulocyte count is the single most useful test for separating production-failure anaemias (low count) from destruction or blood-loss anaemias (high count)."
+                }
+              ],
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry"
+              }
+            },
+            "subContentId": "ee051e37-0fe8-499d-924f-7f60d6294c95",
+            "metadata": {
+              "contentType": "Multiple Choice",
+              "license": "U",
+              "title": "In an anaemic patient, a persistently lo",
               "authors": [],
               "changes": []
             }
@@ -899,84 +1153,84 @@
         },
         {
           "time": 69,
-          "label": "Blood is a connective tissue."
+          "label": "Blood is a connective tissue, cells suspended in a fluid…"
         },
         {
-          "time": 155,
-          "label": "Total plasma protein is six to eight grams per decilitre."
+          "time": 179,
+          "label": "Total plasma protein normally runs between six and eight…"
         },
         {
-          "time": 229,
-          "label": "The red cell is the most numerous cell in the body, about…"
+          "time": 298,
+          "label": "The red blood cell is the most numerous cell in the body,…"
         },
         {
-          "time": 326,
-          "label": "Haemoglobin, the oxygen-carrying protein inside red cells…"
+          "time": 388,
+          "label": "Haemoglobin is the molecule whose concentration tells us…"
         },
         {
-          "time": 418,
+          "time": 490,
           "label": "White blood cells are the mobile units of defence."
         },
         {
-          "time": 495,
-          "label": "A platelet is a fragment, not a cell."
+          "time": 604,
+          "label": "A platelet isn't actually a whole cell."
         },
         {
-          "time": 593,
+          "time": 696,
           "label": "Every red cell begins as a haematopoietic stem cell in th…"
         },
         {
-          "time": 681,
-          "label": "Haemoglobin is built on two branches that run in step."
+          "time": 770,
+          "label": "Haemoglobin is built inside the developing red blood cell…"
         },
         {
-          "time": 764,
+          "time": 898,
           "label": "White cells come from the same stem-cell trunk as red cel…"
         },
         {
-          "time": 869,
-          "label": "Immunity is the body's ability to resist infection and re…"
+          "time": 1003,
+          "label": "Immunity is the body's ability to resist infection, and t…"
         },
         {
-          "time": 962,
-          "label": "Platelets are made in an unusual way."
+          "time": 1119,
+          "label": "Platelets are made in a way unlike any other cell in the…"
         },
         {
-          "time": 1057,
-          "label": "Haemostasis is the body's way of stopping bleeding."
+          "time": 1192,
+          "label": "Haemostasis is simply how the body stops bleeding after a…"
         },
         {
-          "time": 1147,
-          "label": "Anaemia is a fall in the oxygen-carrying capacity of blood."
+          "time": 1273,
+          "label": "Anaemia means the blood is carrying less oxygen than it s…"
         },
         {
-          "time": 1231,
-          "label": "Bleeding disorders can be sorted by the pattern of bleedi…"
+          "time": 1376,
+          "label": "Bleeding disorders fall into three groups, depending on w…"
         },
         {
-          "time": 1325,
-          "label": "A blood group is an inherited antigen on the red cell."
+          "time": 1467,
+          "label": "Blood groups are inherited markers on the surface of red…"
         },
         {
-          "time": 1426,
-          "label": "This competency is a skill, so you will perform each esti…"
+          "time": 1612,
+          "label": "This competency is a skill."
         },
         {
-          "time": 1516,
+          "time": 1931,
           "label": "Each of these three tests turns red-cell physiology into…"
         },
         {
-          "time": 1625,
-          "label": "Two counts complete the bench: reticulocytes and platelets."
+          "time": 2023,
+          "label": "Two counts finish off the bench work, and both are harder…"
         },
         {
-          "time": 1707,
+          "time": 2361,
           "label": "We began this module with one family and three questions."
         }
       ],
       "endscreens": [
         {
-          "time": 1875,
+          "time": 2490,
           "label": "End"
         }
       ]
@@ -988,7 +1242,7 @@
           "intro": "Course summary",
           "summaries": [
             {
-              "subContentId": "9c5baa74-b765-4092-a976-f158634d8c69",
+              "subContentId": "57d4510e-4dfe-48d1-aae9-9fb12f0f864d",
               "tip": "",
               "summary": [
                 "Review the video interactions to check your understanding."
@@ -1011,7 +1265,7 @@
           "tipButtonLabel": "Show tip",
           "scoreLabel": "False statements:"
         },
-        "subContentId": "a7591785-ab56-45ee-bef6-93e498441c6b",
+        "subContentId": "4b089d86-c625-4408-87b1-3760b3f0c059",
         "metadata": {
           "contentType": "Summary",
           "license": "U",

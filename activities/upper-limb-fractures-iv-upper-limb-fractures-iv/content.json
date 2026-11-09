@@ -3,8 +3,8 @@
     "video": {
       "files": [
         {
-          "path": "https://vdo.cbme.in/bdb4cd65-14cf-4409-9928-d267cc2727b4/playlist.m3u8",
-          "mime": "application/vnd.apple.mpegurl",
+          "path": "https://cdn.cbme.in/videos/upper-limb-fractures-iv-upper-limb-fractures/v2/video.mp4",
+          "mime": "video/mp4",
           "copyright": {
             "license": "U"
           }
@@ -13,7 +13,7 @@
       "startScreenOptions": {
         "title": "OR2.1-6 | Upper Limb Fractures — Interactive Lecture",
         "hideStartTitle": false,
-        "shortStartDescription": "Interactive lecture with 5 embedded questions for OR2.1-OR2.8."
+        "shortStartDescription": "Interactive lecture with 6 embedded questions for OR2.1-OR2.6."
       },
       "textTracks": {
         "videoTrack": [
@@ -22,31 +22,7 @@
             "kind": "subtitles",
             "srcLang": "en",
             "track": {
-              "path": "https://orthopaedics.cbme.in/cc/videos/upper-limb-fractures-iv-upper-limb-fractures/v1/cc-en.vtt",
-              "mime": "text/vtt",
-              "copyright": {
-                "license": "U"
-              }
-            }
-          },
-          {
-            "label": "Hindi",
-            "kind": "subtitles",
-            "srcLang": "hi",
-            "track": {
-              "path": "https://orthopaedics.cbme.in/cc/videos/upper-limb-fractures-iv-upper-limb-fractures/v1/cc-hi.vtt",
-              "mime": "text/vtt",
-              "copyright": {
-                "license": "U"
-              }
-            }
-          },
-          {
-            "label": "Tamil",
-            "kind": "subtitles",
-            "srcLang": "ta",
-            "track": {
-              "path": "https://orthopaedics.cbme.in/cc/videos/upper-limb-fractures-iv-upper-limb-fractures/v1/cc-ta.vtt",
+              "path": "https://orthopaedics.cbme.in/cc/videos/upper-limb-fractures-iv-upper-limb-fractures/v2/cc-en.vtt",
               "mime": "text/vtt",
               "copyright": {
                 "license": "U"
@@ -61,13 +37,13 @@
       "interactions": [
         {
           "duration": {
-            "from": 214.225,
-            "to": 224.225
+            "from": 148.90654166666667,
+            "to": 158.90654166666667
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>In a displaced mid-shaft clavicle fracture, which muscle is primarily responsibl</p>",
+          "label": "<p>In a mid-shaft clavicle fracture, which muscle is responsible for pulling the me</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -76,14 +52,23 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>In a displaced mid-shaft clavicle fracture, which muscle is primarily responsible for pulling the medial fragment upward and posteriorly?</p>",
+              "question": "<p>In a mid-shaft clavicle fracture, which muscle is responsible for pulling the medial (proximal) fragment superiorly?</p>",
               "answers": [
                 {
-                  "text": "<div>Deltoid</div>",
+                  "text": "<div>Sternocleidomastoid</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Correct. The sternocleidomastoid inserts on the medial third of the clavicle and displaces the proximal fragment upward, while the weight of the arm and the pectoralis major pull the distal fragment downward and medially.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Trapezius</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>The deltoid acts on the distal fragment along with the weight of the arm, pulling it downward. It does not elevate the medial fragment.</div>",
+                    "chosenFeedback": "<div>Incorrect. The trapezius inserts on the lateral third of the clavicle and the acromion. It is the sternocleidomastoid that pulls the medial fragment superiorly in a mid-shaft clavicle fracture.</div>",
                     "notChosenFeedback": ""
                   }
                 },
@@ -92,25 +77,16 @@
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Pectoralis major, together with arm weight, displaces the distal fragment downward and medially. It does not pull the medial fragment upward.</div>",
+                    "chosenFeedback": "<div>Incorrect. The pectoralis major acts on the lateral (distal) fragment, pulling it downward and medially. The sternocleidomastoid is the muscle responsible for superior displacement of the medial fragment.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Trapezius</div>",
-                  "correct": true,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Correct! The trapezius pulls the medial fragment upward and posteriorly, while arm weight and pectoralis major drag the distal fragment down, producing the classic step deformity and shortening.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Biceps brachii</div>",
+                  "text": "<div>Deltoid</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Biceps brachii acts on the elbow and forearm (flexion and supination) and has no direct attachment to the clavicle. It plays no role in clavicle fracture displacement.</div>",
+                    "chosenFeedback": "<div>Incorrect. The deltoid originates from the lateral clavicle and acromion but does not displace the medial fragment. The sternocleidomastoid elevates the proximal fragment through its medial clavicular attachment.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -119,12 +95,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The trapezius pulls the medial fragment upward and posteriorly. The distal fragment is displaced downward by the combined effect of arm weight, pectoralis major, and deltoid — producing the shortening and step deformity seen clinically."
+                  "feedback": "Review the muscle attachments: sternocleidomastoid pulls the medial fragment up, while pectoralis major and the weight of the arm pull the lateral fragment down and inward."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct! The trapezius elevates the medial fragment while arm weight, pectoralis major, and deltoid depress the distal fragment — this opposing pull creates the visible step deformity and shortening characteristic of displaced mid-shaft clavicle fractures."
+                  "feedback": "Well done! Understanding displacement forces helps predict the clinical deformity on examination and guides reduction technique."
                 }
               ],
               "behaviour": {
@@ -151,11 +127,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "8182899e-8563-469c-83d1-690d8682d7e8",
+            "subContentId": "367d4045-2de1-4931-9b30-9c605ec83270",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "In a displaced mid-shaft clavicle fractu",
+              "title": "In a mid-shaft clavicle fracture, which",
               "authors": [],
               "changes": []
             }
@@ -171,13 +147,13 @@
         },
         {
           "duration": {
-            "from": 421.875,
-            "to": 431.875
+            "from": 264.82004166666667,
+            "to": 274.82004166666667
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>In Neer's subclassification of lateral third clavicle fractures, which type carr</p>",
+          "label": "<p>Which specific examination must be performed before and after every proximal hum</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -186,41 +162,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>In Neer's subclassification of lateral third clavicle fractures, which type carries the highest non-union risk, approaching 30–40%?</p>",
+              "question": "<p>Which specific examination must be performed before and after every proximal humerus fracture reduction to assess the nerve most at risk?</p>",
               "answers": [
                 {
-                  "text": "<div>Type I — minimal displacement with intact coracoclavicular ligaments</div>",
+                  "text": "<div>Wrist extension and first dorsal web space sensation</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Type I fractures are stable because the coracoclavicular ligaments remain intact, keeping the fragments anchored. Non-union risk is low in this subtype.</div>",
+                    "chosenFeedback": "<div>Incorrect. These test the radial nerve, which is at risk in humeral shaft fractures, not proximal humerus fractures. The nerve vulnerable around the surgical neck is the axillary nerve.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Type II — displaced fracture with torn coracoclavicular ligaments</div>",
+                  "text": "<div>Regimental badge area sensation and deltoid contraction</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct! Disruption of the conoid and trapezoid ligaments removes the stabilising anchor to the coracoid process, leaving the fracture unstable and displaced — this drives the 30–40% non-union rate.</div>",
+                    "chosenFeedback": "<div>Correct. The axillary nerve wraps around the surgical neck of the humerus. Testing sensation over the lateral shoulder (regimental badge area) and checking deltoid contraction is mandatory before and after every manipulation — both clinically and medico-legally.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Type III — fracture extending into the acromioclavicular joint</div>",
+                  "text": "<div>Grip strength and finger abduction</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Type III fractures involve the articular surface of the AC joint but do not carry the highest non-union risk in Neer's classification. Type II, with its ligament disruption, is the high-risk subtype.</div>",
+                    "chosenFeedback": "<div>Incorrect. These test the median and ulnar nerves respectively. The nerve at risk in proximal humerus fractures is the axillary nerve, assessed by regimental badge area sensation and deltoid contraction.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Allman Group III — medial third fracture</div>",
+                  "text": "<div>Radial pulse and capillary refill time</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>This refers to the Allman classification (medial third), not Neer's lateral-third subclassification. Medial fractures are rare and generally stabilised by the costoclavicular ligament.</div>",
+                    "chosenFeedback": "<div>Incorrect. While vascular assessment matters, a normal radial pulse does not rule out subclavian vessel injury. The specific mandatory check here is the axillary nerve examination — regimental badge sensation and deltoid function.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -229,12 +205,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Neer Type II fractures of the lateral third have torn coracoclavicular ligaments (conoid and trapezoid), making the fracture unstable and displaced. This instability drives a 30–40% non-union rate and typically warrants surgical fixation."
+                  "feedback": "The axillary nerve wraps around the surgical neck and is the structure most at risk. Always test the regimental badge area for sensation and the deltoid for contraction, before and after every manipulation."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct! Neer Type II lateral clavicle fractures lose the stabilising effect of the coracoclavicular ligaments, resulting in instability and a non-union rate of 30–40%. This is why operative fixation is usually recommended for this subtype."
+                  "feedback": "Exactly right. This check is both a clinical and medico-legal discipline — document axillary nerve status every single time."
                 }
               ],
               "behaviour": {
@@ -261,11 +237,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "6bf40334-196f-4626-8461-0b7c1fb6dbce",
+            "subContentId": "acae2b45-93e1-4ce0-892a-45fe67c601fd",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "In Neer's subclassification of lateral t",
+              "title": "Which specific examination must be perfo",
               "authors": [],
               "changes": []
             }
@@ -281,13 +257,13 @@
         },
         {
           "duration": {
-            "from": 604.5749999999999,
-            "to": 614.5749999999999
+            "from": 377.9218333333333,
+            "to": 387.9218333333333
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A 28-year-old patient has a minimally displaced mid-shaft clavicle fracture with</p>",
+          "label": "<p>A 60-year-old woman falls on her outstretched hand. Examination reveals a dinner</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -296,41 +272,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A 28-year-old patient has a minimally displaced mid-shaft clavicle fracture with 1.5 cm of shortening and bone ends still in contact. There is no skin compromise. Which management approach is most appropriate?</p>",
+              "question": "<p>A 60-year-old woman falls on her outstretched hand. Examination reveals a dinner-fork deformity of the wrist with dorsal angulation of the distal fragment. Which fracture pattern does this represent?</p>",
               "answers": [
                 {
-                  "text": "<div>Broad-arm sling with pendulum exercises starting at two weeks</div>",
+                  "text": "<div>Smith fracture</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Incorrect. A Smith fracture shows volar angulation of the distal fragment, producing a garden-spade deformity — the reverse of what is described here.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Barton fracture</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Incorrect. A Barton fracture involves the articular margin of the distal radius and is an intra-articular injury. The dinner-fork deformity with dorsal angulation is the hallmark of a Colles fracture.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Colles fracture</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct! With less than 2 cm shortening, maintained bone contact, and no skin compromise, this fracture has favourable features for non-operative management. Pendulum exercises begin at two weeks, with full physiotherapy after union around six weeks.</div>",
+                    "chosenFeedback": "<div>Correct. A Colles fracture shows dorsal angulation of the distal radius fragment, producing the classic dinner-fork deformity when viewed from the side. Smith fracture is the reverse — volar angulation with a garden-spade deformity.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Figure-of-eight bandage for six weeks</div>",
+                  "text": "<div>Galeazzi fracture-dislocation</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>The figure-of-eight bandage is no longer recommended. Evidence shows it does not reduce displacement and causes pressure sores in the axilla. A broad-arm sling is the current standard for non-operative management.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Immediate open reduction and plate fixation</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Operative fixation is reserved for high-risk features: shortening ≥2 cm, complete displacement, skin tenting, open fractures, bilateral fractures, floating shoulder, or polytrauma. This fracture does not meet those criteria.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Intramedullary nail fixation</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Intramedullary nailing is a surgical option reserved for fractures meeting operative indications. This fracture has favourable characteristics and does not warrant surgical intervention.</div>",
+                    "chosenFeedback": "<div>Incorrect. A Galeazzi fracture-dislocation involves the radial shaft (not the distal end) combined with disruption of the distal radioulnar joint. The dinner-fork deformity with dorsal angulation is characteristic of a Colles fracture.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -339,12 +315,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "With shortening under 2 cm, bone ends still in contact, and no skin compromise, this fracture meets criteria for non-operative management. The standard is a broad-arm sling (not a figure-of-eight bandage), with pendulum exercises from two weeks and full physiotherapy after union."
+                  "feedback": "The dinner-fork deformity with dorsal angulation is the hallmark of a Colles fracture. Smith fracture shows the opposite — volar angulation with a garden-spade deformity."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct! This fracture has favourable prognostic features — shortening under 2 cm, bone contact maintained, no skin compromise — so conservative management with a broad-arm sling is appropriate. Remember: figure-of-eight bandages are no longer used."
+                  "feedback": "Well done! Remember the pair: Colles = dorsal angulation = dinner-fork; Smith = volar angulation = garden-spade."
                 }
               ],
               "behaviour": {
@@ -371,11 +347,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "b0027630-22bc-4581-9ba9-97b361931d33",
+            "subContentId": "2b3f2202-c926-427d-8d43-133b43574162",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A 28-year-old patient has a minimally di",
+              "title": "A 60-year-old woman falls on her outstre",
               "authors": [],
               "changes": []
             }
@@ -391,101 +367,49 @@
         },
         {
           "duration": {
-            "from": 716.55,
-            "to": 726.55
+            "from": 524.9209166666667,
+            "to": 534.9209166666667
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A 40-year-old smoker sustains a comminuted mid-shaft clavicle fracture with 2.5 </p>",
+          "label": "<p>In the Neer classification of proximal humerus fractures, a fragment qualifies a</p>",
           "x": 30,
           "y": 30,
           "width": 40,
           "height": 25,
-          "libraryTitle": "Multiple Choice",
+          "libraryTitle": "True/False Question",
           "action": {
-            "library": "H5P.MultiChoice 1.16",
+            "library": "H5P.TrueFalse 1.8",
             "params": {
-              "question": "<p>A 40-year-old smoker sustains a comminuted mid-shaft clavicle fracture with 2.5 cm of shortening, managed non-operatively. At five months she reports persistent fracture-site pain and reduced shoulder abduction strength. What is the most likely complication and its definitive management?</p>",
-              "answers": [
-                {
-                  "text": "<div>Malunion — corrective osteotomy and re-plating</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Malunion implies the bone has united in a poor position. Here, persistent pain with a mobile fragment at five months suggests the bone has not united at all — this is non-union, not malunion.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Brachial plexus neuropraxia — observation and physiotherapy</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Brachial plexus neuropraxia is an acute complication of high-energy injuries, typically presenting immediately. The picture here — persistent pain, reduced strength, and failure to heal at five months in a high-risk fracture — is characteristic of non-union.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Subclavian vessel compression by callus — urgent vascular referral</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Callus compression of subclavian vessels is a recognised late complication, but it typically presents with vascular symptoms. The combination of pain, reduced strength, and failure to unite at five months with multiple risk factors points to non-union.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Non-union — open reduction, plate fixation, and bone grafting</div>",
-                  "correct": true,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Correct! Smoking, comminution, and shortening &gt;2 cm all predispose to non-union, defined as failure to unite by 4–6 months. Definitive treatment is open reduction, plate fixation, and bone grafting to restore stability and stimulate healing.</div>",
-                    "notChosenFeedback": ""
-                  }
-                }
-              ],
-              "overallFeedback": [
-                {
-                  "from": 0,
-                  "to": 50,
-                  "feedback": "This patient has multiple non-union risk factors: smoking, comminution, and shortening exceeding 2 cm. Non-union is defined as failure of the bone to unite by 4–6 months. The definitive treatment is open reduction, plate fixation, and bone grafting."
-                },
-                {
-                  "from": 51,
-                  "to": 100,
-                  "feedback": "Correct! Multiple risk factors — smoking, comminution, and significant shortening — predispose to non-union. At five months with persistent pain and reduced function, the diagnosis is non-union. Definitive treatment is open reduction, plate fixation, and bone grafting."
-                }
-              ],
+              "question": "<p>In the Neer classification of proximal humerus fractures, a fragment qualifies as a displaced 'part' when it is displaced by more than 1 centimetre or angulated more than 45 degrees.</p>",
+              "correct": "true",
               "behaviour": {
                 "enableRetry": true,
                 "enableSolutionsButton": true,
                 "enableCheckButton": true,
-                "type": "auto",
-                "singlePoint": false,
-                "randomAnswers": true,
-                "showSolutionsRequiresInput": true,
                 "confirmCheckDialog": false,
                 "confirmRetryDialog": false,
-                "autoCheck": false,
-                "passPercentage": 100,
-                "showScorePoints": true
+                "autoCheck": false
               },
-              "media": {
-                "disableImageZooming": false
-              },
-              "UI": {
-                "checkAnswerButton": "Check",
-                "submitAnswerButton": "Submit",
+              "l10n": {
+                "trueText": "True",
+                "falseText": "False",
+                "score": "You got @score of @total points",
+                "checkAnswer": "Check",
+                "submitAnswer": "Submit",
                 "showSolutionButton": "Show solution",
-                "tryAgainButton": "Retry"
+                "tryAgain": "Retry",
+                "wrongAnswerMessage": "Actually, this statement is true. The Neer classification defines a displaced 'part' as any segment displaced more than 1 cm or angulated more than 45°. This threshold is critical — one-part fractures make up about 80% of proximal humerus fractures and are usually managed conservatively.",
+                "correctAnswerMessage": "Correct. In Neer's system, displacement greater than 1 cm or angulation greater than 45° defines a displaced 'part.' One-part fractures account for about 80% of cases and are usually managed non-operatively; adding displaced parts increases complexity and the likelihood of surgical intervention.",
+                "scoreBarLabel": "You got :num out of :total points"
               }
             },
-            "subContentId": "84dafd92-44fa-4774-bd62-ebd3517737af",
+            "subContentId": "5b9481d5-0bc9-4ae6-9d81-bb9f3c2576ed",
             "metadata": {
-              "contentType": "Multiple Choice",
+              "contentType": "True/False Question",
               "license": "U",
-              "title": "A 40-year-old smoker sustains a comminut",
+              "title": "In the Neer classification of proximal h",
               "authors": [],
               "changes": []
             }
@@ -501,13 +425,13 @@
         },
         {
           "duration": {
-            "from": 829.775,
-            "to": 839.775
+            "from": 753.5474583333333,
+            "to": 763.5474583333333
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A 62-year-old woman with primary knee osteoarthritis reports moderate chronic jo</p>",
+          "label": "<p>A 40-year-old man sustains a closed transverse fracture of the humeral shaft wit</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -516,41 +440,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A 62-year-old woman with primary knee osteoarthritis reports moderate chronic joint pain that limits her daily activities. She has no history of peptic ulcer disease or renal impairment. Which is the most appropriate first-line analgesic?</p>",
+              "question": "<p>A 40-year-old man sustains a closed transverse fracture of the humeral shaft with no neurovascular deficit. Which initial non-operative management should be specifically avoided in this fracture pattern?</p>",
               "answers": [
                 {
-                  "text": "<div>Oral diclofenac 50 mg twice daily</div>",
+                  "text": "<div>Coaptation splint</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>NSAIDs such as diclofenac are the step-up option when paracetamol alone is insufficient for degenerative joint pain. They are not first-line due to gastrointestinal and cardiovascular risks with long-term use.</div>",
+                    "chosenFeedback": "<div>Incorrect. A coaptation (U-slab) splint is a suitable initial option for humeral shaft fractures, including transverse patterns. It provides circumferential support without distracting the fracture ends.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Oral tramadol 50 mg as needed</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Even weak opioids like tramadol carry significant dependence risk in chronic conditions such as osteoarthritis. Opioids are rarely appropriate as first-line agents for degenerative pain.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Paracetamol 500 mg four times daily</div>",
+                  "text": "<div>Hanging-arm cast</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct! Paracetamol is the recommended first-line analgesic for degenerative joint pain. It provides effective relief for mild-to-moderate pain with a favourable safety profile compared to NSAIDs and opioids.</div>",
+                    "chosenFeedback": "<div>Correct. A hanging-arm cast uses gravity to maintain alignment in shortened oblique or spiral fractures. In transverse fractures, however, the gravitational traction can pull the fragments apart and contribute to non-union. Use a coaptation splint initially, then transition to a Sarmiento functional brace.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Methotrexate 7.5 mg weekly</div>",
+                  "text": "<div>Functional Sarmiento brace after initial immobilisation</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Methotrexate is a disease-modifying antirheumatic drug (DMARD) used in inflammatory arthritis such as rheumatoid arthritis. It has no role in managing primary osteoarthritis, which is degenerative, not inflammatory.</div>",
+                    "chosenFeedback": "<div>Incorrect. A Sarmiento brace is actually the mainstay of definitive non-operative management once swelling subsides and alignment is confirmed. It is the hanging-arm cast that is contraindicated in transverse fracture patterns.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Broad-arm sling with serial follow-up</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Incorrect. A sling provides simple support and is not harmful. The specific contraindication for transverse humeral shaft fractures is the hanging-arm cast, which can distract the fracture ends and contribute to non-union.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -559,12 +483,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Osteoarthritis is a degenerative condition driven by cartilage loss and secondary synovitis. Paracetamol is the first-line analgesic. NSAIDs are the step-up option when paracetamol is insufficient. DMARDs are for inflammatory arthritis, and opioids carry dependence risk in chronic disease."
+                  "feedback": "Hanging-arm casts are contraindicated in transverse humeral shaft fractures because gravity pulls the fragments apart, increasing the risk of non-union. Use a coaptation splint initially, then transition to a Sarmiento brace."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct! For degenerative joint pain (osteoarthritis), paracetamol is the established first-line agent. NSAIDs are stepped up to when paracetamol is insufficient, and opioids carry dependence risk in chronic disease."
+                  "feedback": "Exactly. The hanging cast relies on gravity-dependent traction — helpful for shortened oblique or spiral fractures, but it pulls transverse fracture ends apart and risks non-union."
                 }
               ],
               "behaviour": {
@@ -591,11 +515,121 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "f44f042b-be73-4f39-bd28-3bc3025e73f9",
+            "subContentId": "4d8a03e8-8821-4046-8991-28ea647335b0",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A 62-year-old woman with primary knee os",
+              "title": "A 40-year-old man sustains a closed tran",
+              "authors": [],
+              "changes": []
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "goto": {
+            "type": "timecode",
+            "visualize": false
+          }
+        },
+        {
+          "duration": {
+            "from": 921.9670416666667,
+            "to": 931.9670416666667
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "label": "<p>An elderly patient with a proximal humerus fracture has active peptic ulcer dise</p>",
+          "x": 30,
+          "y": 30,
+          "width": 40,
+          "height": 25,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>An elderly patient with a proximal humerus fracture has active peptic ulcer disease and stage 3 chronic kidney disease. Which is the most appropriate first-line analgesic?</p>",
+              "answers": [
+                {
+                  "text": "<div>Ibuprofen with a proton pump inhibitor</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Incorrect. Adding a proton pump inhibitor does NOT make an oral NSAID safe in a patient with active peptic ulcer disease — NSAIDs are contraindicated altogether. Moreover, ibuprofen poses further risk to already impaired kidneys.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Diclofenac sodium</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Incorrect. Diclofenac is an NSAID that carries risks of both gastrointestinal bleeding in active ulcer disease and further renal damage in chronic kidney disease. NSAIDs should be avoided altogether in this patient.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Paracetamol</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Correct. Paracetamol is the safest first-line choice — it avoids the gastrointestinal and renal toxicity of NSAIDs. While it has limited anti-inflammatory effect, it provides adequate analgesia for most musculoskeletal pain without the risks that make NSAIDs dangerous in this patient.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Naproxen with misoprostol</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Incorrect. Despite gastric protection from misoprostol, naproxen remains an NSAID and is contraindicated with active peptic ulcer disease. It also poses a risk to already impaired kidneys. Paracetamol is the safe first-line choice.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "With active peptic ulcer disease, oral NSAIDs are contraindicated — adding stomach protection does not make them safe. With significant renal impairment, NSAIDs pose further risk. Paracetamol is the correct first-line choice."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Well done. Always screen for ulcers, renal function, cardiac disease, and anticoagulants before prescribing NSAIDs — and use the lowest effective dose for the shortest time."
+                }
+              ],
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry"
+              }
+            },
+            "subContentId": "cfe20665-df73-4700-a08e-138f626e926f",
+            "metadata": {
+              "contentType": "Multiple Choice",
+              "license": "U",
+              "title": "An elderly patient with a proximal humer",
               "authors": [],
               "changes": []
             }
@@ -616,41 +650,41 @@
           "label": "Welcome to Upper Limb Fractures."
         },
         {
-          "time": 3,
-          "label": "A 22-year-old motorcyclist arrives after a high-speed col…"
+          "time": 2,
+          "label": "A young motorcyclist comes in after a high-speed crash, c…"
         },
         {
-          "time": 122,
-          "label": "The clavicle is shaped like a flattened S, and its middle…"
+          "time": 60,
+          "label": "Let's start with the clavicle, moving from proximal to di…"
         },
         {
-          "time": 214,
-          "label": "Picture a patient who's just come off a motorbike, cradli…"
+          "time": 150,
+          "label": "Let's think through how a clavicle fracture, a proximal h…"
         },
         {
-          "time": 321,
-          "label": "The clavicle can break in different ways, and doctors use…"
+          "time": 265,
+          "label": "The forearm works as a two-bone unit."
         },
         {
-          "time": 422,
-          "label": "Fractures of both the radius and ulna at the same level a…"
+          "time": 379,
+          "label": "Let's start at the clavicle and work our way down the arm…"
         },
         {
-          "time": 504,
-          "label": "Clavicle fracture management has changed a lot since majo…"
+          "time": 526,
+          "label": "Building on the fracture-pattern basics we covered earlie…"
         },
         {
-          "time": 605,
-          "label": "Knowing which fracture is likely to end up here changes h…"
+          "time": 754,
+          "label": "Clavicle fractures that fail to heal by four to six month…"
         },
         {
-          "time": 717,
-          "label": "To select the right medication for joint pain, you first…"
+          "time": 811,
+          "label": "Let's think about pain in fractures the way we'd think ab…"
         }
       ],
       "endscreens": [
         {
-          "time": 854,
+          "time": 953,
           "label": "End"
         }
       ]
@@ -662,7 +696,7 @@
           "intro": "Course summary",
           "summaries": [
             {
-              "subContentId": "131c5bbe-df7a-4156-b998-d78a3faadf38",
+              "subContentId": "683e84fb-6e98-4755-b943-3c2670c313f1",
               "tip": "",
               "summary": [
                 "Review the video interactions to check your understanding."
@@ -685,7 +719,7 @@
           "tipButtonLabel": "Show tip",
           "scoreLabel": "False statements:"
         },
-        "subContentId": "4f3d4be6-6a2c-4c7a-9e9f-2c759fb36816",
+        "subContentId": "91b62b5c-0820-47f0-b3cd-6678bd684f92",
         "metadata": {
           "contentType": "Summary",
           "license": "U",
