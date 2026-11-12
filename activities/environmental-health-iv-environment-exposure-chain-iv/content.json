@@ -3,8 +3,8 @@
     "video": {
       "files": [
         {
-          "path": "https://vdo.cbme.in/e18fbdd1-3bad-4614-8104-4533aea2c585/playlist.m3u8",
-          "mime": "application/vnd.apple.mpegurl",
+          "path": "https://cdn.cbme.in/videos/environmental-health-iv-environment-exposure-chain/v2/video.mp4",
+          "mime": "video/mp4",
           "copyright": {
             "license": "U"
           }
@@ -13,7 +13,7 @@
       "startScreenOptions": {
         "title": "CM3.1-8 | Environmental Health — Interactive Lecture",
         "hideStartTitle": false,
-        "shortStartDescription": "Interactive lecture with 5 embedded questions for CM3.1-CM3.8."
+        "shortStartDescription": "Interactive lecture with 8 embedded questions for CM3.1-CM3.5."
       },
       "textTracks": {
         "videoTrack": [
@@ -22,31 +22,7 @@
             "kind": "subtitles",
             "srcLang": "en",
             "track": {
-              "path": "https://community-medicine.cbme.in/cc/videos/environmental-health-iv-environment-exposure-chain/v1/cc-en.vtt",
-              "mime": "text/vtt",
-              "copyright": {
-                "license": "U"
-              }
-            }
-          },
-          {
-            "label": "Hindi",
-            "kind": "subtitles",
-            "srcLang": "hi",
-            "track": {
-              "path": "https://community-medicine.cbme.in/cc/videos/environmental-health-iv-environment-exposure-chain/v1/cc-hi.vtt",
-              "mime": "text/vtt",
-              "copyright": {
-                "license": "U"
-              }
-            }
-          },
-          {
-            "label": "Tamil",
-            "kind": "subtitles",
-            "srcLang": "ta",
-            "track": {
-              "path": "https://community-medicine.cbme.in/cc/videos/environmental-health-iv-environment-exposure-chain/v1/cc-ta.vtt",
+              "path": "https://community-medicine.cbme.in/cc/videos/environmental-health-iv-environment-exposure-chain/v2/cc-en.vtt",
               "mime": "text/vtt",
               "copyright": {
                 "license": "U"
@@ -61,13 +37,13 @@
       "interactions": [
         {
           "duration": {
-            "from": 111.07500000000002,
-            "to": 121.07500000000002
+            "from": 214.34270833333335,
+            "to": 224.34270833333335
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>In the clinical case presented, which combination of environmental exposures was</p>",
+          "label": "<p>Why is fine particulate matter (PM2.5) considered a greater systemic health thre</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -76,41 +52,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>In the clinical case presented, which combination of environmental exposures was identified as contributing to the retired welder's respiratory illness?</p>",
+              "question": "<p>Why is fine particulate matter (PM2.5) considered a greater systemic health threat than larger particles such as PM10?</p>",
               "answers": [
                 {
-                  "text": "<div>Occupational asbestos exposure, indoor biomass smoke, and noise pollution</div>",
+                  "text": "<div>It is a secondary pollutant that forms only in the presence of sunlight</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>The patient was a welder exposed to metal fumes, not asbestos. Indoor pollution came from a kerosene stove, not biomass. Noise caused his hearing trouble but was not a respiratory exposure source.</div>",
+                    "chosenFeedback": "<div>PM2.5 can be either primary or secondary. Its danger lies not in how it forms but in how deeply it penetrates the respiratory tract and enters the circulation.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Ambient air pollution, radiation exposure, and contaminated drinking water</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Neither radiation nor contaminated water contributed to this patient's respiratory illness. All three exposures were airborne: metal fumes at work, kerosene emissions at home, and ambient urban air pollution.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Occupational metal fumes, indoor kerosene stove emissions, and ambient air pollution</div>",
+                  "text": "<div>It penetrates deep into the alveoli and crosses into the bloodstream, driving cardiovascular and systemic effects</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Three airborne exposures converged: occupational metal fumes from decades of welding, indoor air pollution from the household kerosene stove, and ambient city air pollution worsening symptoms on high-AQI days.</div>",
+                    "chosenFeedback": "<div>Correct. Particles ≤2.5 µm bypass the upper airways, reach the alveolar gas-exchange surface, and enter the blood, triggering systemic inflammation. Ultrafine particles may even reach the brain via the olfactory nerve.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Occupational silica dust, indoor tobacco smoke, and industrial effluent exposure</div>",
+                  "text": "<div>It binds haemoglobin two hundred and forty times more strongly than oxygen</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>The patient was a welder (metal fumes, not silica dust). The household used a kerosene stove, not tobacco. Industrial effluent is a water pollutant, not an airborne respiratory exposure.</div>",
+                    "chosenFeedback": "<div>That property belongs to carbon monoxide, not particulate matter. PM2.5 causes harm by physical penetration into the lungs and bloodstream, not by displacing oxygen from haemoglobin.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>It is the only pollutant monitored under the National Ambient Air Quality Standards</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>The NAAQS cover twelve pollutants, not just PM2.5. PM2.5's particular danger is its ability to reach the deepest parts of the lung and then the systemic circulation.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -119,12 +95,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The three exposures were: (1) occupational metal fumes from welding, (2) indoor kerosene stove emissions, and (3) ambient air pollution from the city. All three are airborne and together explain the mixed obstructive-restrictive spirometry pattern."
+                  "feedback": "PM2.5 particles (≤2.5 µm diameter) are small enough to reach the alveoli and cross into the bloodstream, causing systemic cardiovascular harm. This deep penetration is what makes them more dangerous than larger particles that are filtered out higher in the airways."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Well done. Recognising all three concurrent airborne exposure sources is essential when managing patients with mixed-pattern spirometry in polluted Indian cities."
+                  "feedback": "Well done. PM2.5's small size lets it bypass the upper airway defences, reach the alveoli where gas exchange occurs, and cross into the bloodstream — which is why it drives cardiovascular disease, not just respiratory disease."
                 }
               ],
               "behaviour": {
@@ -151,11 +127,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "ae80a10f-6bd9-48a9-b283-9b731d2b3d4e",
+            "subContentId": "e6383b67-d0db-4fe1-a1a3-4e55071bb5ae",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "In the clinical case presented, which co",
+              "title": "Why is fine particulate matter (PM2.5) c",
               "authors": [],
               "changes": []
             }
@@ -171,13 +147,453 @@
         },
         {
           "duration": {
-            "from": 335.725,
-            "to": 345.725
+            "from": 365.431375,
+            "to": 375.431375
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Stochastic effects of ionising radiation, such as cancer, increase in severity w</p>",
+          "label": "<p>A factory worker has been exposed to noise levels of 85 decibels for 8 hours dai</p>",
+          "x": 30,
+          "y": 30,
+          "width": 40,
+          "height": 25,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>A factory worker has been exposed to noise levels of 85 decibels for 8 hours daily over 15 years. Which structure in the inner ear is irreversibly damaged by this chronic exposure?</p>",
+              "answers": [
+                {
+                  "text": "<div>Tympanic membrane</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>The tympanic membrane can rupture from acute blast injuries, but chronic noise-induced hearing loss targets the sensory receptor cells inside the cochlea, not the eardrum.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Ossicles of the middle ear</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>The ossicles transmit sound mechanically and are not the primary site of chronic noise damage. The injury occurs at the sensory transduction level within the cochlea.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Hair cells of the cochlea</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Correct. Prolonged exposure at ≥85 dB destroys the hair cells inside the cochlea — the sensory cells that convert sound vibrations into nerve impulses. Once lost, these cells do not regenerate, so the hearing loss is permanent.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Vestibular apparatus</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>The vestibular apparatus handles balance and spatial orientation, not hearing. Noise-induced hearing loss specifically damages the cochlear hair cells that transduce sound.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "Chronic noise exposure at ≥85 dB damages the hair cells of the cochlea — the sensory cells that convert sound waves into nerve impulses. This damage is permanent because human cochlear hair cells cannot regenerate once destroyed."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Exactly right. Cochlear hair cells are the irreplaceable sensory receptors for hearing. Chronic noise at ≥85 dB destroys them progressively, making noise-induced hearing loss the most common occupational disease worldwide."
+                }
+              ],
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry"
+              }
+            },
+            "subContentId": "c57cbd52-0241-46e2-b0fd-3e633a7d61d9",
+            "metadata": {
+              "contentType": "Multiple Choice",
+              "license": "U",
+              "title": "A factory worker has been exposed to noi",
+              "authors": [],
+              "changes": []
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "goto": {
+            "type": "timecode",
+            "visualize": false
+          }
+        },
+        {
+          "duration": {
+            "from": 518.7074166666666,
+            "to": 528.7074166666666
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "label": "<p>Which of the following best explains why Shigella causes outbreaks more readily </p>",
+          "x": 30,
+          "y": 30,
+          "width": 40,
+          "height": 25,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>Which of the following best explains why Shigella causes outbreaks more readily than cholera from the same contaminated water source in individuals with normal stomach acid?</p>",
+              "answers": [
+                {
+                  "text": "<div>Shigella produces a more potent enterotoxin than Vibrio cholerae</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Cholera toxin is one of the most potent enterotoxins known, hijacking cyclic AMP signalling to cause massive fluid loss. The critical difference between these pathogens is the number of organisms needed to establish infection, not toxin potency.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Shigella requires a much smaller infective dose (10–100 organisms) compared to cholera (approximately 10⁸ organisms)</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Correct. Shigella needs only 10–100 organisms to cause disease, while Vibrio cholerae typically requires around 10⁸ in a person with normal gastric acidity. This means even lightly contaminated water can transmit shigellosis.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Shigella is resistant to standard chlorination whereas cholera is not</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Both organisms can be eliminated by proper chlorination with adequate contact time. The key difference is the infective dose — Shigella needs far fewer organisms to establish infection.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Shigella survives for months in water whereas cholera dies within hours</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Environmental survival varies, but the narration highlights the infective dose as the decisive difference: 10–100 organisms for Shigella versus approximately 10⁸ for cholera in a host with normal stomach acid.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "The critical difference is the infective dose. Shigella requires only 10–100 organisms to cause infection, while Vibrio cholerae needs approximately 10⁸ organisms in a person with normal stomach acid. This is why Shigella outbreaks occur at much lower levels of water contamination."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Exactly. The infective dose is the key concept — Shigella's remarkably low threshold means even minimal faecal contamination of a water source can produce an outbreak."
+                }
+              ],
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry"
+              }
+            },
+            "subContentId": "71cc75d6-6de2-41b0-ab70-9e4c49465382",
+            "metadata": {
+              "contentType": "Multiple Choice",
+              "license": "U",
+              "title": "Which of the following best explains why",
+              "authors": [],
+              "changes": []
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "goto": {
+            "type": "timecode",
+            "visualize": false
+          }
+        },
+        {
+          "duration": {
+            "from": 625.767375,
+            "to": 635.767375
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "label": "<p>A primary health centre in a remote village has no reliable supply of chemical c</p>",
+          "x": 30,
+          "y": 30,
+          "width": 40,
+          "height": 25,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>A primary health centre in a remote village has no reliable supply of chemical coagulants such as alum. Which type of water filtration would be most appropriate for community use in this setting?</p>",
+              "answers": [
+                {
+                  "text": "<div>Rapid sand filtration</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Rapid sand filters use coarser sand and faster flow, and they depend on prior coagulation with chemicals like alum to trap fine particles. Without a coagulant supply, they cannot function effectively.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Slow sand filtration</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Correct. Slow sand filters rely on a biological layer called the Schmutzdecke that forms naturally on the sand surface. This layer removes pathogens with very high efficiency without needing any chemical coagulant — ideal for resource-limited settings.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Membrane filtration</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Membrane filtration is a laboratory method used for water quality testing (counting bacterial colonies on a filter). It is not designed for large-scale community water purification.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Extended plain sedimentation alone</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Sedimentation reduces turbidity by letting heavier particles settle, but it cannot remove fine colloidal particles or microorganisms on its own. A filtration step is essential for producing safe drinking water.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "Slow sand filtration is the answer. Unlike rapid sand filters that require prior chemical coagulation, slow sand filters rely on a biological layer called the Schmutzdecke to remove pathogens naturally — no chemical inputs needed."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Well done. The Schmutzdecke — a biological layer in slow sand filters — removes pathogens without chemicals, making slow sand filtration the classic choice where coagulant supply is unreliable."
+                }
+              ],
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry"
+              }
+            },
+            "subContentId": "0659f127-9f46-4e9f-bbbc-bf0b87eb2082",
+            "metadata": {
+              "contentType": "Multiple Choice",
+              "license": "U",
+              "title": "A primary health centre in a remote vill",
+              "authors": [],
+              "changes": []
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "goto": {
+            "type": "timecode",
+            "visualize": false
+          }
+        },
+        {
+          "duration": {
+            "from": 771.7276666666667,
+            "to": 781.7276666666667
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "label": "<p>A used intravenous set and a pair of contaminated surgical gloves need to be dis</p>",
+          "x": 30,
+          "y": 30,
+          "width": 40,
+          "height": 25,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>A used intravenous set and a pair of contaminated surgical gloves need to be discarded in a hospital ward. According to biomedical waste management rules, which colour-coded container is correct?</p>",
+              "answers": [
+                {
+                  "text": "<div>Yellow, because they are soiled with body fluids</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Yellow containers are for anatomical waste and soiled dressings (e.g., blood-soaked gauze) that go to incineration. IV tubing and gloves are recyclable plastics and belong in a different category.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Red, because they are contaminated recyclable plastics</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Correct. Red containers receive contaminated but recyclable items — mainly plastics such as IV tubing, catheters, and gloves. These undergo autoclaving and recycling rather than incineration.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>White, because they are single-use disposable items</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>White containers are specifically for sharps — needles, scalpels, and blades. IV tubing and gloves are not sharps; they are contaminated recyclable plastics and go in red.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Blue, because they carry biological contamination</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Blue containers are for contaminated glassware such as medicine vials and broken ampoules. Plastic items like IV sets and gloves go in the red container.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "Red containers are for contaminated recyclable plastics (IV sets, catheters, gloves). Remember: Yellow = anatomical waste and soiled dressings (incineration); White = sharps; Blue = contaminated glassware. Getting this wrong puts staff and the community at risk."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Exactly right. Red = contaminated recyclable plastics. As a doctor, correct waste segregation is not just good practice — it is a legal duty that protects healthcare workers and the community."
+                }
+              ],
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry"
+              }
+            },
+            "subContentId": "6316c140-f726-4b77-9149-c1c246f34c60",
+            "metadata": {
+              "contentType": "Multiple Choice",
+              "license": "U",
+              "title": "A used intravenous set and a pair of con",
+              "authors": [],
+              "changes": []
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "goto": {
+            "type": "timecode",
+            "visualize": false
+          }
+        },
+        {
+          "duration": {
+            "from": 879.11875,
+            "to": 889.11875
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "label": "<p>According to Park's Textbook, the minimum acceptable floor area per person for h</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -186,7 +602,7 @@
           "action": {
             "library": "H5P.TrueFalse 1.8",
             "params": {
-              "question": "<p>Stochastic effects of ionising radiation, such as cancer, increase in severity with higher radiation doses.</p>",
+              "question": "<p>According to Park's Textbook, the minimum acceptable floor area per person for healthy housing is 100 square feet.</p>",
               "correct": "false",
               "behaviour": {
                 "enableRetry": true,
@@ -204,16 +620,16 @@
                 "submitAnswer": "Submit",
                 "showSolutionButton": "Show solution",
                 "tryAgain": "Retry",
-                "wrongAnswerMessage": "This statement is false. Stochastic effects like cancer increase in probability with higher doses, not in severity. A cancer caused by low-dose radiation is no less severe than one caused by high-dose radiation. Deterministic effects, by contrast, are dose-dependent in severity.",
-                "correctAnswerMessage": "Correct. Stochastic effects increase in probability with dose, not in severity — a radiation-induced cancer is equally severe regardless of the triggering dose. This contrasts with deterministic effects, which do worsen with increasing dose above a threshold.",
+                "wrongAnswerMessage": "This statement is false. 100 square feet per person is the optimum (recommended) standard. The minimum acceptable floor area is approximately 50 square feet per person — below which conditions are classified as inadequate. This minimum-versus-optimum distinction is a commonly tested exam point.",
+                "correctAnswerMessage": "Correct — 100 square feet per person is the optimum (recommended) standard, not the minimum. The minimum acceptable floor area is approximately 50 square feet per person; anything below that is classified as inadequate. Examiners frequently test this exact distinction.",
                 "scoreBarLabel": "You got :num out of :total points"
               }
             },
-            "subContentId": "44a3f67d-eb7f-40e1-9804-03f87207f8ac",
+            "subContentId": "33e582ca-350e-42e3-8dec-35d8fe4e7b02",
             "metadata": {
               "contentType": "True/False Question",
               "license": "U",
-              "title": "Stochastic effects of ionising radiation",
+              "title": "According to Park's Textbook, the minimu",
               "authors": [],
               "changes": []
             }
@@ -229,13 +645,13 @@
         },
         {
           "duration": {
-            "from": 532.5,
-            "to": 542.5
+            "from": 1015.2380416666666,
+            "to": 1025.2380416666665
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Which of the following correctly distinguishes the transmission routes of viral </p>",
+          "label": "<p>India's Air Quality Index converts pollutant concentration readings into a singl</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -244,41 +660,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>Which of the following correctly distinguishes the transmission routes of viral hepatitis?</p>",
+              "question": "<p>India's Air Quality Index converts pollutant concentration readings into a single consumer-facing scale. What is the range of this scale and how many bands does it use?</p>",
               "answers": [
                 {
-                  "text": "<div>Hepatitis A and B spread through contaminated water; hepatitis C and E are bloodborne</div>",
+                  "text": "<div>0 to 100, divided into three risk categories</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Hepatitis B is bloodborne, not waterborne. Keep the pairs straight: A and E go with water (faecal-oral route), while B and C go with blood and body fluids.</div>",
+                    "chosenFeedback": "<div>A 0–100 three-band scale would be too coarse to differentiate moderate pollution days from severe ones. The AQI uses a wider range with more categories to guide public health responses.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Hepatitis A and E are waterborne (faecal-oral route); hepatitis B and C are bloodborne</div>",
+                  "text": "<div>0 to 500, divided into six colour-coded bands</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Hepatitis A and E are both transmitted via the faecal-oral route through contaminated water, whereas hepatitis B and C spread through blood and body fluids. This distinction is clinically critical during outbreak investigations.</div>",
+                    "chosenFeedback": "<div>Correct. The AQI runs from 0 to 500 and is split into six colour-coded bands — from 'Good' at the low end through to 'Severe' at the top. This standardised scale helps the public and health authorities interpret pollution data at a glance.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>All four types (A, B, C, E) can be transmitted through contaminated water</div>",
+                  "text": "<div>0 to 1000, divided into ten bands</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Not all hepatitis types are waterborne. Hepatitis B and C are transmitted through blood and body fluids, not through contaminated water. Only hepatitis A and E follow the faecal-oral route.</div>",
+                    "chosenFeedback": "<div>The AQI tops out at 500, not 1000, and uses six bands rather than ten. The six-band system balances granularity with ease of public communication.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Hepatitis E is the only waterborne hepatitis; types A, B, and C are all bloodborne</div>",
+                  "text": "<div>0 to 300, divided into four bands</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Hepatitis A is also waterborne, not just hepatitis E. Both A and E spread via the faecal-oral route through contaminated water. Only hepatitis B and C are bloodborne.</div>",
+                    "chosenFeedback": "<div>The AQI extends to 500 and uses six bands. The higher range is necessary to capture the severe pollution episodes that occur in many Indian cities, particularly in winter.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -287,12 +703,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The waterborne pair is hepatitis A and E (both faecal-oral); the bloodborne pair is hepatitis B and C. This distinction determines whether an outbreak points to a contaminated water source or to blood-borne transmission."
+                  "feedback": "The Air Quality Index runs from 0 to 500 and uses six colour-coded bands (Good through Severe). It is maintained by the Central Pollution Control Board and tracked through the National Air Quality Monitoring Programme and continuous monitoring stations."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Well done. The waterborne pair is A and E (faecal-oral); the bloodborne pair is B and C. Hepatitis E deserves special attention because it carries high mortality in pregnant women during the third trimester."
+                  "feedback": "Right. The AQI's 0–500 six-band scale is India's standard tool for translating pollutant readings into a format the public can act on."
                 }
               ],
               "behaviour": {
@@ -319,11 +735,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "cb4c698a-52e7-4c62-bb84-0cd4c9140458",
+            "subContentId": "8c9e9b66-1867-4bff-97fc-0036d043e4ab",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "Which of the following correctly disting",
+              "title": "India's Air Quality Index converts pollu",
               "authors": [],
               "changes": []
             }
@@ -339,13 +755,13 @@
         },
         {
           "duration": {
-            "from": 637.0250000000001,
-            "to": 647.0250000000001
+            "from": 1163.1657916666668,
+            "to": 1173.1657916666668
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>What is the primary mechanism by which open defecation sustains the cycle of int</p>",
+          "label": "<p>A family of four presents to the emergency department in winter, all complaining</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -354,41 +770,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>What is the primary mechanism by which open defecation sustains the cycle of intestinal disease in a community?</p>",
+              "question": "<p>A family of four presents to the emergency department in winter, all complaining of headache, nausea, and confusion. Pulse oximetry shows normal SpO₂ in every member. What is the most appropriate immediate action?</p>",
               "answers": [
                 {
-                  "text": "<div>It attracts disease-carrying rodents to residential areas</div>",
+                  "text": "<div>Reassure the family and discharge, as normal SpO₂ excludes significant hypoxia</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>While rodents can carry disease, this is not the primary mechanism. Open defecation directly contaminates soil, water, and food with human faeces, sustaining faecal-oral transmission of intestinal pathogens.</div>",
+                    "chosenFeedback": "<div>Pulse oximetry cannot distinguish carboxyhaemoglobin from oxyhaemoglobin, so a normal SpO₂ reading is falsely reassuring in carbon monoxide poisoning. Never rely on it alone when CO exposure is suspected.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>It contaminates soil, water, and food, maintaining a constant faecal-oral transmission cycle</div>",
+                  "text": "<div>Administer high-flow oxygen via a non-rebreather mask and send blood for carboxyhaemoglobin levels</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Open defecation contaminates soil, water sources, and food, creating an almost constant faecal-oral transmission cycle for intestinal pathogens. This is why the Swachh Bharat Mission prioritised building 110 million household toilets.</div>",
+                    "chosenFeedback": "<div>Correct. A whole family presenting together in winter with these symptoms is carbon monoxide poisoning until proved otherwise. Pulse oximetry is unreliable here because it reads carboxyhaemoglobin as oxyhaemoglobin. Start 100% oxygen immediately via a non-rebreather mask while confirming with a venous or arterial carboxyhaemoglobin level.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>It releases methane gas that suppresses immune function in nearby residents</div>",
+                  "text": "<div>Start intravenous antibiotics for suspected meningitis in all four patients</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Methane from decomposing waste is an environmental concern, but it does not suppress immunity. The key mechanism is direct faecal contamination of soil, water, and food, enabling the faecal-oral disease cycle.</div>",
+                    "chosenFeedback": "<div>Meningitis can cause headache and confusion, but it does not typically strike an entire family simultaneously. A shared environmental exposure in winter points to a common inhaled toxin, not an infectious cause.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>It creates stagnant water pools that breed Aedes mosquitoes</div>",
+                  "text": "<div>Order urgent CT scans of the head for all family members</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Aedes mosquitoes breed in clean stagnant water and transmit dengue and chikungunya, not intestinal diseases. Open defecation drives intestinal illness through the faecal-oral route, not through vector breeding.</div>",
+                    "chosenFeedback": "<div>Neuroimaging is not the first priority. The key clinical clue is that the entire family shares the same acute symptoms — suggesting a common environmental toxin. Identify and treat carbon monoxide poisoning first; imaging can follow if needed.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -397,12 +813,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Open defecation contaminates soil, water, and food, maintaining a constant faecal-oral transmission cycle. Before the Swachh Bharat Mission, India had roughly 550 million people practising open defecation — the largest number globally."
+                  "feedback": "When an entire family presents with headache, nausea, and confusion in winter, suspect carbon monoxide poisoning. Pulse oximetry is misleading here — it reads carboxyhaemoglobin as oxyhaemoglobin, giving a falsely normal SpO₂. Start high-flow oxygen via a non-rebreather mask immediately and confirm with a carboxyhaemoglobin blood level."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Exactly right. Understanding the faecal-oral cycle explains why toilet construction alone is insufficient — sustained behaviour change and safe excreta management are equally critical."
+                  "feedback": "Excellent clinical reasoning. In winter, an entire family presenting with headache, nausea, and confusion is carbon monoxide poisoning until proved otherwise — and pulse oximetry will mislead you because it cannot tell carboxyhaemoglobin apart from oxyhaemoglobin."
                 }
               ],
               "behaviour": {
@@ -429,121 +845,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "5953d781-84d5-40b4-8cca-b85910c96f93",
+            "subContentId": "9ceffeb8-60af-4851-91ae-b42e35925e4e",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "What is the primary mechanism by which o",
-              "authors": [],
-              "changes": []
-            }
-          },
-          "visuals": {
-            "backgroundColor": "rgb(255, 255, 255)",
-            "boxShadow": true
-          },
-          "goto": {
-            "type": "timecode",
-            "visualize": false
-          }
-        },
-        {
-          "duration": {
-            "from": 867.8000000000001,
-            "to": 877.8000000000001
-          },
-          "pause": true,
-          "displayType": "poster",
-          "buttonOnMobile": false,
-          "label": "<p>A city reports an annual average PM2.5 concentration of 35 micrograms per cubic </p>",
-          "x": 30,
-          "y": 30,
-          "width": 40,
-          "height": 25,
-          "libraryTitle": "Multiple Choice",
-          "action": {
-            "library": "H5P.MultiChoice 1.16",
-            "params": {
-              "question": "<p>A city reports an annual average PM2.5 concentration of 35 micrograms per cubic metre. Which of the following statements about this reading is correct?</p>",
-              "answers": [
-                {
-                  "text": "<div>It exceeds both the Indian NAAQS limit and the WHO guideline</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>India's NAAQS annual limit for PM2.5 is 40 µg/m³. At 35 µg/m³, this city meets the Indian standard. However, the WHO guideline of 10 µg/m³ is far exceeded.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>It meets the Indian NAAQS limit but still exceeds the WHO guideline</div>",
-                  "correct": true,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Correct. India's annual PM2.5 limit is 40 µg/m³, so 35 µg/m³ is legally compliant. But the WHO 2021 guideline is 10 µg/m³ — making this reading 3.5 times higher than the global health benchmark, with meaningful residual health risk.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>It meets the WHO guideline but exceeds the Indian NAAQS limit</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>This is reversed. The WHO guideline (10 µg/m³) is stricter than the Indian limit (40 µg/m³). At 35 µg/m³, the reading exceeds the WHO guideline but meets the Indian standard.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>It meets both the Indian NAAQS limit and the WHO guideline</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>While it meets India's limit of 40 µg/m³, it far exceeds the WHO guideline of 10 µg/m³. Legally compliant Indian air can still carry significant health risk by global standards.</div>",
-                    "notChosenFeedback": ""
-                  }
-                }
-              ],
-              "overallFeedback": [
-                {
-                  "from": 0,
-                  "to": 50,
-                  "feedback": "India's NAAQS annual PM2.5 limit is 40 µg/m³ (35 meets this). The WHO 2021 guideline is 10 µg/m³ (35 exceeds this by 3.5×). Meeting the Indian standard does not mean the air is genuinely safe by global benchmarks."
-                },
-                {
-                  "from": 51,
-                  "to": 100,
-                  "feedback": "Correct. This illustrates a key public health point: air meeting Indian legal standards may still carry significant residual health risk compared to WHO guidelines — a gap Indian clinicians must understand."
-                }
-              ],
-              "behaviour": {
-                "enableRetry": true,
-                "enableSolutionsButton": true,
-                "enableCheckButton": true,
-                "type": "auto",
-                "singlePoint": false,
-                "randomAnswers": true,
-                "showSolutionsRequiresInput": true,
-                "confirmCheckDialog": false,
-                "confirmRetryDialog": false,
-                "autoCheck": false,
-                "passPercentage": 100,
-                "showScorePoints": true
-              },
-              "media": {
-                "disableImageZooming": false
-              },
-              "UI": {
-                "checkAnswerButton": "Check",
-                "submitAnswerButton": "Submit",
-                "showSolutionButton": "Show solution",
-                "tryAgainButton": "Retry"
-              }
-            },
-            "subContentId": "32aa2fec-43f2-45a8-8ce5-09a899078608",
-            "metadata": {
-              "contentType": "Multiple Choice",
-              "license": "U",
-              "title": "A city reports an annual average PM2.5 c",
+              "title": "A family of four presents to the emergen",
               "authors": [],
               "changes": []
             }
@@ -565,40 +871,44 @@
         },
         {
           "time": 3,
-          "label": "A 52-year-old retired welder from Kanpur comes in with br…"
+          "label": "A fifty-two-year-old retired welder from Kanpur comes in…"
         },
         {
-          "time": 111,
-          "label": "Environmental pollution means contaminants entering the n…"
+          "time": 77,
+          "label": "Air pollution is a major contributor to this burden, and…"
         },
         {
-          "time": 230,
-          "label": "Let's talk about noise and radiation hazards, two very di…"
+          "time": 215,
+          "label": "Noise pollution is measured in decibels, on a scale that…"
         },
         {
-          "time": 336,
-          "label": "Waterborne diseases are illnesses caused by drinking wate…"
+          "time": 366,
+          "label": "Every year, unsafe water, sanitation, and hygiene togethe…"
         },
         {
-          "time": 432,
-          "label": "Waterborne diseases all spread the same basic way."
+          "time": 519,
+          "label": "Water treatment at the municipal level follows a clear se…"
         },
         {
-          "time": 533,
-          "label": "Environmental sanitation means controlling every environm…"
+          "time": 626,
+          "label": "We now turn to inadequate sanitation, which carries a hea…"
         },
         {
-          "time": 637,
+          "time": 772,
           "label": "Housing is one of the most powerful determinants of health."
         },
         {
-          "time": 752,
-          "label": "India regulates ambient air quality through the National…"
+          "time": 880,
+          "label": "India pulls air, water, and sanitation standards together…"
+        },
+        {
+          "time": 1016,
+          "label": "A patient comes in with a cough that gets worse every win…"
         }
       ],
       "endscreens": [
         {
-          "time": 905,
+          "time": 1209,
           "label": "End"
         }
       ]
@@ -610,7 +920,7 @@
           "intro": "Course summary",
           "summaries": [
             {
-              "subContentId": "ca966b8d-1056-49b5-a674-f7ed8af1e64a",
+              "subContentId": "3d6b1a16-cec3-4faa-837c-8bc2758188f8",
               "tip": "",
               "summary": [
                 "Review the video interactions to check your understanding."
@@ -633,7 +943,7 @@
           "tipButtonLabel": "Show tip",
           "scoreLabel": "False statements:"
         },
-        "subContentId": "e764d0ad-edeb-4aad-8ef4-e4cef3b6f969",
+        "subContentId": "057cd160-5fa0-4bdc-be43-26802cdb4804",
         "metadata": {
           "contentType": "Summary",
           "license": "U",

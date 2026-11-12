@@ -3,8 +3,8 @@
     "video": {
       "files": [
         {
-          "path": "https://vdo.cbme.in/74e95dd1-08ff-4263-b07b-a1f31cfb1b27/playlist.m3u8",
-          "mime": "application/vnd.apple.mpegurl",
+          "path": "https://cdn.cbme.in/videos/pa-general-pathology-hemodynamic-disorders-iv-hemodynamic-disorders/v2/video.mp4",
+          "mime": "video/mp4",
           "copyright": {
             "license": "U"
           }
@@ -13,7 +13,7 @@
       "startScreenOptions": {
         "title": "PA5.1-6 | Hemodynamic Disorders — Interactive Lecture",
         "hideStartTitle": false,
-        "shortStartDescription": "Interactive lecture with 5 embedded questions for PA5.1-PA5.6."
+        "shortStartDescription": "Interactive lecture with 6 embedded questions for PA5.1-PA5.6."
       },
       "textTracks": {
         "videoTrack": [
@@ -22,31 +22,7 @@
             "kind": "subtitles",
             "srcLang": "en",
             "track": {
-              "path": "https://pathology.cbme.in/cc/videos/pa-general-pathology-hemodynamic-disorders-iv-hemodynamic-disorders/v1/cc-en.vtt",
-              "mime": "text/vtt",
-              "copyright": {
-                "license": "U"
-              }
-            }
-          },
-          {
-            "label": "Hindi",
-            "kind": "subtitles",
-            "srcLang": "hi",
-            "track": {
-              "path": "https://pathology.cbme.in/cc/videos/pa-general-pathology-hemodynamic-disorders-iv-hemodynamic-disorders/v1/cc-hi.vtt",
-              "mime": "text/vtt",
-              "copyright": {
-                "license": "U"
-              }
-            }
-          },
-          {
-            "label": "Tamil",
-            "kind": "subtitles",
-            "srcLang": "ta",
-            "track": {
-              "path": "https://pathology.cbme.in/cc/videos/pa-general-pathology-hemodynamic-disorders-iv-hemodynamic-disorders/v1/cc-ta.vtt",
+              "path": "https://pathology.cbme.in/cc/videos/pa-general-pathology-hemodynamic-disorders-iv-hemodynamic-disorders/v2/cc-en.vtt",
               "mime": "text/vtt",
               "copyright": {
                 "license": "U"
@@ -61,13 +37,13 @@
       "interactions": [
         {
           "duration": {
-            "from": 155.735625,
-            "to": 165.735625
+            "from": 154.95241666666666,
+            "to": 164.95241666666666
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A 6-year-old child with nephrotic syndrome presents with periorbital puffiness a</p>",
+          "label": "<p>A patient with filariasis develops progressive limb swelling. Which mechanism of</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -76,41 +52,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A 6-year-old child with nephrotic syndrome presents with periorbital puffiness and pedal oedema. Which pathophysiological mechanism most directly explains the oedema?</p>",
+              "question": "<p>A patient with filariasis develops progressive limb swelling. Which mechanism of oedema is primarily responsible?</p>",
               "answers": [
                 {
-                  "text": "<div>Increased capillary hydrostatic pressure from fluid overload</div>",
+                  "text": "<div>Increased capillary hydrostatic pressure</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Raised hydrostatic pressure drives oedema in heart failure and venous obstruction. In nephrotic syndrome, the primary insult is massive urinary protein loss, not volume overload.</div>",
+                    "chosenFeedback": "<div>Increased hydrostatic pressure causes oedema in conditions like heart failure or deep vein thrombosis, not filariasis.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Decreased plasma oncotic pressure from urinary protein loss</div>",
+                  "text": "<div>Reduced plasma oncotic pressure</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Reduced oncotic pressure causes oedema in nephrotic syndrome or cirrhosis, where plasma protein is lost or underproduced.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Lymphatic obstruction</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Nephrotic syndrome causes heavy proteinuria, depleting plasma albumin. Since albumin generates most of the oncotic pressure that pulls fluid into capillaries, its loss allows fluid to leak into the interstitium.</div>",
+                    "chosenFeedback": "<div>Filariasis is a parasitic infection that blocks lymphatic drainage, preventing the lymphatics from clearing excess interstitial fluid — a key safety-valve failure.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Lymphatic obstruction from inflammatory infiltrates</div>",
+                  "text": "<div>Sodium and water retention</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Lymphatic obstruction causes non-pitting oedema, as seen in filariasis caused by Wuchereria bancrofti. Nephrotic syndrome does not damage lymphatic channels.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Increased vascular permeability from endothelial damage</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Increased permeability produces protein-rich exudate, typically in acute inflammation. Nephrotic oedema is a protein-poor transudate driven by oncotic pressure loss, not endothelial injury.</div>",
+                    "chosenFeedback": "<div>Sodium and water retention is the mechanism in kidney disease, where the kidneys fail to excrete excess fluid.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -119,12 +95,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Review the five mechanisms. Nephrotic syndrome → massive proteinuria → low plasma albumin → reduced oncotic pressure → fluid leaks into the interstitium as a protein-poor transudate."
+                  "feedback": "The five mechanisms of oedema are: increased hydrostatic pressure, reduced oncotic pressure, lymphatic obstruction, sodium and water retention, and increased capillary permeability. Filariasis specifically blocks lymphatics."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Well done. Nephrotic syndrome is the classic example of oedema from reduced plasma oncotic pressure — one of the five mechanisms you just reviewed."
+                  "feedback": "Correct! Filariasis causes oedema by blocking lymphatic drainage — one of the five mechanisms discussed."
                 }
               ],
               "behaviour": {
@@ -151,11 +127,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "45e66be9-4ac1-4cbe-8027-485aa89f3ca5",
+            "subContentId": "46f8ed70-42a8-40c2-bf2b-658dac380eba",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A 6-year-old child with nephrotic syndro",
+              "title": "A patient with filariasis develops progr",
               "authors": [],
               "changes": []
             }
@@ -171,13 +147,343 @@
         },
         {
           "duration": {
-            "from": 341.6420833333333,
-            "to": 351.6420833333333
+            "from": 250.84954166666668,
+            "to": 260.8495416666667
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Hyperaemia is caused by impaired venous outflow, whereas congestion results from</p>",
+          "label": "<p>A patient with congestive heart failure experiences worsening breathlessness whe</p>",
+          "x": 30,
+          "y": 30,
+          "width": 40,
+          "height": 25,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>A patient with congestive heart failure experiences worsening breathlessness when lying flat. This orthopnoea occurs because:</p>",
+              "answers": [
+                {
+                  "text": "<div>The diaphragm is compressed by abdominal ascites in the supine position</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>While ascites can impair diaphragmatic excursion, orthopnoea is primarily driven by fluid redistribution from dependent areas to the lungs, not by diaphragmatic compression.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Fluid pooled in the lower extremities redistributes to the pulmonary circulation</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Lying flat eliminates the gravitational gradient that keeps fluid pooled in the legs. This fluid re-enters the central and pulmonary circulation, flooding the alveoli and worsening breathlessness.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Bronchospasm is triggered reflexly by the supine position</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Orthopnoea in heart failure is not a bronchospastic phenomenon — it is caused by haemodynamic redistribution of fluid to the lungs.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Lymphatic drainage of the lungs ceases during sleep</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Pulmonary lymphatic drainage does not stop during sleep. The problem is the sudden increase in fluid entering the pulmonary vasculature, which overwhelms drainage capacity.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "Orthopnoea occurs because lying flat removes the gravitational gradient that keeps oedema fluid in the dependent limbs. The fluid shifts into the pulmonary circulation, flooding the lungs."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Correct! Lying flat lets gravity redistribute peripheral oedema fluid back into the pulmonary circulation, causing pulmonary congestion and breathlessness."
+                }
+              ],
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry"
+              }
+            },
+            "subContentId": "d286fd4e-d9b4-44ec-864b-e336e96fedaa",
+            "metadata": {
+              "contentType": "Multiple Choice",
+              "license": "U",
+              "title": "A patient with congestive heart failure",
+              "authors": [],
+              "changes": []
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "goto": {
+            "type": "timecode",
+            "visualize": false
+          }
+        },
+        {
+          "duration": {
+            "from": 391.19112499999994,
+            "to": 401.19112499999994
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "label": "<p>Chronic venous congestion of the liver produces a characteristic 'nutmeg' appear</p>",
+          "x": 30,
+          "y": 30,
+          "width": 40,
+          "height": 25,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>Chronic venous congestion of the liver produces a characteristic 'nutmeg' appearance on the cut surface. This mottled pattern arises because:</p>",
+              "answers": [
+                {
+                  "text": "<div>Portal vein thrombosis causes patchy ischaemic necrosis throughout the liver parenchyma</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>The nutmeg pattern is due to passive venous congestion from backed-up cardiac outflow, not portal vein thrombosis. The congestion centres on the hepatic venous drainage, not the portal inflow.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Congestion is most severe around the central vein, while periportal zones remain paler and fatty</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Blood dams back from the heart into the hepatic veins. The centrilobular zone becomes deeply congested and dark, while the periportal zone, farthest from the venous outflow, stays relatively spared and paler — creating the nutmeg contrast.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Arteriolar dilation delivers excess oxygenated blood uniformly to the hepatic lobule</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>That would describe active hyperaemia, not passive congestion. Congestion involves venous outflow obstruction and deoxygenated blood, making the tissue dusky rather than bright red.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Alternating zones of hepatocyte regeneration and fibrosis create a striped pattern</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>While prolonged congestion can eventually lead to cardiac cirrhosis with centrilobular fibrosis, the initial nutmeg pattern reflects congestion versus sparing, not regeneration alternating with fibrosis.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "The nutmeg liver results from zonal congestion within each hepatic lobule — worst around the central vein and least around the portal triad, producing a characteristic mottled cut surface."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Correct! The nutmeg pattern reflects the zonal difference in congestion: dark centrilobular congestion contrasting with paler, fatty periportal areas."
+                }
+              ],
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry"
+              }
+            },
+            "subContentId": "f5349956-d0ba-4335-9891-88665fb1f217",
+            "metadata": {
+              "contentType": "Multiple Choice",
+              "license": "U",
+              "title": "Chronic venous congestion of the liver p",
+              "authors": [],
+              "changes": []
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "goto": {
+            "type": "timecode",
+            "visualize": false
+          }
+        },
+        {
+          "duration": {
+            "from": 625.5179999999999,
+            "to": 635.5179999999999
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "label": "<p>A thrombus in a deep leg vein can follow one of four fates. Which fate is the mo</p>",
+          "x": 30,
+          "y": 30,
+          "width": 40,
+          "height": 25,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>A thrombus in a deep leg vein can follow one of four fates. Which fate is the most clinically dangerous?</p>",
+              "answers": [
+                {
+                  "text": "<div>Propagation — the thrombus extends along the vessel</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Propagation enlarges the clot and increases the risk of later embolisation, but it is not the most dangerous outcome on its own.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Dissolution — fibrinolytic enzymes break the clot down</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Dissolution is actually the most favourable outcome — the body's own enzymes clear the clot completely, especially when it is small and recent.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Embolisation — a fragment travels to the pulmonary vasculature</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Embolisation is the most dangerous fate because a detached fragment can lodge in the pulmonary arteries, causing a potentially fatal pulmonary embolism — the classic cause of sudden post-operative breathlessness.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Organisation and recanalisation — the clot is converted to scar tissue</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Organisation is a slow, reparative process in which new tissue grows into the thrombus and may partially restore flow. It is not dangerous in itself.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "The four fates of a thrombus are propagation, embolisation, dissolution, and organisation with recanalisation. Embolisation is the most dangerous because a detached clot fragment can cause a fatal pulmonary embolism."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Correct! Embolisation to the pulmonary circulation is the most feared complication of deep vein thrombosis."
+                }
+              ],
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry"
+              }
+            },
+            "subContentId": "9105b341-0aec-4e9b-bd63-1afa8ca4adc4",
+            "metadata": {
+              "contentType": "Multiple Choice",
+              "license": "U",
+              "title": "A thrombus in a deep leg vein can follow",
+              "authors": [],
+              "changes": []
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "goto": {
+            "type": "timecode",
+            "visualize": false
+          }
+        },
+        {
+          "duration": {
+            "from": 740.4055416666666,
+            "to": 750.4055416666666
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "label": "<p>A cerebral infarct caused by arterial occlusion undergoes coagulative necrosis, </p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -186,7 +492,7 @@
           "action": {
             "library": "H5P.TrueFalse 1.8",
             "params": {
-              "question": "<p>Hyperaemia is caused by impaired venous outflow, whereas congestion results from increased arteriolar inflow.</p>",
+              "question": "<p>A cerebral infarct caused by arterial occlusion undergoes coagulative necrosis, the same pattern seen in infarcts of the kidney and spleen.</p>",
               "correct": "false",
               "behaviour": {
                 "enableRetry": true,
@@ -204,16 +510,16 @@
                 "submitAnswer": "Submit",
                 "showSolutionButton": "Show solution",
                 "tryAgain": "Retry",
-                "wrongAnswerMessage": "The definitions are actually reversed. Hyperaemia is ACTIVE — increased arteriolar inflow makes tissue bright red and warm. Congestion is PASSIVE — impaired venous drainage dams blood back, producing dusky, cool tissue. Remember: hyperaemia = more blood IN, congestion = less blood OUT.",
-                "correctAnswerMessage": "Correct — the definitions are reversed. Hyperaemia is an ACTIVE process driven by increased arteriolar inflow (e.g., exercise, inflammation), producing warm, bright-red tissue. Congestion is PASSIVE, caused by impaired venous outflow (e.g., heart failure), producing cool, dusky red-purple tissue.",
+                "wrongAnswerMessage": "The brain is a famous exception. Although arterial occlusion in the kidney or spleen produces coagulative necrosis, a cerebral infarct characteristically undergoes liquefactive necrosis — the tissue is digested and eventually replaced by a fluid-filled cavity.",
+                "correctAnswerMessage": "Correct — the statement is false! Brain infarcts are a notable exception. Despite being caused by arterial occlusion like renal or splenic infarcts, they characteristically undergo liquefactive necrosis. The dead tissue is digested by enzymes, eventually leaving a cystic cavity.",
                 "scoreBarLabel": "You got :num out of :total points"
               }
             },
-            "subContentId": "2c2534a3-35c6-4e4b-8c70-243ae970c527",
+            "subContentId": "58eb861d-0f8d-406f-a977-4c8323055a12",
             "metadata": {
               "contentType": "True/False Question",
               "license": "U",
-              "title": "Hyperaemia is caused by impaired venous",
+              "title": "A cerebral infarct caused by arterial oc",
               "authors": [],
               "changes": []
             }
@@ -229,13 +535,13 @@
         },
         {
           "duration": {
-            "from": 509.5578333333333,
-            "to": 519.5578333333333
+            "from": 947.3890833333332,
+            "to": 957.3890833333332
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A patient with proximal DVT is found to have partial restoration of blood flow t</p>",
+          "label": "<p>In the initial compensated stage of shock, blood pressure is maintained despite </p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -244,41 +550,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A patient with proximal DVT is found to have partial restoration of blood flow through the previously occluded segment two weeks after diagnosis. Which fate of the thrombus does this finding represent?</p>",
+              "question": "<p>In the initial compensated stage of shock, blood pressure is maintained despite reduced tissue perfusion. The primary mechanisms responsible are:</p>",
               "answers": [
                 {
-                  "text": "<div>Propagation</div>",
+                  "text": "<div>Widespread vasodilation and increased capillary permeability</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Propagation means the thrombus extends further along the vessel, worsening the occlusion. It does not restore blood flow.</div>",
+                    "chosenFeedback": "<div>Vasodilation and capillary leak are features of distributive (septic) shock, not the compensatory response. Compensation requires vasoconstriction, not vasodilation.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Embolisation</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Embolisation means a fragment detaches and lodges downstream, such as in the pulmonary arteries. It does not restore flow at the original site.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Dissolution</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Dissolution by plasmin lyses the clot, and is the mechanism exploited by acute thrombolytic therapy (tPA). It acts within hours, not over weeks, and would clear the clot entirely rather than partially restoring flow.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Organisation and recanalisation</div>",
+                  "text": "<div>Tachycardia and peripheral vasoconstriction</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Over days to weeks, connective tissue replaces the thrombus (organisation), and new vascular channels grow through it, partially restoring blood flow (recanalisation). This is a slower but important reparative process.</div>",
+                    "chosenFeedback": "<div>The sympathetic nervous system responds to falling cardiac output by increasing heart rate and constricting peripheral vessels, redirecting blood to vital organs and maintaining systemic blood pressure — at least temporarily.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Anaerobic metabolism producing lactic acid that acts as a vasopressor</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Lactic acid is a marker of tissue hypoxia in progressive shock — it is a consequence of failing compensation, not a compensatory mechanism. Lactate does not act as a vasopressor.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Activation of disseminated intravascular coagulation to seal leaking vessels</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>DIC is a complication of irreversible shock and represents organ failure, not a compensatory response. It worsens perfusion rather than preserving it.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -287,12 +593,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Review the four fates. Partial flow restoration over weeks points to organisation (replacement by connective tissue) and recanalisation (new vascular channels growing through the organised thrombus)."
+                  "feedback": "In compensated shock, the sympathetic nervous system maintains blood pressure through tachycardia and peripheral vasoconstriction. When these mechanisms fail, the patient enters progressive shock with lactic acidosis and falling blood pressure."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Well done. Organisation replaces the clot with fibrous tissue, and recanalisation forms new channels within it — restoring partial flow over weeks."
+                  "feedback": "Correct! Tachycardia and vasoconstriction are the body's initial compensatory responses that maintain blood pressure in the early stage of shock."
                 }
               ],
               "behaviour": {
@@ -319,231 +625,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "eb8a64ec-de88-42ea-ba4a-b4d48641e090",
+            "subContentId": "ece09a1c-3e14-4b26-846a-8abe0b7d186b",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A patient with proximal DVT is found to",
-              "authors": [],
-              "changes": []
-            }
-          },
-          "visuals": {
-            "backgroundColor": "rgb(255, 255, 255)",
-            "boxShadow": true
-          },
-          "goto": {
-            "type": "timecode",
-            "visualize": false
-          }
-        },
-        {
-          "duration": {
-            "from": 608.8025,
-            "to": 618.8025
-          },
-          "pause": true,
-          "displayType": "poster",
-          "buttonOnMobile": false,
-          "label": "<p>Infarcts in the kidney, spleen, and heart undergo coagulative necrosis, but cere</p>",
-          "x": 30,
-          "y": 30,
-          "width": 40,
-          "height": 25,
-          "libraryTitle": "Multiple Choice",
-          "action": {
-            "library": "H5P.MultiChoice 1.16",
-            "params": {
-              "question": "<p>Infarcts in the kidney, spleen, and heart undergo coagulative necrosis, but cerebral infarcts undergo liquefactive necrosis instead. Which characteristic of brain tissue best explains this exception?</p>",
-              "answers": [
-                {
-                  "text": "<div>The brain has an extensive collateral arterial supply that limits infarct size</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>The circle of Willis provides some collateral flow, but collateral supply determines infarct SIZE, not the TYPE of necrosis. The necrosis pattern depends on the tissue's structural composition.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>The brain is rich in lipid and lacks a structural protein scaffold</div>",
-                  "correct": true,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Correct. Coagulative necrosis preserves cell outlines because structural proteins denature but maintain their shape as ghost cells. Brain parenchyma is lipid-rich with minimal structural scaffold, so the tissue dissolves completely into a fluid-filled cyst — liquefactive necrosis.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Neutrophils infiltrate brain infarcts more rapidly than in other organs</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Neutrophil infiltration is actually slower in the brain due to the blood–brain barrier. The liquefactive pattern results from tissue composition (high lipid, low structural protein), not the speed of inflammatory cell arrival.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Cerebral infarcts are caused exclusively by venous occlusion rather than arterial</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Most cerebral infarcts result from arterial occlusion (thrombotic or embolic stroke). Venous infarcts are rare. The type of necrosis depends on the tissue's structural composition, not the type of vessel occluded.</div>",
-                    "notChosenFeedback": ""
-                  }
-                }
-              ],
-              "overallFeedback": [
-                {
-                  "from": 0,
-                  "to": 50,
-                  "feedback": "The brain is the critical exception. Its tissue is lipid-rich with minimal structural scaffold, so denatured proteins cannot hold cell outlines. Instead, the tissue dissolves into a fluid-filled cyst — liquefactive necrosis. Never apply coagulative necrosis to a brain infarct."
-                },
-                {
-                  "from": 51,
-                  "to": 100,
-                  "feedback": "Exactly. The brain's high lipid content and lack of a structural protein scaffold mean that dead tissue dissolves rather than maintaining ghost-cell outlines — the key reason brain infarcts liquefy."
-                }
-              ],
-              "behaviour": {
-                "enableRetry": true,
-                "enableSolutionsButton": true,
-                "enableCheckButton": true,
-                "type": "auto",
-                "singlePoint": false,
-                "randomAnswers": true,
-                "showSolutionsRequiresInput": true,
-                "confirmCheckDialog": false,
-                "confirmRetryDialog": false,
-                "autoCheck": false,
-                "passPercentage": 100,
-                "showScorePoints": true
-              },
-              "media": {
-                "disableImageZooming": false
-              },
-              "UI": {
-                "checkAnswerButton": "Check",
-                "submitAnswerButton": "Submit",
-                "showSolutionButton": "Show solution",
-                "tryAgainButton": "Retry"
-              }
-            },
-            "subContentId": "4cf623e2-54bc-4a06-80f9-85aa5c675e1b",
-            "metadata": {
-              "contentType": "Multiple Choice",
-              "license": "U",
-              "title": "Infarcts in the kidney, spleen, and hear",
-              "authors": [],
-              "changes": []
-            }
-          },
-          "visuals": {
-            "backgroundColor": "rgb(255, 255, 255)",
-            "boxShadow": true
-          },
-          "goto": {
-            "type": "timecode",
-            "visualize": false
-          }
-        },
-        {
-          "duration": {
-            "from": 794.5730416666668,
-            "to": 804.5730416666668
-          },
-          "pause": true,
-          "displayType": "poster",
-          "buttonOnMobile": false,
-          "label": "<p>You are shown a lung specimen with a dark red-brown, wedge-shaped lesion. Applyi</p>",
-          "x": 30,
-          "y": 30,
-          "width": 40,
-          "height": 25,
-          "libraryTitle": "Multiple Choice",
-          "action": {
-            "library": "H5P.MultiChoice 1.16",
-            "params": {
-              "question": "<p>You are shown a lung specimen with a dark red-brown, wedge-shaped lesion. Applying the four-step framework, which mechanism best explains why this infarct is haemorrhagic rather than pale?</p>",
-              "answers": [
-                {
-                  "text": "<div>The pulmonary artery is an end-artery with no collateral supply</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>If the pulmonary artery were a true end-artery, the infarct would be pale — like those in the kidney and spleen. The lung's dual arterial supply is precisely why its infarcts are haemorrhagic, not pale.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>The bronchial artery refills the infarcted zone after pulmonary artery occlusion</div>",
-                  "correct": true,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Correct. The lung has dual arterial supply — pulmonary and bronchial. When a pulmonary embolus blocks one, the bronchial artery continues to perfuse the dead tissue with blood, producing the characteristic dark red-brown (haemorrhagic) appearance.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Venous congestion from left heart failure traps blood in the infarcted zone</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>While left heart failure may coexist and worsen outcomes, the haemorrhagic appearance of a pulmonary infarct is fundamentally explained by the lung's dual arterial supply allowing reperfusion of dead tissue.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Fibrinolysis dissolves the embolus, causing sudden arterial reperfusion injury</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Fibrinolysis may eventually clear a clot, but the immediate haemorrhagic appearance results from the bronchial artery, which continues to supply blood to the infarcted zone while the pulmonary artery remains occluded.</div>",
-                    "notChosenFeedback": ""
-                  }
-                }
-              ],
-              "overallFeedback": [
-                {
-                  "from": 0,
-                  "to": 50,
-                  "feedback": "Remember the rule: haemorrhagic infarcts form when blood re-enters a dead zone. The lung has two arterial supplies (pulmonary and bronchial). When a pulmonary embolus occludes one, the bronchial artery refills the infarcted tissue, producing a dark red-brown appearance."
-                },
-                {
-                  "from": 51,
-                  "to": 100,
-                  "feedback": "Well done. The lung's dual arterial supply is the key — the bronchial artery refills dead tissue that the occluded pulmonary artery can no longer reach, producing a haemorrhagic infarct."
-                }
-              ],
-              "behaviour": {
-                "enableRetry": true,
-                "enableSolutionsButton": true,
-                "enableCheckButton": true,
-                "type": "auto",
-                "singlePoint": false,
-                "randomAnswers": true,
-                "showSolutionsRequiresInput": true,
-                "confirmCheckDialog": false,
-                "confirmRetryDialog": false,
-                "autoCheck": false,
-                "passPercentage": 100,
-                "showScorePoints": true
-              },
-              "media": {
-                "disableImageZooming": false
-              },
-              "UI": {
-                "checkAnswerButton": "Check",
-                "submitAnswerButton": "Submit",
-                "showSolutionButton": "Show solution",
-                "tryAgainButton": "Retry"
-              }
-            },
-            "subContentId": "14ee0787-a60d-4335-b4d0-b9a882eb7eb9",
-            "metadata": {
-              "contentType": "Multiple Choice",
-              "license": "U",
-              "title": "You are shown a lung specimen with a dar",
+              "title": "In the initial compensated stage of shoc",
               "authors": [],
               "changes": []
             }
@@ -565,44 +651,52 @@
         },
         {
           "time": 4,
-          "label": "A 58-year-old man arrives gasping at 3 in the morning, co…"
+          "label": "It's three in the morning, and a fifty-eight-year-old man…"
         },
         {
-          "time": 53,
-          "label": "Fluid moves across capillary walls because four competing…"
+          "time": 58,
+          "label": "Think back to Year One physiology for a moment."
         },
         {
           "time": 156,
-          "label": "The character of oedema fluid tells you its mechanism."
+          "label": "Fluid that leaks out of vessels tells you its own story,…"
         },
         {
-          "time": 247,
-          "label": "Hyperaemia and congestion both describe excess blood in a…"
+          "time": 251,
+          "label": "Hyperaemia and congestion both mean more blood pooling in…"
         },
         {
-          "time": 342,
-          "label": "Recall from earlier: normal haemostasis moves through vas…"
+          "time": 322,
+          "label": "Haemorrhage simply means blood escaping from the vascular…"
         },
         {
-          "time": 423,
-          "label": "Once a thrombus forms, it follows one of four paths."
+          "time": 392,
+          "label": "Virchow's triad explains why clots form inside blood vess…"
         },
         {
-          "time": 510,
-          "label": "Every infarct has a colour that encodes its mechanism."
+          "time": 468,
+          "label": "A thrombus doesn't just sit still once it forms."
         },
         {
-          "time": 609,
+          "time": 626,
+          "label": "Infarction is an area of tissue death caused by a blocked…"
+        },
+        {
+          "time": 741,
           "label": "Shock is not simply low blood pressure."
         },
         {
-          "time": 714,
-          "label": "Four specimens cover the entire range the examiner can ask."
+          "time": 837,
+          "label": "Remember the autopsy case we opened with, the one showing…"
+        },
+        {
+          "time": 948,
+          "label": "Here is a systematic way to approach any specimen in the…"
         }
       ],
       "endscreens": [
         {
-          "time": 833,
+          "time": 1075,
           "label": "End"
         }
       ]
@@ -614,7 +708,7 @@
           "intro": "Course summary",
           "summaries": [
             {
-              "subContentId": "fdd1f890-186b-4971-95f4-b45fd4e3826b",
+              "subContentId": "774607ec-5cbd-413e-bd97-58ae0030685d",
               "tip": "",
               "summary": [
                 "Review the video interactions to check your understanding."
@@ -637,7 +731,7 @@
           "tipButtonLabel": "Show tip",
           "scoreLabel": "False statements:"
         },
-        "subContentId": "fd701a38-267d-4a4b-bc83-c1c61a6d1bc0",
+        "subContentId": "1915f530-7fe9-44a7-99be-7fdf72db4729",
         "metadata": {
           "contentType": "Summary",
           "license": "U",

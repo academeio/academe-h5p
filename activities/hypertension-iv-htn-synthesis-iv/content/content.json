@@ -3,8 +3,8 @@
     "video": {
       "files": [
         {
-          "path": "https://vdo.cbme.in/b88edf97-388e-4632-a607-7b6fce0de8e6/playlist.m3u8",
-          "mime": "application/vnd.apple.mpegurl",
+          "path": "https://cdn.cbme.in/videos/hypertension-iv-htn-synthesis/v3/video.mp4",
+          "mime": "video/mp4",
           "copyright": {
             "license": "U"
           }
@@ -13,7 +13,7 @@
       "startScreenOptions": {
         "title": "IM8.{1-8,10-19} | Hypertension — Interactive Lecture",
         "hideStartTitle": false,
-        "shortStartDescription": "Interactive lecture with 6 embedded questions for IM8.1-IM8.8."
+        "shortStartDescription": "Interactive lecture with 6 embedded questions for IM8.1-IM8.19."
       },
       "textTracks": {
         "videoTrack": [
@@ -22,31 +22,7 @@
             "kind": "subtitles",
             "srcLang": "en",
             "track": {
-              "path": "https://general-medicine.cbme.in/cc/videos/hypertension-iv-htn-synthesis/v2/cc-en.vtt",
-              "mime": "text/vtt",
-              "copyright": {
-                "license": "U"
-              }
-            }
-          },
-          {
-            "label": "Hindi",
-            "kind": "subtitles",
-            "srcLang": "hi",
-            "track": {
-              "path": "https://general-medicine.cbme.in/cc/videos/hypertension-iv-htn-synthesis/v2/cc-hi.vtt",
-              "mime": "text/vtt",
-              "copyright": {
-                "license": "U"
-              }
-            }
-          },
-          {
-            "label": "Tamil",
-            "kind": "subtitles",
-            "srcLang": "ta",
-            "track": {
-              "path": "https://general-medicine.cbme.in/cc/videos/hypertension-iv-htn-synthesis/v2/cc-ta.vtt",
+              "path": "https://general-medicine.cbme.in/cc/videos/hypertension-iv-htn-synthesis/v3/cc-en.vtt",
               "mime": "text/vtt",
               "copyright": {
                 "license": "U"
@@ -61,13 +37,13 @@
       "interactions": [
         {
           "duration": {
-            "from": 189.90941666666666,
-            "to": 199.90941666666666
+            "from": 163.801625,
+            "to": 173.801625
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A 46-year-old man records a blood pressure of 134/86 mmHg on two separate visits</p>",
+          "label": "<p>According to India's own guideline (IGH-4, 2019), at what blood pressure level i</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -76,41 +52,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A 46-year-old man records a blood pressure of 134/86 mmHg on two separate visits. Under which classification is this reading categorised as hypertension?</p>",
+              "question": "<p>According to India's own guideline (IGH-4, 2019), at what blood pressure level is hypertension diagnosed and drug treatment initiated?</p>",
               "answers": [
                 {
-                  "text": "<div>JNC 7</div>",
+                  "text": "<div>120/80 mmHg</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Under JNC 7, hypertension begins at 140/90 mmHg. A reading of 134/86 falls into the pre-hypertension category (120–139/80–89).</div>",
+                    "chosenFeedback": "<div>120/80 mmHg marks the upper limit of normal blood pressure. It is not a diagnostic threshold for hypertension under any major guideline.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>ACC/AHA 2017</div>",
+                  "text": "<div>130/80 mmHg</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>130/80 mmHg is the ACC/AHA 2017 threshold used in the United States. India's IGH-4 guideline uses a higher threshold of 140/90 mmHg.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>140/90 mmHg</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>The ACC/AHA 2017 guideline sets hypertension at 130/80 mmHg. A reading of 134/86 qualifies as Stage 1 hypertension (130–139/80–89).</div>",
+                    "chosenFeedback": "<div>Correct. IGH-4 (2019), like JNC 7, defines hypertension at 140/90 mmHg and uses this as the trigger for initiating drug treatment.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Indian Guidelines on Hypertension, 4th edition</div>",
+                  "text": "<div>150/95 mmHg</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>IGH-IV adopts the JNC 7 threshold of 140/90 mmHg, so 134/86 falls below the hypertension cut-off in this system.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Both JNC 7 and ACC/AHA 2017</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Only the ACC/AHA 2017 system classifies this reading as hypertension (≥130/80). Under JNC 7, it remains pre-hypertension.</div>",
+                    "chosenFeedback": "<div>150/95 mmHg was an older WHO threshold that has been superseded. Current Indian guidelines use 140/90 mmHg.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -119,12 +95,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The ACC/AHA 2017 guideline lowered the hypertension threshold to 130/80 mmHg, while JNC 7 and Indian guidelines retain the threshold at 140/90. A reading of 134/86 is Stage 1 under ACC/AHA 2017 but only pre-hypertension under JNC 7."
+                  "feedback": "India's IGH-4 (2019) defines hypertension at 140/90 mmHg, the same as JNC 7. This differs from the ACC/AHA 2017 threshold of 130/80 mmHg — a patient can be labelled differently depending on which system you use."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct. The same reading can be 'hypertension' or 'pre-hypertension' depending on which guideline you cite. Always state which classification system you are using — this avoids clinical miscommunication."
+                  "feedback": "Correct! India follows the 140/90 mmHg threshold from IGH-4 (2019) — higher than the ACC/AHA 2017 guideline's 130/80 mmHg. Always state which classification you are citing."
                 }
               ],
               "behaviour": {
@@ -151,11 +127,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "bae6a165-7264-4be1-9d5b-3acaa4fdfc04",
+            "subContentId": "3e877e71-eaea-4a01-b066-f57887b6406d",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A 46-year-old man records a blood pressu",
+              "title": "According to India's own guideline (IGH-",
               "authors": [],
               "changes": []
             }
@@ -171,13 +147,13 @@
         },
         {
           "duration": {
-            "from": 363.17824999999993,
-            "to": 373.17824999999993
+            "from": 292.9478333333333,
+            "to": 302.9478333333333
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A 32-year-old man with no family history of hypertension has persistent BP of 15</p>",
+          "label": "<p>Which of the following best explains why primary hypertension is called 'essenti</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -186,41 +162,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A 32-year-old man with no family history of hypertension has persistent BP of 158/102 mmHg and spontaneous hypokalaemia without diuretic use. Which secondary cause should be investigated first?</p>",
+              "question": "<p>Which of the following best explains why primary hypertension is called 'essential' or 'multifactorial'?</p>",
               "answers": [
                 {
-                  "text": "<div>Pheochromocytoma</div>",
+                  "text": "<div>It is driven solely by excess aldosterone from the adrenal gland</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Pheochromocytoma presents with the classic triad of episodic headache, palpitations, and sweating — spontaneous hypokalaemia is not a feature.</div>",
+                    "chosenFeedback": "<div>Excess aldosterone production is an identifiable, single cause — that is Conn syndrome, a form of secondary hypertension, not primary.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Primary aldosteronism</div>",
+                  "text": "<div>Multiple pathways — RAAS overactivity, sympathetic overdrive, impaired renal sodium excretion, endothelial dysfunction, and chronic inflammation — converge to raise blood pressure</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Spontaneous hypokalaemia without diuretic use is a hallmark red flag for primary aldosteronism, where excess aldosterone causes sodium retention and potassium wasting.</div>",
+                    "chosenFeedback": "<div>Correct. Primary hypertension arises because several regulatory systems become deranged simultaneously. No single mechanism accounts for the rise in blood pressure.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Coarctation of the aorta</div>",
+                  "text": "<div>It always results from narrowing of the renal artery reducing kidney perfusion</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Coarctation is suspected when blood pressure is higher in the arms than the legs. Hypokalaemia is not a feature of this congenital narrowing.</div>",
+                    "chosenFeedback": "<div>Renal artery stenosis is a structural, identifiable cause. It produces secondary hypertension that may be surgically reversible.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Obstructive sleep apnoea</div>",
+                  "text": "<div>It is caused entirely by dietary sodium excess and obesity</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>OSA presents with snoring, daytime somnolence, and morning headaches. It does not cause hypokalaemia.</div>",
+                    "chosenFeedback": "<div>While these are modifiable risk factors, primary hypertension also involves intrinsic mechanisms such as RAAS overactivity and endothelial dysfunction that operate independently of diet and body weight.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -229,12 +205,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Each secondary cause carries distinct red flags. Spontaneous hypokalaemia without diuretics specifically points to primary aldosteronism — excess aldosterone drives potassium wasting alongside sodium retention and volume expansion."
+                  "feedback": "Primary hypertension arises because several mechanisms — RAAS, sympathetic nervous system, renal sodium handling, endothelial function, and chronic inflammation — all contribute simultaneously. Finding a single identifiable cause would reclassify it as secondary hypertension."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct. Spontaneous hypokalaemia in a young hypertensive without diuretic use is a classic pointer to primary aldosteronism (Conn syndrome) and warrants an aldosterone-to-renin ratio as the screening test."
+                  "feedback": "Correct! Primary hypertension results from the convergence of multiple regulatory pathways — no single cause explains it. This distinguishes it from secondary hypertension, where one identifiable cause can often be found and treated."
                 }
               ],
               "behaviour": {
@@ -261,11 +237,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "c703d3fe-98e6-4451-8514-57a878de1d4a",
+            "subContentId": "2e2e11f8-c27a-4aaa-9f9b-e15671ee2df9",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A 32-year-old man with no family history",
+              "title": "Which of the following best explains why",
               "authors": [],
               "changes": []
             }
@@ -281,13 +257,13 @@
         },
         {
           "duration": {
-            "from": 503.1372499999999,
-            "to": 513.1372499999999
+            "from": 461.47599999999994,
+            "to": 471.47599999999994
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A patient with blood pressure of 210/130 mmHg, a normal neurological examination</p>",
+          "label": "<p>The severity of blood pressure elevation alone determines whether a hypertensive</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -296,7 +272,7 @@
           "action": {
             "library": "H5P.TrueFalse 1.8",
             "params": {
-              "question": "<p>A patient with blood pressure of 210/130 mmHg, a normal neurological examination, intact retinas, and flat troponin has a hypertensive emergency requiring intravenous therapy.</p>",
+              "question": "<p>The severity of blood pressure elevation alone determines whether a hypertensive crisis is classified as an urgency or an emergency.</p>",
               "correct": "false",
               "behaviour": {
                 "enableRetry": true,
@@ -314,16 +290,16 @@
                 "submitAnswer": "Submit",
                 "showSolutionButton": "Show solution",
                 "tryAgain": "Retry",
-                "wrongAnswerMessage": "The critical question is not the blood pressure number but whether there is acute end-organ damage. With a normal neurological exam, intact retinas, and flat troponin, this is hypertensive urgency. Emergency requires encephalopathy, papilloedema, or rising creatinine — and demands IV therapy with ICU admission.",
-                "correctAnswerMessage": "Correct. Despite the alarming BP, the absence of acute end-organ damage (normal neuro exam, intact retinas, flat troponin) classifies this as hypertensive urgency — managed with gradual oral reduction over 24–48 hours, not IV therapy.",
+                "wrongAnswerMessage": "The blood pressure number alone does not determine the classification. What matters is whether there is acute target organ damage — to the brain, heart, kidneys, or eyes. Without it, the same severe reading is managed as an urgency with oral medications; with organ damage, it is an emergency requiring intravenous therapy and ICU care.",
+                "correctAnswerMessage": "Exactly right — the critical distinction is the presence or absence of acute target organ damage, not the blood pressure number itself. The same severe reading (e.g. 190/125 mmHg) is an urgency if there is no organ damage, but an emergency if papilloedema, rising creatinine, or neurological compromise is present.",
                 "scoreBarLabel": "You got :num out of :total points"
               }
             },
-            "subContentId": "3aa46a6f-0aaf-4a72-aedb-d2b4b60a91a3",
+            "subContentId": "144f31c9-12ce-4469-8c84-7c6262dd66b4",
             "metadata": {
               "contentType": "True/False Question",
               "license": "U",
-              "title": "A patient with blood pressure of 210/130",
+              "title": "The severity of blood pressure elevation",
               "authors": [],
               "changes": []
             }
@@ -339,13 +315,13 @@
         },
         {
           "duration": {
-            "from": 693.4857083333332,
-            "to": 703.4857083333332
+            "from": 671.1321249999999,
+            "to": 681.1321249999999
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Which investigation in the baseline hypertension workup detects the earliest sig</p>",
+          "label": "<p>In a newly diagnosed hypertensive patient, which combination of findings is used</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -354,41 +330,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>Which investigation in the baseline hypertension workup detects the earliest sign of renal target organ damage, often before serum creatinine becomes abnormal?</p>",
+              "question": "<p>In a newly diagnosed hypertensive patient, which combination of findings is used to determine overall cardiovascular risk and guide treatment decisions?</p>",
               "answers": [
                 {
-                  "text": "<div>Serum potassium</div>",
+                  "text": "<div>Blood pressure reading and age alone</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Serum potassium screens for primary aldosteronism (a secondary cause of hypertension), not for early renal target organ damage.</div>",
+                    "chosenFeedback": "<div>Age and blood pressure are important, but risk stratification requires a fuller picture — including evidence of target organ damage and the patient's full comorbidity profile.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Urine albumin-to-creatinine ratio</div>",
+                  "text": "<div>Blood pressure stage, risk factors, target organ damage, and comorbidities</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Microalbuminuria is the earliest marker of hypertensive nephropathy. It indicates glomerular damage and appears well before serum creatinine rises or eGFR falls.</div>",
+                    "chosenFeedback": "<div>Correct. These four domains are combined to stratify cardiovascular risk, which then directly determines whether to begin with lifestyle changes alone or add drug therapy immediately.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Fasting blood glucose</div>",
+                  "text": "<div>Family history and dietary sodium intake only</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Fasting glucose quantifies overall cardiovascular risk by detecting diabetes, but it does not directly detect renal damage from hypertension.</div>",
+                    "chosenFeedback": "<div>These are individual risk factors. Risk stratification integrates them alongside blood pressure stage, target organ status, and all comorbidities — no single pair of factors is sufficient.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Serum creatinine and eGFR</div>",
+                  "text": "<div>ECG findings and serum creatinine only</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Creatinine and eGFR assess kidney function but reflect later-stage damage. Urine albumin detects glomerular injury much earlier in the course of hypertensive nephropathy.</div>",
+                    "chosenFeedback": "<div>These investigations assess target organ damage (heart and kidneys), which is one of four domains. Risk stratification also requires blood pressure staging, broader risk factors, and comorbidities.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -397,12 +373,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The urine albumin-to-creatinine ratio detects microalbuminuria — the earliest sign of hypertensive nephropathy. Serum creatinine rises only after significant nephron loss. This is why both tests are in the baseline panel: they detect damage at different stages."
+                  "feedback": "Overall cardiovascular risk is stratified by combining blood pressure stage, risk factors (such as diabetes, smoking, dyslipidaemia), target organ damage (heart, kidneys, retina), and comorbidities. No single element in isolation determines the treatment approach."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct. The urine albumin-to-creatinine ratio is the earliest renal marker. Remember the key ECG limitation from this section too — Sokolow-Lyon detects only about half of anatomical LVH, so a normal ECG does not exclude cardiac damage."
+                  "feedback": "Correct! Cardiovascular risk stratification combines blood pressure stage with risk factors, evidence of target organ damage, and comorbidities. This integrated assessment — not any single test — drives the choice between lifestyle modification alone and immediate drug therapy."
                 }
               ],
               "behaviour": {
@@ -429,11 +405,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "82b036ab-e797-41d5-bebb-da2a1f1e143e",
+            "subContentId": "439adcf0-d2e6-41c0-b7e2-db1808b61643",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "Which investigation in the baseline hype",
+              "title": "In a newly diagnosed hypertensive patien",
               "authors": [],
               "changes": []
             }
@@ -449,13 +425,13 @@
         },
         {
           "duration": {
-            "from": 852.2319583333332,
-            "to": 862.2319583333332
+            "from": 792.9483333333332,
+            "to": 802.9483333333332
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A 52-year-old patient with type 2 diabetes and proteinuria needs antihypertensiv</p>",
+          "label": "<p>A 45-year-old patient has Stage 1 hypertension (BP 136/84 mmHg) with a ten-year </p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -464,41 +440,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A 52-year-old patient with type 2 diabetes and proteinuria needs antihypertensive therapy. Which drug class is the most appropriate first-line choice?</p>",
+              "question": "<p>A 45-year-old patient has Stage 1 hypertension (BP 136/84 mmHg) with a ten-year cardiovascular risk below 10 per cent and no high-risk conditions. What is the appropriate initial management under the ACC/AHA 2017 framework?</p>",
               "answers": [
                 {
-                  "text": "<div>Thiazide-like diuretic</div>",
+                  "text": "<div>Start two antihypertensive drugs immediately</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Thiazides are first-choice for uncomplicated hypertension but do not provide the renoprotective benefit of RAAS blockade needed when proteinuria is present.</div>",
+                    "chosenFeedback": "<div>Combination drug therapy from the outset is reserved for Stage 2 hypertension. This low-risk Stage 1 patient warrants a more conservative initial approach.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Beta-blocker</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Beta-blockers are reserved for heart failure or post-myocardial infarction. They are not recommended as first-line for uncomplicated hypertension or diabetic nephropathy.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>ACE inhibitor or angiotensin receptor blocker</div>",
+                  "text": "<div>Lifestyle modification alone, with reassessment at 3 months</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>ACEi or ARBs are the preferred first-line agents for diabetes with proteinuria. They reduce intraglomerular pressure and slow kidney disease progression beyond their blood pressure lowering effect.</div>",
+                    "chosenFeedback": "<div>Correct. For Stage 1 hypertension with a ten-year cardiovascular risk below 10%, lifestyle changes — salt restriction, exercise, DASH diet — are tried first. Drug therapy is added only if blood pressure remains uncontrolled at 3 months.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Calcium channel blocker</div>",
+                  "text": "<div>No treatment needed until blood pressure reaches 140/90 mmHg</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>CCBs are effective antihypertensives suited for elderly patients and isolated systolic hypertension, but ACEi/ARBs provide superior renoprotection in proteinuric diabetes.</div>",
+                    "chosenFeedback": "<div>Under ACC/AHA 2017 criteria, 136/84 mmHg already qualifies as Stage 1 hypertension. Waiting for 140/90 would apply JNC 7 thresholds and delay intervention.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Immediate drug therapy regardless of risk level</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Immediate drug therapy at Stage 1 is recommended only when the ten-year risk is 10% or higher, or when a high-risk condition such as diabetes or chronic kidney disease is present.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -507,12 +483,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "For diabetes with proteinuria, ACE inhibitors or ARBs are the first-line choice because they block the RAAS pathway, reduce proteinuria, and slow nephropathy progression — benefits that go beyond blood pressure reduction alone."
+                  "feedback": "For Stage 1 hypertension with a ten-year cardiovascular risk below 10%, the ACC/AHA 2017 guideline recommends lifestyle modification first — including salt restriction, 150 minutes of weekly exercise, and the DASH diet. Drug therapy is initiated only if reassessment at 3 months shows inadequate control."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct. Remember from the narration that ACEi/ARBs are contraindicated in pregnancy — an important caveat. For resistant hypertension on three drugs, spironolactone is the best fourth agent (PATHWAY-2 trial)."
+                  "feedback": "Correct! In low-risk Stage 1 hypertension, lifestyle modification is the first step. Drug therapy is added only if blood pressure remains uncontrolled after 3 months — an approach that avoids unnecessary medication in patients who may respond to non-pharmacological measures."
                 }
               ],
               "behaviour": {
@@ -539,11 +515,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "318d72af-55a7-4063-8936-114b8a0220d3",
+            "subContentId": "0e14f7af-4bf5-4b82-855e-825a5e740a7f",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A 52-year-old patient with type 2 diabet",
+              "title": "A 45-year-old patient has Stage 1 hypert",
               "authors": [],
               "changes": []
             }
@@ -559,13 +535,13 @@
         },
         {
           "duration": {
-            "from": 985.3862916666665,
-            "to": 995.3862916666665
+            "from": 973.5881666666664,
+            "to": 983.5881666666664
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A patient on three antihypertensive medications has persistently elevated blood </p>",
+          "label": "<p>Which antihypertensive drug class is preferred in a hypertensive patient with di</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -574,41 +550,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A patient on three antihypertensive medications has persistently elevated blood pressure at follow-up. What should be done before adding a fourth drug?</p>",
+              "question": "<p>Which antihypertensive drug class is preferred in a hypertensive patient with diabetes and proteinuria, specifically because it provides renal protection beyond blood pressure lowering?</p>",
               "answers": [
                 {
-                  "text": "<div>Immediately add spironolactone as the fourth agent</div>",
+                  "text": "<div>Thiazide diuretics</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>While spironolactone is the recommended fourth agent for resistant hypertension (PATHWAY-2 trial), confirming the patient is actually taking the existing three drugs must come first.</div>",
+                    "chosenFeedback": "<div>Thiazides lower blood pressure effectively, particularly in salt-sensitive patients, but they do not specifically reduce proteinuria or slow the progression of diabetic kidney disease.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Assess medication adherence using a non-judgemental approach</div>",
+                  "text": "<div>ACE inhibitors or ARBs</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Non-adherence is the commonest cause of apparent treatment failure. Ask: 'Many people find it difficult to remember tablets every day — has that been a challenge for you?' and review dispensing records before escalating.</div>",
+                    "chosenFeedback": "<div>Correct. ACE inhibitors and ARBs block the renin-angiotensin system and reduce intraglomerular pressure, providing specific protection against the progression of proteinuric kidney disease.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Switch all three medications to different drug classes</div>",
+                  "text": "<div>Calcium channel blockers</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Changing the entire regimen without first confirming adherence wastes time and introduces unnecessary new side effects.</div>",
+                    "chosenFeedback": "<div>CCBs are effective for lowering blood pressure, especially in elderly patients, but they lack the specific antiproteinuric and renoprotective properties of RAAS blockade.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Refer immediately for renal artery imaging</div>",
+                  "text": "<div>Beta-blockers</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>While secondary causes should be considered in resistant hypertension, confirming adherence is the essential first step — the commonest cause of apparent treatment failure is not taking the tablets.</div>",
+                    "chosenFeedback": "<div>Beta-blockers are best suited for post-myocardial infarction, heart failure, and heart rate control. They are not the preferred class for renal protection in proteinuric diabetic kidney disease.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -617,12 +593,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Before escalating therapy, always check adherence first. Non-adherence is the commonest cause of apparent treatment failure. Use a non-judgemental approach and review dispensing records before adding drugs or investigating further."
+                  "feedback": "In diabetic kidney disease with proteinuria, ACE inhibitors or ARBs are preferred because they block the renin-angiotensin system and reduce intraglomerular pressure, protecting the kidneys beyond what blood pressure reduction alone can achieve."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct. The narration models a specific non-judgemental phrasing and recommends reviewing dispensing records — practical skills for every clinical encounter with apparently resistant hypertension."
+                  "feedback": "Correct! ACE inhibitors and ARBs are the cornerstone of treatment in hypertensive patients with diabetes and proteinuria because they reduce glomerular hyperfiltration and slow kidney disease progression — a benefit beyond blood pressure lowering alone."
                 }
               ],
               "behaviour": {
@@ -649,11 +625,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "d01f12d2-174d-4076-a07e-101a7ebcc427",
+            "subContentId": "aef73f68-7335-43cb-a7e4-ec622f727608",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A patient on three antihypertensive medi",
+              "title": "Which antihypertensive drug class is pre",
               "authors": [],
               "changes": []
             }
@@ -675,56 +651,52 @@
         },
         {
           "time": 2,
-          "label": "Meet Ramesh, a 52-year-old schoolteacher from Puducherry,…"
+          "label": "Ramesh is a fifty-two-year-old schoolteacher from Puduche…"
         },
         {
-          "time": 68,
-          "label": "Hypertension is a sustained rise in blood pressure above…"
+          "time": 54,
+          "label": "Hypertension means a sustained rise in blood pressure abo…"
         },
         {
-          "time": 190,
-          "label": "Primary hypertension accounts for ninety to ninety-five p…"
+          "time": 164,
+          "label": "Hypertension doesn't come from one single switch being fl…"
         },
         {
-          "time": 280,
-          "label": "Most hypertension is primary, also called essential hyper…"
+          "time": 294,
+          "label": "Target organ damage means the structural harm that long-s…"
         },
         {
-          "time": 363,
-          "label": "Sustained high blood pressure quietly damages five key or…"
+          "time": 397,
+          "label": "A hypertensive crisis means severe blood pressure elevati…"
         },
         {
-          "time": 438,
-          "label": "A hypertensive crisis is blood pressure above 180 over 120."
+          "time": 462,
+          "label": "Think about Suresh's morning headaches, snoring, and larg…"
         },
         {
-          "time": 504,
-          "label": "Building on Suresh and Kavitha from the opening case, the…"
+          "time": 560,
+          "label": "Choosing which tests to order in a newly diagnosed hypert…"
         },
         {
-          "time": 582,
-          "label": "Every hypertensive patient needs a minimum baseline panel."
+          "time": 672,
+          "label": "Mohan, remember, was our low-risk Stage 2 patient from ea…"
         },
         {
-          "time": 694,
-          "label": "Recall Mohan from our earlier case."
+          "time": 794,
+          "label": "Choosing the right drug class means matching its mechanis…"
         },
         {
-          "time": 771,
-          "label": "Building on the mechanisms we covered, each of the four f…"
+          "time": 882,
+          "label": "Picture Priya, who arrives with a blood pressure of 214 o…"
         },
         {
-          "time": 853,
-          "label": "Building on the urgency-emergency distinction from scene…"
-        },
-        {
-          "time": 925,
-          "label": "Think back to Ramesh, who felt well despite silent organ…"
+          "time": 974,
+          "label": "Managing hypertension well goes beyond writing a prescrip…"
         }
       ],
       "endscreens": [
         {
-          "time": 1054,
+          "time": 1108,
           "label": "End"
         }
       ]
@@ -736,7 +708,7 @@
           "intro": "Course summary",
           "summaries": [
             {
-              "subContentId": "7dd08052-c46f-4a0c-88d3-1aa12dd4bbec",
+              "subContentId": "66048c55-ad73-45fc-9598-eb46d735968c",
               "tip": "",
               "summary": [
                 "Review the video interactions to check your understanding."
@@ -759,7 +731,7 @@
           "tipButtonLabel": "Show tip",
           "scoreLabel": "False statements:"
         },
-        "subContentId": "5ae5e5a1-6a17-4ab2-a8c9-8dcf8c1a3ef4",
+        "subContentId": "a2d45f3a-8ed1-42e0-9793-1f7db4f07b7c",
         "metadata": {
           "contentType": "Summary",
           "license": "U",
