@@ -3,15 +3,15 @@
     "video": {
       "files": [
         {
-          "path": "https://vdo.cbme.in/9b1d353b-b851-4f90-9984-050bfeca1cc6/playlist.m3u8",
-          "mime": "application/vnd.apple.mpegurl",
+          "path": "https://cdn.cbme.in/videos/lymphatic-system-sdl/v2/video.mp4",
+          "mime": "video/mp4",
           "copyright": {
             "license": "U"
           }
         }
       ],
       "startScreenOptions": {
-        "title": "AN6.1-AN6.3 — Interactive Lecture (AN)",
+        "title": "AN5-6,AN21-25 | Thorax & Cardiovascular System — Interactive Lecture",
         "hideStartTitle": false,
         "shortStartDescription": "Interactive lecture with 2 embedded questions for AN6.1-AN6.3."
       },
@@ -22,31 +22,7 @@
             "kind": "subtitles",
             "srcLang": "en",
             "track": {
-              "path": "https://anatomy.cbme.in/cc/videos/lymphatic-system-sdl/v1/cc-en.vtt",
-              "mime": "text/vtt",
-              "copyright": {
-                "license": "U"
-              }
-            }
-          },
-          {
-            "label": "Hindi",
-            "kind": "subtitles",
-            "srcLang": "hi",
-            "track": {
-              "path": "https://anatomy.cbme.in/cc/videos/lymphatic-system-sdl/v1/cc-hi.vtt",
-              "mime": "text/vtt",
-              "copyright": {
-                "license": "U"
-              }
-            }
-          },
-          {
-            "label": "Tamil",
-            "kind": "subtitles",
-            "srcLang": "ta",
-            "track": {
-              "path": "https://anatomy.cbme.in/cc/videos/lymphatic-system-sdl/v1/cc-ta.vtt",
+              "path": "https://anatomy.cbme.in/cc/videos/lymphatic-system-sdl/v2/cc-en.vtt",
               "mime": "text/vtt",
               "copyright": {
                 "license": "U"
@@ -61,13 +37,13 @@
       "interactions": [
         {
           "duration": {
-            "from": 165,
-            "to": 175
+            "from": 174.88866666666667,
+            "to": 184.88866666666667
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>The right lymphatic duct and the thoracic duct are the two terminal channels of </p>",
+          "label": "<p>The right lymphatic duct drains lymph from which of the following regions?</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -76,41 +52,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>The right lymphatic duct and the thoracic duct are the two terminal channels of the lymphatic system. Which body region is drained by the right lymphatic duct?</p>",
+              "question": "<p>The right lymphatic duct drains lymph from which of the following regions?</p>",
               "answers": [
                 {
-                  "text": "<div>The entire right half of the body, including the right lower limb</div>",
+                  "text": "<div>Left upper limb, left thorax, and left side of the head and neck</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>This is a common misconception. The right lymphatic duct drains only the right upper quadrant — the lower limbs and abdomen are served by the thoracic duct.</div>",
+                    "chosenFeedback": "<div>These regions are drained by the thoracic duct, not the right lymphatic duct. The thoracic duct handles everything the right lymphatic duct does not.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Right side of the head, neck, and thorax, and the right upper limb</div>",
+                  "text": "<div>Both lower limbs, the abdomen, and the pelvis</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>The lower limbs, abdomen, and pelvis are all drained by the thoracic duct, which begins at the cisterna chyli.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Right side of the head and neck, right upper limb, and right thorax</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. The right lymphatic duct has a limited territory — only the right upper quadrant. Everything else, including both lower limbs, drains via the thoracic duct into the left subclavian vein.</div>",
+                    "chosenFeedback": "<div>Correct. The right lymphatic duct has a limited drainage territory — only the right upper quadrant of the body — and empties into the right subclavian vein.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Both lower limbs and the pelvis</div>",
+                  "text": "<div>The entire body below the diaphragm</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Both lower limbs and the pelvis are drained by the thoracic duct, which handles roughly three-quarters of the body's lymphatic drainage.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>The left side of the head and neck only</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>The left head and neck region is drained by the thoracic duct, not the right lymphatic duct. The right lymphatic duct serves only right-sided upper-body structures.</div>",
+                    "chosenFeedback": "<div>Everything below the diaphragm drains via the lumbar and intestinal trunks into the thoracic duct, not the right lymphatic duct.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -119,12 +95,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Remember: the thoracic duct drains roughly three-quarters of the body. The right lymphatic duct handles only the right side of the head, neck, thorax, and the right upper limb."
+                  "feedback": "The right lymphatic duct has a limited territory: the right side of the head and neck, the right upper limb, and the right thorax. Everything else drains via the thoracic duct."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Well done. The right lymphatic duct serves a small but clinically important territory — the right upper quadrant only."
+                  "feedback": "Well done. The right lymphatic duct drains only the right side of the head and neck, the right upper limb, and the right thorax. The thoracic duct handles the rest of the body."
                 }
               ],
               "behaviour": {
@@ -151,11 +127,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "9e21a419-3740-4f1e-82fd-213d38f966de",
+            "subContentId": "ccee6d82-0a6e-446b-8a7b-3ef2109d2bae",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "The right lymphatic duct and the thoraci",
+              "title": "The right lymphatic duct drains lymph fr",
               "authors": [],
               "changes": []
             }
@@ -171,13 +147,13 @@
         },
         {
           "duration": {
-            "from": 337.8,
-            "to": 347.8
+            "from": 308.8803333333333,
+            "to": 318.8803333333333
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Lymphoedema characteristically produces progressive, non-pitting tissue swelling</p>",
+          "label": "<p>In lymphoedema, the swelling eventually becomes firm and non-pitting primarily b</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -186,41 +162,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>Lymphoedema characteristically produces progressive, non-pitting tissue swelling. What is the primary mechanism responsible?</p>",
+              "question": "<p>In lymphoedema, the swelling eventually becomes firm and non-pitting primarily because of:</p>",
               "answers": [
                 {
-                  "text": "<div>Increased hydrostatic pressure in the venous system</div>",
+                  "text": "<div>Increased arterial blood flow to the affected limb</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Raised venous hydrostatic pressure produces venous oedema, which is typically pitting. Lymphoedema has a fundamentally different mechanism involving trapped macromolecules.</div>",
+                    "chosenFeedback": "<div>Arterial inflow is not the driver. The problem is failure of lymphatic drainage, not increased arterial supply.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Accumulation of large plasma proteins in the tissues, drawing water in by osmosis</div>",
+                  "text": "<div>Obstruction of venous return from the limb</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Venous obstruction causes a different type of oedema. Lymphoedema is specifically caused by failure of lymphatic drainage, which traps large proteins in the tissues.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Fibrosis and fat deposition caused by trapped protein in the tissues</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Lymphatics are the only route for returning large proteins such as albumin from tissues to blood. When drainage fails, these proteins accumulate and exert osmotic pressure, pulling water into the interstitium and producing non-pitting swelling.</div>",
+                    "chosenFeedback": "<div>Correct. When lymphatic drainage fails, large plasma proteins like albumin accumulate in the tissues, drawing in water by osmosis. Over time, the chronic protein accumulation triggers fibrosis and fat deposition, making the swelling firm and irreversible.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Excessive secretion of interstitial fluid by blood capillaries</div>",
+                  "text": "<div>Excessive lymph production by lymphatic capillaries</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Blood capillaries filter fluid at a normal rate in lymphoedema. The problem lies on the drainage side — lymphatic vessels cannot clear the fluid and its protein content.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Obstruction of arterial blood supply to the affected region</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Arterial obstruction causes ischaemia, not oedema. Lymphoedema is specifically a failure of lymphatic drainage, not arterial supply.</div>",
+                    "chosenFeedback": "<div>Lymphatic capillaries do not produce lymph — they absorb interstitial fluid. The problem in lymphoedema is that drainage pathways are blocked or absent, not that fluid production is increased.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -229,12 +205,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The key point: lymphatics are the only vessels that remove large proteins from tissues. When they fail, trapped proteins draw in water osmotically, causing progressive non-pitting swelling."
+                  "feedback": "When lymphatic drainage fails, large plasma proteins remain trapped in the tissue, pulling in water by osmosis. Over time, this chronic protein accumulation causes fibrosis and fat deposition, converting the initially soft, pitting oedema into firm, non-pitting swelling."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Exactly right. The protein-trapping mechanism is what distinguishes lymphoedema from other forms of oedema and explains why it is non-pitting."
+                  "feedback": "Exactly right. Trapped protein is the key — it draws in water by osmosis and, over time, triggers fibrosis and fat deposition that make the swelling permanent."
                 }
               ],
               "behaviour": {
@@ -261,11 +237,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "84a19b55-4523-423a-ab64-868a71434d51",
+            "subContentId": "42499e6e-1934-4a5d-a96f-ac216a0c2d85",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "Lymphoedema characteristically produces",
+              "title": "In lymphoedema, the swelling eventually",
               "authors": [],
               "changes": []
             }
@@ -286,25 +262,25 @@
           "label": "Welcome to General Features of lymphatic system."
         },
         {
-          "time": 4,
-          "label": "A 42-year-old woman from Chennai has surgery for breast c…"
+          "time": 3,
+          "label": "A 42-year-old woman from Chennai has a radical mastectomy…"
         },
         {
           "time": 76,
-          "label": "The lymphatic system is a network of vessels, organs, and…"
+          "label": "The lymphatic system is built from several connected parts."
         },
         {
-          "time": 165,
-          "label": "Lymphatic capillaries differ from blood capillaries in se…"
+          "time": 175,
+          "label": "Lymphatic capillaries look quite different from blood cap…"
         },
         {
-          "time": 255,
-          "label": "Lymphoedema is persistent tissue swelling caused by failu…"
+          "time": 238,
+          "label": "Lymphoedema is persistent swelling of tissue caused by fa…"
         }
       ],
       "endscreens": [
         {
-          "time": 365,
+          "time": 359,
           "label": "End"
         }
       ]
@@ -316,7 +292,7 @@
           "intro": "Course summary",
           "summaries": [
             {
-              "subContentId": "b9cbb81b-89a1-4741-b037-6ff3b1695ec6",
+              "subContentId": "263cac9c-c8b0-4774-93fe-fd3c97d7cf1a",
               "tip": "",
               "summary": [
                 "Review the video interactions to check your understanding."
@@ -339,7 +315,7 @@
           "tipButtonLabel": "Show tip",
           "scoreLabel": "False statements:"
         },
-        "subContentId": "44d10896-8077-4f66-89f5-c49546651cbf",
+        "subContentId": "689eda35-e4f2-44c4-878e-ac3a8368db06",
         "metadata": {
           "contentType": "Summary",
           "license": "U",
