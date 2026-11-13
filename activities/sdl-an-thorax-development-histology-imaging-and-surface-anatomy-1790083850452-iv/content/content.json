@@ -3,15 +3,15 @@
     "video": {
       "files": [
         {
-          "path": "https://vdo.cbme.in/0cdeb1a7-106b-46c7-82d1-9cf8c03f78f6/playlist.m3u8",
-          "mime": "application/vnd.apple.mpegurl",
+          "path": "https://cdn.cbme.in/videos/sdl-an-thorax-development-histology-imaging-and-surface-anatomy-1790083850452/v2/video.mp4",
+          "mime": "video/mp4",
           "copyright": {
             "license": "U"
           }
         }
       ],
       "startScreenOptions": {
-        "title": "AN25.1-9 | Thorax — Interactive Lecture",
+        "title": "AN5-6,AN21-25 | Thorax & Cardiovascular System — Interactive Lecture",
         "hideStartTitle": false,
         "shortStartDescription": "Interactive lecture with 6 embedded questions for AN25.1-AN25.9."
       },
@@ -22,31 +22,7 @@
             "kind": "subtitles",
             "srcLang": "en",
             "track": {
-              "path": "https://anatomy.cbme.in/cc/videos/sdl-an-thorax-development-histology-imaging-and-surface-anatomy-1790083850452/v1/cc-en.vtt",
-              "mime": "text/vtt",
-              "copyright": {
-                "license": "U"
-              }
-            }
-          },
-          {
-            "label": "Hindi",
-            "kind": "subtitles",
-            "srcLang": "hi",
-            "track": {
-              "path": "https://anatomy.cbme.in/cc/videos/sdl-an-thorax-development-histology-imaging-and-surface-anatomy-1790083850452/v1/cc-hi.vtt",
-              "mime": "text/vtt",
-              "copyright": {
-                "license": "U"
-              }
-            }
-          },
-          {
-            "label": "Tamil",
-            "kind": "subtitles",
-            "srcLang": "ta",
-            "track": {
-              "path": "https://anatomy.cbme.in/cc/videos/sdl-an-thorax-development-histology-imaging-and-surface-anatomy-1790083850452/v1/cc-ta.vtt",
+              "path": "https://anatomy.cbme.in/cc/videos/sdl-an-thorax-development-histology-imaging-and-surface-anatomy-1790083850452/v2/cc-en.vtt",
               "mime": "text/vtt",
               "copyright": {
                 "license": "U"
@@ -61,13 +37,13 @@
       "interactions": [
         {
           "duration": {
-            "from": 239.82500000000002,
-            "to": 249.82500000000002
+            "from": 456.6985833333333,
+            "to": 466.6985833333333
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A student examines a histology slide showing an airway with no cartilage, no sub</p>",
+          "label": "<p>Which feature best distinguishes a bronchiole from an intrapulmonary bronchus on</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -76,41 +52,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A student examines a histology slide showing an airway with no cartilage, no submucosal glands, and no alveoli opening from its wall. Which structure is this most likely to be?</p>",
+              "question": "<p>Which feature best distinguishes a bronchiole from an intrapulmonary bronchus on a histological section?</p>",
               "answers": [
                 {
-                  "text": "<div>Trachea</div>",
+                  "text": "<div>Presence of a complete spiral layer of smooth muscle</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>The trachea has C-shaped hyaline cartilage rings and seromucous glands in its submucosa. Their presence rules it out.</div>",
+                    "chosenFeedback": "<div>Smooth muscle is present in both bronchi and bronchioles. The bronchus additionally has cartilage plates and submucosal glands, whereas the bronchiole lacks both.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Bronchus</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>A bronchus retains irregular cartilage plates in its wall, distinguishing it from smaller airways.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Bronchiole</div>",
+                  "text": "<div>Absence of cartilage plates and submucosal glands</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. A bronchiole has lost both cartilage and submucosal glands but has no alveoli opening from its wall — it is the last segment of the conducting airway.</div>",
+                    "chosenFeedback": "<div>Correct. A bronchiole (≤1 mm diameter) is defined by the loss of both cartilage and submucosal glands. Its epithelium drops from ciliated columnar to cuboidal, and club (Clara) cells appear.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Respiratory bronchiole</div>",
+                  "text": "<div>Lining of pseudostratified ciliated columnar epithelium</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>A respiratory bronchiole also lacks cartilage and glands, but alveoli open from its wall — that defining feature marks the start of gas exchange.</div>",
+                    "chosenFeedback": "<div>Pseudostratified ciliated columnar epithelium (respiratory epithelium) lines the trachea and large bronchi, not bronchioles. Bronchioles have simple columnar to cuboidal epithelium.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Alveoli opening directly from the airway wall</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Alveoli opening from the wall define a respiratory bronchiole — one step further down the continuum from a terminal bronchiole.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -119,12 +95,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Remember the four features that change down the airway. A bronchiole lacks both cartilage and glands. What separates it from a respiratory bronchiole is the absence of alveoli in its wall."
+                  "feedback": "Moving down the airway continuum, cartilage progressively shrinks from C-shaped rings (trachea) to irregular plates (bronchus) to nothing (bronchiole), and submucosal glands also disappear. The absence of both cartilage and glands defines the bronchiole."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Well done. Absent cartilage, absent glands, and absent alveoli together identify the bronchiole — the last purely conducting airway segment before the respiratory portion begins."
+                  "feedback": "Well done. As you move down the airway, cartilage shrinks from C-rings to plates to nothing, and glands disappear. The bronchiole is the first airway to have lost both."
                 }
               ],
               "behaviour": {
@@ -151,11 +127,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "67b63278-631f-48cf-89ee-ddf94940633f",
+            "subContentId": "d2d415ac-467b-4def-a08a-ee253e53276a",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A student examines a histology slide sho",
+              "title": "Which feature best distinguishes a bronc",
               "authors": [],
               "changes": []
             }
@@ -171,13 +147,13 @@
         },
         {
           "duration": {
-            "from": 345.20000000000005,
-            "to": 355.20000000000005
+            "from": 639.9581666666667,
+            "to": 649.9581666666667
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Posterolateral diaphragmatic hernia is more common on the left side. Which devel</p>",
+          "label": "<p>What directly causes the foramen ovale to close at birth?</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -186,41 +162,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>Posterolateral diaphragmatic hernia is more common on the left side. Which developmental event explains this asymmetry?</p>",
+              "question": "<p>What directly causes the foramen ovale to close at birth?</p>",
               "answers": [
                 {
-                  "text": "<div>The left lung bud arises later than the right</div>",
+                  "text": "<div>Rising blood oxygen levels constrict the muscular wall of the foramen</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Both lung buds arise from the same respiratory diverticulum. The left has two lobar bronchi versus three on the right, but this does not affect diaphragm closure.</div>",
+                    "chosenFeedback": "<div>Rising oxygen drives closure of the ductus arteriosus, not the foramen ovale. The foramen ovale closes by a pressure mechanism, not by direct muscular constriction.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>The left pleuroperitoneal membrane closes later than the right</div>",
+                  "text": "<div>The ductus venosus closes, reducing venous return to the right atrium</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Ductus venosus closure redirects blood through the liver, but the key event for foramen ovale closure is the rise in left atrial pressure from increased pulmonary venous return after the first breaths.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Left atrial pressure exceeds right atrial pressure as pulmonary blood flow increases</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. The left pleuroperitoneal membrane seals the pericardioperitoneal canal slightly later, leaving a longer window during which abdominal contents can herniate into the thorax.</div>",
+                    "chosenFeedback": "<div>Correct. The first breaths expand the lungs, pulmonary resistance drops, more blood returns to the left atrium, and the higher left atrial pressure presses the septum primum against the septum secundum, sealing the foramen ovale.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>The left phrenic nerve develops after the right</div>",
+                  "text": "<div>The septum primum degenerates and is replaced by fibrous tissue within minutes</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>The phrenic nerves are carried by the pleuropericardial folds, not the pleuroperitoneal membranes. Their timing does not determine the closure of the diaphragmatic opening.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>The heart occupies the left thorax and delays muscular closure on that side</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>The heart sits in the pericardial cavity, separated from the pleural cavities by the pleuropericardial folds. Its position does not delay pleuroperitoneal membrane fusion.</div>",
+                    "chosenFeedback": "<div>Fibrous fusion of the septum primum to the septum secundum occurs gradually over weeks to months. The immediate closure at birth is mechanical — higher left atrial pressure pushes the flap shut.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -229,12 +205,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The pleuroperitoneal membranes close the pericardioperitoneal canals from below. The left membrane closes slightly later than the right, creating a longer vulnerable window on the left side."
+                  "feedback": "At birth, the first breaths expand the lungs and lower pulmonary vascular resistance. More blood flows to the left atrium, raising its pressure above the right atrium's. This pressure difference presses the septum primum against the septum secundum, functionally closing the foramen ovale."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct. The later closure of the left pleuroperitoneal membrane is the classic explanation for the left-sided predominance of congenital diaphragmatic hernia."
+                  "feedback": "Exactly right. The chain is: first breaths → lung expansion → ↓ pulmonary vascular resistance → ↑ pulmonary venous return → ↑ left atrial pressure → foramen ovale pressed shut."
                 }
               ],
               "behaviour": {
@@ -261,11 +237,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "e2e0b801-a4e1-45ce-86dc-fd73d5a38486",
+            "subContentId": "292b5455-df78-49da-b061-d88eea927dfb",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "Posterolateral diaphragmatic hernia is m",
+              "title": "What directly causes the foramen ovale t",
               "authors": [],
               "changes": []
             }
@@ -281,123 +257,13 @@
         },
         {
           "duration": {
-            "from": 521.625,
-            "to": 531.625
+            "from": 892.9141666666666,
+            "to": 902.9141666666666
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>The left recurrent laryngeal nerve loops much lower in the thorax than the right</p>",
-          "x": 30,
-          "y": 30,
-          "width": 40,
-          "height": 25,
-          "libraryTitle": "Multiple Choice",
-          "action": {
-            "library": "H5P.MultiChoice 1.16",
-            "params": {
-              "question": "<p>The left recurrent laryngeal nerve loops much lower in the thorax than the right. Which pharyngeal arch artery derivative is responsible for keeping it in this position?</p>",
-              "answers": [
-                {
-                  "text": "<div>Left common carotid artery (third arch derivative)</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>The third arch gives rise to the common carotid arteries but has no relationship with the recurrent laryngeal nerve pathway.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Arch of the aorta (left fourth arch derivative)</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>The aortic arch derives from the left fourth arch artery. The recurrent laryngeal nerves originally hooked under the sixth arch arteries, not the fourth.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Ligamentum arteriosum (left sixth arch derivative)</div>",
-                  "correct": true,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Correct. Each recurrent laryngeal nerve originally looped under its respective sixth arch artery. On the left, the distal sixth arch persists as the ductus arteriosus, later becoming the ligamentum arteriosum, which anchors the nerve low.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Left subclavian artery (seventh intersegmental artery derivative)</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>The left subclavian arises from the seventh intersegmental artery, not from a pharyngeal arch. It is the right recurrent laryngeal that hooks under the right subclavian after the right sixth arch regresses.</div>",
-                    "notChosenFeedback": ""
-                  }
-                }
-              ],
-              "overallFeedback": [
-                {
-                  "from": 0,
-                  "to": 50,
-                  "feedback": "Both recurrent laryngeal nerves originally hooked under the sixth arch arteries. On the left, persistence of the ductus arteriosus (left sixth arch) keeps the nerve low in the thorax. On the right, the sixth arch regresses and the nerve migrates upward."
-                },
-                {
-                  "from": 51,
-                  "to": 100,
-                  "feedback": "Correct. The left sixth arch persists as the ductus arteriosus, keeping the left recurrent laryngeal nerve low. The right sixth arch regresses, allowing the right nerve to ascend to the subclavian."
-                }
-              ],
-              "behaviour": {
-                "enableRetry": true,
-                "enableSolutionsButton": true,
-                "enableCheckButton": true,
-                "type": "auto",
-                "singlePoint": false,
-                "randomAnswers": true,
-                "showSolutionsRequiresInput": true,
-                "confirmCheckDialog": false,
-                "confirmRetryDialog": false,
-                "autoCheck": false,
-                "passPercentage": 100,
-                "showScorePoints": true
-              },
-              "media": {
-                "disableImageZooming": false
-              },
-              "UI": {
-                "checkAnswerButton": "Check",
-                "submitAnswerButton": "Submit",
-                "showSolutionButton": "Show solution",
-                "tryAgainButton": "Retry"
-              }
-            },
-            "subContentId": "8241d88b-81e0-443e-80da-ee6da92fe167",
-            "metadata": {
-              "contentType": "Multiple Choice",
-              "license": "U",
-              "title": "The left recurrent laryngeal nerve loops",
-              "authors": [],
-              "changes": []
-            }
-          },
-          "visuals": {
-            "backgroundColor": "rgb(255, 255, 255)",
-            "boxShadow": true
-          },
-          "goto": {
-            "type": "timecode",
-            "visualize": false
-          }
-        },
-        {
-          "duration": {
-            "from": 629.725,
-            "to": 639.725
-          },
-          "pause": true,
-          "displayType": "poster",
-          "buttonOnMobile": false,
-          "label": "<p>An isolated ventricular septal defect causes cyanosis because deoxygenated blood</p>",
+          "label": "<p>A simple ventricular septal defect causes cyanosis from birth because deoxygenat</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -406,7 +272,7 @@
           "action": {
             "library": "H5P.TrueFalse 1.8",
             "params": {
-              "question": "<p>An isolated ventricular septal defect causes cyanosis because deoxygenated blood crosses from the right ventricle into the left ventricle.</p>",
+              "question": "<p>A simple ventricular septal defect causes cyanosis from birth because deoxygenated blood crosses into the systemic circulation.</p>",
               "correct": "false",
               "behaviour": {
                 "enableRetry": true,
@@ -424,16 +290,16 @@
                 "submitAnswer": "Submit",
                 "showSolutionButton": "Show solution",
                 "tryAgain": "Retry",
-                "wrongAnswerMessage": "After birth, left ventricular pressure exceeds right. In an isolated VSD, the shunt is left to right — oxygenated blood recirculates through the lungs. Cyanosis requires deoxygenated blood to enter the systemic circulation, which only occurs when pulmonary outflow obstruction reverses the gradient, as in tetralogy of Fallot.",
-                "correctAnswerMessage": "Correct. After birth, left ventricular pressure exceeds right. Blood shunts left to right through a VSD, recirculating oxygenated blood through the lungs. This overloads the pulmonary circulation but does not cause cyanosis. Cyanosis requires a right-to-left shunt, as in tetralogy of Fallot.",
+                "wrongAnswerMessage": "In a simple VSD, pressure is higher on the left side, so blood flows from left to right — oxygenated blood recirculates through the lungs rather than deoxygenated blood entering the aorta. The baby is not cyanosed. Cyanosis requires either an obstruction forcing right-to-left shunting (Tetralogy of Fallot) or eventual reversal from chronic pulmonary hypertension (Eisenmenger syndrome).",
+                "correctAnswerMessage": "Correct — the statement is false. In a simple VSD, the left ventricle operates at higher pressure, so blood shunts left-to-right. Oxygenated blood recirculates through the lungs without causing cyanosis. Cyanosis only develops if pulmonary resistance eventually rises enough to reverse the shunt (Eisenmenger syndrome) or if an obstruction forces right-to-left flow, as in Tetralogy of Fallot.",
                 "scoreBarLabel": "You got :num out of :total points"
               }
             },
-            "subContentId": "98517638-bedb-4acb-bd35-fcd0c0f8d992",
+            "subContentId": "34e563b2-ebcf-4dab-9e1c-7fd361a15f40",
             "metadata": {
               "contentType": "True/False Question",
               "license": "U",
-              "title": "An isolated ventricular septal defect ca",
+              "title": "A simple ventricular septal defect cause",
               "authors": [],
               "changes": []
             }
@@ -449,13 +315,13 @@
         },
         {
           "duration": {
-            "from": 818.125,
-            "to": 828.125
+            "from": 1009.8738333333332,
+            "to": 1019.8738333333332
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>On a posteroanterior chest radiograph, the right heart border is no longer visib</p>",
+          "label": "<p>Why does a standard PA chest radiograph give a more reliable cardiothoracic rati</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -464,41 +330,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>On a posteroanterior chest radiograph, the right heart border is no longer visible against the adjacent lung field. Using the silhouette sign, which part of the lung is most likely consolidated?</p>",
+              "question": "<p>Why does a standard PA chest radiograph give a more reliable cardiothoracic ratio than an AP film?</p>",
               "answers": [
                 {
-                  "text": "<div>Right upper lobe</div>",
+                  "text": "<div>The patient takes a deeper breath in the PA position, expanding the lung fields more</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>The right upper lobe lies above and lateral to the hilum. Its consolidation obliterates the superior mediastinal border, not the right heart border.</div>",
+                    "chosenFeedback": "<div>Depth of inspiration is checked as part of film adequacy (six anterior ribs above the right hemidiaphragm) and is independent of whether the view is PA or AP. The CTR's reliability depends on the heart's distance from the detector.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Right middle lobe</div>",
+                  "text": "<div>The heart sits close to the detector in the PA view, so its shadow is minimally magnified</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. The right middle lobe lies directly against the right heart border (right atrium). When it consolidates, the tissue-density interface disappears and the border is lost.</div>",
+                    "chosenFeedback": "<div>Correct. In a PA film, X-rays enter from behind and the heart — sitting anteriorly — lies close to the detector. This reduces magnification. In an AP film the heart is farther from the detector and appears falsely enlarged.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Right lower lobe</div>",
+                  "text": "<div>The scapulae are rotated out of the field, giving an unobstructed view of the cardiac silhouette</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>The right lower lobe sits posteriorly and inferiorly. Its consolidation obscures the right hemidiaphragm, not the heart border.</div>",
+                    "chosenFeedback": "<div>Rotating the scapulae clears the lung fields for inspection, but does not affect magnification of the cardiac shadow. The reliable CTR comes from the heart's proximity to the detector.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Lingula of the left lung</div>",
+                  "text": "<div>Higher X-ray penetration in the PA view makes the heart borders more sharply defined</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>The lingula lies against the left heart border. Its consolidation would obliterate the left heart border, not the right.</div>",
+                    "chosenFeedback": "<div>Penetration determines whether you can see the spine through the heart shadow — a quality check, not a magnification factor. The CTR is reliable in PA views because the heart is close to the detector, not because of beam energy.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -507,12 +373,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The silhouette sign states that a border disappears when the adjacent lung loses its air. The right heart border lies directly against the right middle lobe — consolidation here replaces air with tissue density, erasing the border."
+                  "feedback": "In a PA view, X-rays travel from back to front. The heart sits anteriorly, close to the detector, so its shadow is near-true size. In an AP film (often taken with the patient in bed), the heart is farther from the detector and appears falsely enlarged, making the CTR unreliable."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct. The silhouette sign localises pathology by identifying which border is lost. The right middle lobe abuts the right heart border; the lingula abuts the left."
+                  "feedback": "Exactly. The closer a structure is to the detector, the less its shadow is magnified — that is why PA views give a reliable cardiac size measurement (CTR < 0.5 in a normal adult)."
                 }
               ],
               "behaviour": {
@@ -539,11 +405,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "28d6654c-8750-410a-906c-93e0f171cf15",
+            "subContentId": "d17f902b-9d92-485d-b356-8a3cac298494",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "On a posteroanterior chest radiograph, t",
+              "title": "Why does a standard PA chest radiograph",
               "authors": [],
               "changes": []
             }
@@ -559,13 +425,13 @@
         },
         {
           "duration": {
-            "from": 979.3,
-            "to": 989.3
+            "from": 1171.9984166666666,
+            "to": 1181.9984166666666
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>At the midaxillary line, the lung border ends at the eighth rib while the pleura</p>",
+          "label": "<p>Why is barium sulphate never used as the contrast agent when oesophageal perfora</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -574,41 +440,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>At the midaxillary line, the lung border ends at the eighth rib while the pleural reflection continues to the tenth rib. What occupies the gap between these two borders during quiet breathing?</p>",
+              "question": "<p>Why is barium sulphate never used as the contrast agent when oesophageal perforation is suspected?</p>",
               "answers": [
                 {
-                  "text": "<div>The costodiaphragmatic recess — pleura is present but the lung does not extend here</div>",
+                  "text": "<div>Barium is absorbed through the torn wall and causes systemic toxicity</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Barium sulphate is inert and is not absorbed from the gastrointestinal tract. The danger lies in its direct local effect on surrounding tissues if it escapes through a perforation.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Barium causes severe inflammation if it leaks into the mediastinum through the perforation</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. The costodiaphragmatic recess is a potential space lined by parietal pleura where the lung only enters during deep inspiration. Fluid collects here, and a needle can safely access the pleural space without injuring the lung.</div>",
+                    "chosenFeedback": "<div>Correct. Leaked barium provokes intense chemical inflammation (barium mediastinitis), which can be life-threatening. A water-soluble contrast agent is always substituted when perforation is suspected.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>The costomediastinal recess — where the pleura reflects around the heart</div>",
+                  "text": "<div>Barium reacts with gastric acid refluxing through the tear, forming toxic compounds</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>The costomediastinal recess is an anterior structure where left pleura reflects over the pericardium. It is not located at the midaxillary line.</div>",
+                    "chosenFeedback": "<div>Barium sulphate is chemically insoluble and does not react with gastric acid. The danger is direct tissue inflammation from barium particles entering the mediastinal or peritoneal space.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>An air-filled space with no pleural lining</div>",
+                  "text": "<div>Barium coats the torn edges and prevents the perforation from healing</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>The pleura does extend to the tenth rib at this line. The space is lined by parietal pleura on both surfaces, making it a potential pleural space, not an unlined cavity.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>The oblique fissure of the lung</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>The oblique fissure runs within the lung parenchyma, separating the upper and lower lobes. It does not account for the gap between the lung border and the pleural reflection.</div>",
+                    "chosenFeedback": "<div>The immediate clinical concern is not impaired healing but acute severe chemical inflammation. Barium particles in the mediastinum trigger an intense inflammatory reaction that can be fatal.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -617,12 +483,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The pleura always extends two ribs lower than the lung. At the midaxillary line, this creates the costodiaphragmatic recess between the eighth and tenth ribs — a space lined by pleura but not occupied by lung during quiet breathing."
+                  "feedback": "Barium sulphate is inert inside the gut, but if it escapes through a perforation into the mediastinum or peritoneum, it triggers a severe chemical inflammatory reaction. That is why a water-soluble contrast agent is always substituted when perforation is suspected."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct. The costodiaphragmatic recess is clinically important — it is where pleural effusion first collects and where thoracocentesis can be performed safely during quiet breathing."
+                  "feedback": "Well recalled. Barium is safe within the gut lumen but causes severe chemical inflammation if it leaks out — hence water-soluble contrast is always used when perforation is suspected."
                 }
               ],
               "behaviour": {
@@ -649,11 +515,121 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "fe064729-cc6c-44f9-9686-c66c0250be48",
+            "subContentId": "4bdf802a-404a-47c6-8994-523f432cdfbc",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "At the midaxillary line, the lung border",
+              "title": "Why is barium sulphate never used as the",
+              "authors": [],
+              "changes": []
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "goto": {
+            "type": "timecode",
+            "visualize": false
+          }
+        },
+        {
+          "duration": {
+            "from": 1311.4101666666666,
+            "to": 1321.4101666666666
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "label": "<p>Why is a heart valve best heard at an auscultation area that differs from its an</p>",
+          "x": 30,
+          "y": 30,
+          "width": 40,
+          "height": 25,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>Why is a heart valve best heard at an auscultation area that differs from its anatomical surface projection?</p>",
+              "answers": [
+                {
+                  "text": "<div>The thick chest wall absorbs the sound directly over the valve's true location</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>While the chest wall does attenuate sound, the displacement of the auscultation area follows the direction of blood flow, not selective sound absorption at certain points.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Sound travels in the direction of blood flow, away from the valve</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Correct. The blood column carries the sound of valve closure downstream along the outflow tract. That is why each valve is best heard at a point along its outflow direction, not directly over its anatomical position.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Cardiac rotation during systole shifts the valve to a different intercostal space</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Cardiac movement during the cycle shifts valve positions slightly, but the auscultation area is consistently displaced along the direction of blood flow, not randomly by cardiac motion.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>The stethoscope diaphragm resonates better over bone than over soft tissue</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Stethoscope performance does not vary enough between bone and soft tissue to explain the systematic displacement of auscultation areas. The displacement follows the direction of blood flow through the valve.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "Sound from each heart valve is carried by the blood column in the direction of flow — downstream from the valve. That is why the auscultation area (where you place the stethoscope) differs from the valve's anatomical surface projection."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Exactly. Each valve's sound is carried by the blood flowing through it, so the best listening point is downstream — along the outflow tract, not over the valve itself."
+                }
+              ],
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry"
+              }
+            },
+            "subContentId": "f52c1ad8-b121-4cce-a5b6-975e0a57d123",
+            "metadata": {
+              "contentType": "Multiple Choice",
+              "license": "U",
+              "title": "Why is a heart valve best heard at an au",
               "authors": [],
               "changes": []
             }
@@ -675,56 +651,56 @@
         },
         {
           "time": 2,
-          "label": "It is three in the morning in the neonatal unit of a dist…"
+          "label": "It's 3 a.m."
         },
         {
-          "time": 81,
-          "label": "Every structure in this module is one you have already en…"
+          "time": 82,
+          "label": "Every structure here is one you have already met."
         },
         {
-          "time": 155,
-          "label": "Think of the trachea and lung as two points on one contin…"
+          "time": 166,
+          "label": "Let's look at this slide of the trachea and lung together…"
         },
         {
-          "time": 240,
-          "label": "The chest you dissected emerges from three linked develop…"
+          "time": 457,
+          "label": "The chest you dissected is actually the result of three s…"
         },
         {
-          "time": 345,
-          "label": "The fetal lungs are filled with fluid and do no breathing."
+          "time": 526,
+          "label": "Fetal circulation has to solve two problems at the same t…"
         },
         {
-          "time": 429,
-          "label": "The great vessels are built from two symmetrical embryoni…"
+          "time": 641,
+          "label": "This competency only asks you to recognise where the grea…"
         },
         {
-          "time": 523,
-          "label": "Four congenital anomalies share one underlying principle."
+          "time": 712,
+          "label": "Four conditions in this topic all come from the same kind…"
         },
         {
-          "time": 630,
-          "label": "This second group traces to three types of failure: spira…"
+          "time": 805,
+          "label": "This second group of anomalies follows the same logic as…"
         },
         {
-          "time": 746,
-          "label": "The standard chest X-ray is taken posteroanterior, with t…"
+          "time": 894,
+          "label": "Let's look at a normal chest X-ray and learn how to read…"
         },
         {
-          "time": 818,
-          "label": "A barium swallow is a fluoroscopic study of the pharynx a…"
+          "time": 1010,
+          "label": "This is a hands-on skill you will be tested on directly:…"
         },
         {
-          "time": 900,
-          "label": "Building on the bony landmarks from the thoracic cage ses…"
+          "time": 1173,
+          "label": "This is a practical skills station."
         },
         {
-          "time": 981,
-          "label": "This section brings all nine competencies together."
+          "time": 1313,
+          "label": "Let's see whether everything we have learned about the th…"
         }
       ],
       "endscreens": [
         {
-          "time": 1121,
+          "time": 1432,
           "label": "End"
         }
       ]
@@ -736,7 +712,7 @@
           "intro": "Course summary",
           "summaries": [
             {
-              "subContentId": "5424402a-542e-467f-828d-42b290b712f5",
+              "subContentId": "123b3f51-3ecb-4672-ad45-c27066644397",
               "tip": "",
               "summary": [
                 "Review the video interactions to check your understanding."
@@ -759,7 +735,7 @@
           "tipButtonLabel": "Show tip",
           "scoreLabel": "False statements:"
         },
-        "subContentId": "d1ee67a5-23ce-4d43-9aa5-f9cc8f9d5bb9",
+        "subContentId": "29e6408b-f8c5-43e8-86a5-4b432f4122aa",
         "metadata": {
           "contentType": "Summary",
           "license": "U",
