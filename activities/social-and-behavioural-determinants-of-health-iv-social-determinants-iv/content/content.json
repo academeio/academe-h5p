@@ -3,8 +3,8 @@
     "video": {
       "files": [
         {
-          "path": "https://cdn.cbme.in/videos/social-and-behavioural-determinants-of-health-iv-social-determinants/v2/video.mp4",
-          "mime": "video/mp4",
+          "path": "https://vdo.cbme.in/c4ee7de8-5cbb-44e9-ad5b-3c4a407360a8/playlist.m3u8",
+          "mime": "application/vnd.apple.mpegurl",
           "copyright": {
             "license": "U"
           }
@@ -28,6 +28,30 @@
                 "license": "U"
               }
             }
+          },
+          {
+            "label": "Hindi",
+            "kind": "subtitles",
+            "srcLang": "hi",
+            "track": {
+              "path": "https://community-medicine.cbme.in/cc/videos/social-and-behavioural-determinants-of-health-iv-social-determinants/v2/cc-hi.vtt",
+              "mime": "text/vtt",
+              "copyright": {
+                "license": "U"
+              }
+            }
+          },
+          {
+            "label": "Tamil",
+            "kind": "subtitles",
+            "srcLang": "ta",
+            "track": {
+              "path": "https://community-medicine.cbme.in/cc/videos/social-and-behavioural-determinants-of-health-iv-social-determinants/v2/cc-ta.vtt",
+              "mime": "text/vtt",
+              "copyright": {
+                "license": "U"
+              }
+            }
           }
         ],
         "defaultTrackLabel": "English"
@@ -43,95 +67,43 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Which of the following is classified as an intermediary determinant of health in</p>",
+          "label": "<p>In the WHO Commission's framework on Social Determinants of Health, housing cond</p>",
           "x": 30,
           "y": 30,
           "width": 40,
           "height": 25,
-          "libraryTitle": "Multiple Choice",
+          "libraryTitle": "True/False Question",
           "action": {
-            "library": "H5P.MultiChoice 1.16",
+            "library": "H5P.TrueFalse 1.8",
             "params": {
-              "question": "<p>Which of the following is classified as an intermediary determinant of health in the WHO Commission's framework?</p>",
-              "answers": [
-                {
-                  "text": "<div>Governance and macroeconomic policy</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Governance is a structural determinant — it sets the broader socio-political context within which health inequities arise.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Social norms around caste and gender</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Caste and gender norms are structural determinants that shape an individual's socioeconomic position in society.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Education and occupation of the individual</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Education and occupation are markers of socioeconomic position, which falls under structural determinants, not intermediary ones.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Housing and working conditions</div>",
-                  "correct": true,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Housing and working conditions are intermediary determinants — they translate structural inequalities into everyday health exposures and risks.</div>",
-                    "notChosenFeedback": ""
-                  }
-                }
-              ],
-              "overallFeedback": [
-                {
-                  "from": 0,
-                  "to": 50,
-                  "feedback": "The WHO framework splits determinants into two levels. Structural determinants (governance, social norms, socioeconomic position) set the stage; intermediary determinants (housing, working conditions, food security, access to services) translate that stage into daily health."
-                },
-                {
-                  "from": 51,
-                  "to": 100,
-                  "feedback": "Correct. Intermediary determinants — housing, working conditions, food security, and access to health services — are the pathways through which structural inequalities produce day-to-day health differences."
-                }
-              ],
+              "question": "<p>In the WHO Commission's framework on Social Determinants of Health, housing conditions and food security are classified as structural determinants.</p>",
+              "correct": "false",
               "behaviour": {
                 "enableRetry": true,
                 "enableSolutionsButton": true,
                 "enableCheckButton": true,
-                "type": "auto",
-                "singlePoint": false,
-                "randomAnswers": true,
-                "showSolutionsRequiresInput": true,
                 "confirmCheckDialog": false,
                 "confirmRetryDialog": false,
-                "autoCheck": false,
-                "passPercentage": 100,
-                "showScorePoints": true
+                "autoCheck": false
               },
-              "media": {
-                "disableImageZooming": false
-              },
-              "UI": {
-                "checkAnswerButton": "Check",
-                "submitAnswerButton": "Submit",
+              "l10n": {
+                "trueText": "True",
+                "falseText": "False",
+                "score": "You got @score of @total points",
+                "checkAnswer": "Check",
+                "submitAnswer": "Submit",
                 "showSolutionButton": "Show solution",
-                "tryAgainButton": "Retry"
+                "tryAgain": "Retry",
+                "wrongAnswerMessage": "Housing and food security are actually intermediary determinants — they translate socioeconomic position into everyday health. Structural determinants sit upstream: governance, economic policy, social norms, and socioeconomic position (education, occupation, income).",
+                "correctAnswerMessage": "Correct. Housing and food security are intermediary determinants — they translate a person's socioeconomic position into daily health exposures. Structural determinants sit upstream: governance, economic policy, social norms, and markers of socioeconomic position such as education, occupation, and income.",
+                "scoreBarLabel": "You got :num out of :total points"
               }
             },
-            "subContentId": "e44bf56a-83f6-45a2-bc3a-313f76350953",
+            "subContentId": "574c20d5-d9f6-41f0-84a7-022b6fec11f5",
             "metadata": {
-              "contentType": "Multiple Choice",
+              "contentType": "True/False Question",
               "license": "U",
-              "title": "Which of the following is classified as",
+              "title": "In the WHO Commission's framework on Soc",
               "authors": [],
               "changes": []
             }
@@ -153,7 +125,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A resident uses a 2018 textbook's income cut-offs for the Modified Kuppuswamy sc</p>",
+          "label": "<p>You are posted at a Primary Health Centre serving a rural tribal population. The</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -162,41 +134,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A resident uses a 2018 textbook's income cut-offs for the Modified Kuppuswamy scale to classify families in 2026. What is the most likely consequence?</p>",
+              "question": "<p>You are posted at a Primary Health Centre serving a rural tribal population. The families' incomes are hard to verify, but you can observe their land holdings, housing type, and household assets. Which socio-economic scale is most appropriate for this assessment?</p>",
               "answers": [
                 {
-                  "text": "<div>The classification will be accurate because income cut-offs are fixed values</div>",
+                  "text": "<div>Modified Kuppuswamy scale</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Kuppuswamy's income cut-offs are not fixed. They are updated annually using the Consumer Price Index for Industrial Workers (CPI-IW) to account for inflation.</div>",
+                    "chosenFeedback": "<div>The Modified Kuppuswamy scale is designed for urban populations and scores education, occupation, and income — it does not capture rural-specific variables like land ownership.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Only rural families will be misclassified</div>",
+                  "text": "<div>B.G. Prasad scale</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>The Modified Kuppuswamy scale is designed for urban populations. Rural families should be assessed with the Udai Pareekh scale, not Kuppuswamy.</div>",
+                    "chosenFeedback": "<div>The B.G. Prasad scale uses per-capita monthly income alone, which you noted is hard to verify in this population, and it misses rural-specific variables.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Families will be systematically misclassified into higher socio-economic classes</div>",
+                  "text": "<div>Udai Pareekh scale</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Outdated (lower) income cut-offs make current incomes appear inflated, pushing families into artificially higher classes. Always verify which year's CPI-indexed table you are using.</div>",
+                    "chosenFeedback": "<div>Correct. The Udai Pareekh scale is a composite measure designed for rural populations, incorporating education, occupation, land ownership, housing, and other variables that capture rural living more fully than income alone.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>The education and occupation scores will compensate for the outdated income figures</div>",
+                  "text": "<div>Standard of Living Index</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Each of the three domains — education, occupation, and income — is scored independently. An error in the income component directly distorts the total score regardless of the other two.</div>",
+                    "chosenFeedback": "<div>The Standard of Living Index is used in the NFHS for wealth ranking but is not one of the three validated SES scales taught for clinical community assessment in Indian community medicine.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -205,12 +177,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The Modified Kuppuswamy scale's income cut-offs are indexed to the Consumer Price Index for Industrial Workers and revised every year. Using an older textbook's figures systematically misclassifies families into higher classes because current incomes exceed outdated thresholds."
+                  "feedback": "In rural settings where income is hard to verify, the Udai Pareekh scale is most appropriate because it combines multiple observable variables like land holdings, housing type, and assets into a composite score designed for rural India."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Exactly right. Kuppuswamy's income boundaries are CPI-IW-indexed and updated yearly. Using stale rupee figures is one of the commonest errors in examinations and field work."
+                  "feedback": "The Udai Pareekh scale is purpose-built for rural populations and uses a composite of variables including land, housing, and assets — exactly the observables available in this scenario."
                 }
               ],
               "behaviour": {
@@ -237,11 +209,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "0d0610c8-b422-40c5-9c59-dff36da93bb4",
+            "subContentId": "25f1fd12-1ff6-4c0b-8043-c078fe18a9dd",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A resident uses a 2018 textbook's income",
+              "title": "You are posted at a Primary Health Centr",
               "authors": [],
               "changes": []
             }
@@ -263,7 +235,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>In Meena's case of delayed breast cancer presentation, which of the following wa</p>",
+          "label": "<p>In the case of Meena who delayed seeking care for a breast lump, which four type</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -272,41 +244,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>In Meena's case of delayed breast cancer presentation, which of the following was identified as an economic barrier?</p>",
+              "question": "<p>In the case of Meena who delayed seeking care for a breast lump, which four types of barriers were identified?</p>",
               "answers": [
                 {
-                  "text": "<div>Fear of her husband's reaction</div>",
+                  "text": "<div>Physical, psychological, financial, and administrative</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>This was identified as a social barrier. Economic barriers involve direct financial costs and lost income, not interpersonal fears.</div>",
+                    "chosenFeedback": "<div>These are generic barrier categories. Meena's case specifically demonstrated social (fear of husband), economic (fare and wages), informational (unaware of free care), and cultural (neighbour's misinformation) barriers.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>A neighbour telling her the lump was fatty tissue</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>This was a cultural barrier — misinformation from a community source that shaped Meena's perception of her symptom.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Not knowing the hospital offered free care</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>This was an informational barrier. Though related to cost, the core issue was lack of awareness about available services, not inability to pay.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Inability to afford bus fare and lost daily wages</div>",
+                  "text": "<div>Social, economic, informational, and cultural</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>The direct cost of transport and the indirect cost of lost wages formed the economic barrier that kept Meena from seeking timely care.</div>",
+                    "chosenFeedback": "<div>Correct. Meena feared her husband's reaction (social), could not afford transport or lost wages (economic), did not know about free hospital care (informational), and believed a neighbour who dismissed the lump as fatty tissue (cultural).</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Geographic, linguistic, religious, and financial</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Meena's barriers were not geographic or linguistic. Her four barriers were social (fear of husband), economic (fare and wages), informational (unaware of free care), and cultural (neighbour's misinformation).</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Transport, literacy, stigma, and provider shortage</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>While some of these overlap with general access barriers, Meena's specific case illustrated social, economic, informational, and cultural barriers — each distinctly identified in her story.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -315,12 +287,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Meena's four barriers were: social (fear of husband's reaction), economic (bus fare and lost wages), informational (not knowing about free care), and cultural (neighbour's misinformation about the lump). The economic barrier was specifically her inability to afford transport and the wages she would lose."
+                  "feedback": "Meena's four barriers were: social (fear of husband's reaction), economic (bus fare and lost wages), informational (did not know about free care), and cultural (neighbour said it was fatty tissue). These barriers stacked to delay her care by four months."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct. Meena faced four distinct barriers: social (fear of husband), economic (bus fare and lost wages), informational (unaware of free services), and cultural (neighbour's misinformation). Recognising each type is the first step toward targeted intervention."
+                  "feedback": "Meena's case illustrates how barriers are rarely single-cause — social fear, economic hardship, information gaps, and cultural beliefs all stacked together to delay her care by four months."
                 }
               ],
               "behaviour": {
@@ -347,11 +319,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "6e265a93-0c03-484c-8a5a-8bb2327cdabf",
+            "subContentId": "a11fdb50-1ed8-4f71-8ded-a93b30028dc1",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "In Meena's case of delayed breast cancer",
+              "title": "In the case of Meena who delayed seeking",
               "authors": [],
               "changes": []
             }
@@ -373,7 +345,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A 40-year-old woman in a tribal area knows she has hypertension but has not visi</p>",
+          "label": "<p>A 40-year-old farmer in rural Maharashtra avoids visiting the PHC for his chroni</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -382,41 +354,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A 40-year-old woman in a tribal area knows she has hypertension but has not visited the PHC in six months. She reports the nearest facility is 15 kilometres away with no reliable transport. Using the Andersen Behavioural Model, this barrier is best classified as:</p>",
+              "question": "<p>A 40-year-old farmer in rural Maharashtra avoids visiting the PHC for his chronic cough because he believes tuberculosis is a divine punishment for past sins. Using the Andersen Behavioural Model, this barrier is best classified as a:</p>",
               "answers": [
                 {
-                  "text": "<div>A predisposing factor</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Predisposing factors are characteristics like age, education, and health beliefs that shape the inclination to seek care — not the practical ability to reach it.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>A perceived need factor</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Perceived need is the individual's own judgement of symptom severity. This woman already recognises her condition; her barrier is access, not perception.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>An evaluated need factor</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Evaluated need is the clinician's professional assessment of the patient's condition — it is not a barrier related to reaching the facility.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>An enabling factor</div>",
+                  "text": "<div>Predisposing factor</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Distance and transport availability are enabling resources in the Andersen Model. They determine whether a person who wants care can actually reach it.</div>",
+                    "chosenFeedback": "<div>Correct. Beliefs about disease causation are predisposing factors in the Andersen model — personal characteristics like age, education, and health beliefs that shape whether a person even considers seeking care.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Enabling factor</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Enabling factors are practical resources such as income, insurance, transport, and provider availability. A belief about disease causation is a predisposing factor — it shapes the motivation to seek care, not the ability to access it.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Perceived need factor</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Perceived need refers to a person's judgement of symptom severity and whether care is needed. This farmer's barrier is not about symptom perception but about a causal belief — that makes it a predisposing factor.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Evaluated need factor</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Evaluated need is the clinician's professional judgement of a patient's condition. The farmer has not yet seen a clinician — his barrier is a predisposing belief that stops him from seeking care in the first place.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -425,12 +397,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The Andersen Model organises barriers into predisposing factors (age, beliefs, education), enabling factors (income, transport, provider availability), and need factors (perceived and evaluated). Distance and lack of transport are enabling barriers — they block access even when the person recognises the need for care."
+                  "feedback": "Health beliefs about disease causation are predisposing factors in the Andersen model. They shape whether a person considers seeking care, distinct from enabling factors (resources like income and transport) and need factors (symptom judgement)."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct. In the Andersen Model, enabling factors are the practical resources — income, insurance, transport, and provider availability — that determine whether care is actually accessible."
+                  "feedback": "In the Andersen model, health beliefs are predisposing factors — they determine whether someone even considers seeking care, before enabling factors (resources) or need factors (symptom appraisal) come into play."
                 }
               ],
               "behaviour": {
@@ -457,11 +429,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "91712a6e-3fd5-4cf3-a124-78b8e02435fc",
+            "subContentId": "1c7568e8-dc2e-4b1c-8b00-910e41e7faec",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A 40-year-old woman in a tribal area kno",
+              "title": "A 40-year-old farmer in rural Maharashtr",
               "authors": [],
               "changes": []
             }
@@ -483,7 +455,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>In a village, mothers who exclusively breastfeed are criticised by elders who in</p>",
+          "label": "<p>In a village where the government has built household toilets, a health worker f</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -492,41 +464,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>In a village, mothers who exclusively breastfeed are criticised by elders who insist that diluted buffalo milk must also be given. Even mothers who know exclusive breastfeeding is recommended avoid it to escape social disapproval. Which social psychology concept best explains this conformity?</p>",
+              "question": "<p>In a village where the government has built household toilets, a health worker finds that most families still practise open defecation because that is what everyone around them does. This behaviour is best explained by which social psychology concept?</p>",
               "answers": [
                 {
+                  "text": "<div>Negative attitude toward sanitation</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>An attitude is a learned tendency to react favourably or unfavourably. Here the families are not expressing a personal dislike of toilets — they are conforming to what they observe others doing, which is a descriptive norm.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Health belief about open defecation</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>A belief is something held to be true about cause and effect. The driver here is not a causal belief but conformity with observed community behaviour — a descriptive social norm.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
                   "text": "<div>Descriptive social norm</div>",
-                  "correct": false,
+                  "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>A descriptive norm describes what most people actually do. The scenario emphasises disapproval and criticism — what the community considers acceptable — which goes beyond mere prevalence.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Health belief</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>A health belief is a personal conviction about cause and effect (e.g., 'colostrum is harmful'). The driving force here is community pressure, not an individual's private conviction.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Negative health attitude</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>An attitude is an individual's learned evaluative tendency toward a behaviour. The conformity here is driven by group-level disapproval, not personal evaluation.</div>",
+                    "chosenFeedback": "<div>Correct. A descriptive norm reflects what most people actually do. When families see their neighbours continuing open defecation, they conform to the observed behaviour regardless of their personal attitudes or the availability of toilets.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
                   "text": "<div>Injunctive social norm</div>",
-                  "correct": true,
+                  "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Injunctive norms define what the community approves or disapproves of. Mothers conform not because everyone does it, but because deviating invites active criticism and social sanctions.</div>",
+                    "chosenFeedback": "<div>An injunctive norm reflects what people approve or disapprove of. In this scenario, the families are following what they see others doing (descriptive norm), not responding to explicit community approval or disapproval.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -535,12 +507,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Social norms come in two forms. Descriptive norms describe what most people do; injunctive norms prescribe what the community approves of. When mothers conform to avoid criticism despite knowing better, that is the power of an injunctive norm — social disapproval overrides individual knowledge."
+                  "feedback": "This is a descriptive social norm at work — families conform to what they observe others doing. Descriptive norms reflect actual behaviour in the community, while injunctive norms reflect what people approve or disapprove of."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct. Injunctive norms carry the weight of community approval or disapproval. They are distinct from descriptive norms (what people do) because they prescribe what people should do — and enforce it through social pressure."
+                  "feedback": "Descriptive norms — what people see others actually doing — are powerful drivers of health behaviour. Even when infrastructure is available, conformity with observed community practice can override individual motivation."
                 }
               ],
               "behaviour": {
@@ -567,11 +539,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "cc311a4f-27e3-4ede-be47-2fb21c40724f",
+            "subContentId": "7676c5eb-c28a-4a43-ae12-2abe37de1afa",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "In a village, mothers who exclusively br",
+              "title": "In a village where the government has bu",
               "authors": [],
               "changes": []
             }
@@ -638,7 +610,7 @@
           "intro": "Course summary",
           "summaries": [
             {
-              "subContentId": "57ad8a14-0309-4d12-9052-7d0832281503",
+              "subContentId": "098ec8b8-13c1-4376-8368-7288d4b1a4f3",
               "tip": "",
               "summary": [
                 "Review the video interactions to check your understanding."
@@ -661,7 +633,7 @@
           "tipButtonLabel": "Show tip",
           "scoreLabel": "False statements:"
         },
-        "subContentId": "ba1d5b36-901b-4d20-ba3b-4d5c60a461fd",
+        "subContentId": "c86dc1ff-ac09-4c26-ba64-efb12baec0e4",
         "metadata": {
           "contentType": "Summary",
           "license": "U",
