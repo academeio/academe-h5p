@@ -3,8 +3,8 @@
     "video": {
       "files": [
         {
-          "path": "https://cdn.cbme.in/videos/sdl-bi-carbohydrates-v2-1773640518906/v2/video.mp4",
-          "mime": "video/mp4",
+          "path": "https://vdo.cbme.in/51035fa7-e0e1-4aaf-a4e3-e9e5420a20c3/playlist.m3u8",
+          "mime": "application/vnd.apple.mpegurl",
           "copyright": {
             "license": "U"
           }
@@ -28,6 +28,30 @@
                 "license": "U"
               }
             }
+          },
+          {
+            "label": "Hindi",
+            "kind": "subtitles",
+            "srcLang": "hi",
+            "track": {
+              "path": "https://biochemistry.cbme.in/cc/videos/sdl-bi-carbohydrates-v2-1773640518906/v2/cc-hi.vtt",
+              "mime": "text/vtt",
+              "copyright": {
+                "license": "U"
+              }
+            }
+          },
+          {
+            "label": "Tamil",
+            "kind": "subtitles",
+            "srcLang": "ta",
+            "track": {
+              "path": "https://biochemistry.cbme.in/cc/videos/sdl-bi-carbohydrates-v2-1773640518906/v2/cc-ta.vtt",
+              "mime": "text/vtt",
+              "copyright": {
+                "license": "U"
+              }
+            }
           }
         ],
         "defaultTrackLabel": "English"
@@ -43,7 +67,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Glucose, fructose, and galactose all share the exact same molecular formula. Wha</p>",
+          "label": "<p>Which of the following correctly describes heparin?</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -52,41 +76,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>Glucose, fructose, and galactose all share the exact same molecular formula. What actually distinguishes them from one another?</p>",
+              "question": "<p>Which of the following correctly describes heparin?</p>",
               "answers": [
                 {
-                  "text": "<div>They differ in the position of a phosphate group on the carbon chain</div>",
+                  "text": "<div>A homopolysaccharide that humans cannot digest, passing through as dietary fibre</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>None of these three sugars carries a phosphate group in its basic form — phosphorylation happens later, during metabolism, not as part of their basic structure.</div>",
+                    "chosenFeedback": "<div>That describes cellulose, a structural homopolysaccharide made of glucose. Heparin is a heteropolysaccharide — specifically a glycosaminoglycan.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Glucose and galactose are both aldoses differing only in hydroxyl-group orientation at one carbon, while fructose is a ketose</div>",
+                  "text": "<div>A disaccharide formed during starch digestion, composed of two glucose units</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>That describes maltose. Heparin is a much larger molecule — a glycosaminoglycan, which is a type of heteropolysaccharide.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>A glycosaminoglycan stored in mast cell granules, used clinically as an anticoagulant</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Glucose and galactose are epimers — aldoses that differ at a single hydroxyl position — while fructose has a ketone group instead of an aldehyde, which is why a different enzyme is needed to handle each one.</div>",
+                    "chosenFeedback": "<div>Correct. Unlike hyaluronic acid and chondroitin sulphate, which form part of the connective tissue matrix, heparin is stored inside mast cell granules and functions as an anticoagulant.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Glucose is a hexose, while fructose and galactose are pentoses</div>",
+                  "text": "<div>A glycosaminoglycan found in cartilage and synovial fluid alongside chondroitin sulphate</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>All three — glucose, fructose, and galactose — are hexoses, with six carbons each. Pentoses like ribose have only five carbons.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>They differ in whether they can form glycosidic bonds with other sugars</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>All monosaccharides, including these three, can form glycosidic bonds to build disaccharides and polysaccharides — this isn't what sets them apart from each other.</div>",
+                    "chosenFeedback": "<div>Hyaluronic acid and chondroitin sulphate are the GAGs found in cartilage and synovial fluid. Heparin is a GAG too, but it is stored in mast cell granules, not in the tissue matrix.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -95,12 +119,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Review the scene: glucose and galactose are aldoses differing only in hydroxyl orientation, while fructose is a ketose — that structural difference is the real distinguishing feature."
+                  "feedback": "Heparin is a glycosaminoglycan stored in mast cell granules. It differs from hyaluronic acid and chondroitin sulphate, which form part of the connective tissue matrix."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Exactly — structural differences in functional group and stereochemistry are why your body needs a distinct enzyme for each of these sugars."
+                  "feedback": "Well done. Heparin is a glycosaminoglycan, but unlike the others, it is stored in mast cell granules rather than in the connective tissue matrix."
                 }
               ],
               "behaviour": {
@@ -127,11 +151,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "fbe9cc80-f8e1-4b27-afa1-8cdfff60c333",
+            "subContentId": "ed8a0bcd-7586-4d52-bf01-f2e916607163",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "Glucose, fructose, and galactose all sha",
+              "title": "Which of the following correctly describ",
               "authors": [],
               "changes": []
             }
@@ -153,7 +177,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Red blood cells convert pyruvate to lactate instead of sending it into the TCA c</p>",
+          "label": "<p>What is the net ATP yield from glycolysis per molecule of glucose?</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -162,41 +186,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>Red blood cells convert pyruvate to lactate instead of sending it into the TCA cycle. What is the main reason for this?</p>",
+              "question": "<p>What is the net ATP yield from glycolysis per molecule of glucose?</p>",
               "answers": [
                 {
-                  "text": "<div>RBCs lack mitochondria, so lactate dehydrogenase must regenerate NAD+ for glycolysis to keep running</div>",
+                  "text": "<div>One ATP</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>The net yield is two ATP, not one. Glycolysis produces four ATP in the payoff phase but consumes two in the energy investment phase.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Two ATP</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Without mitochondria, RBCs have no electron transport chain to reoxidise NADH, so lactate dehydrogenase does this job by converting pyruvate to lactate, regenerating the NAD+ glycolysis depends on.</div>",
+                    "chosenFeedback": "<div>Correct. The payoff phase produces four ATP by substrate-level phosphorylation, but two ATP are consumed in the energy investment phase to phosphorylate glucose, giving a net yield of two.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Converting pyruvate to lactate produces extra ATP beyond the two already made in glycolysis</div>",
+                  "text": "<div>Four ATP</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>The lactate dehydrogenase reaction produces no additional ATP — its only role is regenerating NAD+ so glycolysis can continue.</div>",
+                    "chosenFeedback": "<div>Four ATP is the gross yield from the payoff phase. However, two ATP are consumed in the energy investment phase, so the net yield is only two.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Pyruvate cannot cross the red blood cell membrane and must be converted locally</div>",
+                  "text": "<div>Six ATP</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Membrane permeability isn't the issue — RBCs simply have no mitochondria to process pyruvate further via the TCA cycle.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Lactate dehydrogenase increases the net ATP yield of glycolysis from two to four</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Net ATP yield from glycolysis stays at two per glucose regardless; lactate dehydrogenase's role is purely to regenerate NAD+, not to generate ATP.</div>",
+                    "chosenFeedback": "<div>Glycolysis alone does not produce six ATP. The net yield is two ATP. Additional ATP comes only when the two NADH molecules enter the mitochondrial electron transport chain.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -205,12 +229,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The key fact: RBCs have no mitochondria, so lactate dehydrogenase regenerates NAD+ by converting pyruvate to lactate — that's what keeps glycolysis running."
+                  "feedback": "Glycolysis produces four ATP in total but consumes two in the investment phase. The net yield is therefore two ATP per glucose."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Right — this is the defining feature of anaerobic glycolysis: NAD+ regeneration via lactate, not extra energy yield."
+                  "feedback": "Correct — two net ATP per glucose from glycolysis. The additional energy is captured as two NADH, which yield further ATP only when mitochondria are available."
                 }
               ],
               "behaviour": {
@@ -237,11 +261,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "f954b47a-89cd-4c21-a998-515f0809e543",
+            "subContentId": "586674ca-f947-48bd-aedf-c2c13a87148d",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "Red blood cells convert pyruvate to lact",
+              "title": "What is the net ATP yield from glycolysi",
               "authors": [],
               "changes": []
             }
@@ -263,95 +287,43 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Why does the TCA cycle turn twice for every molecule of glucose that is fully ox</p>",
+          "label": "<p>The TCA cycle takes place in the cytoplasm, the same compartment where glycolysi</p>",
           "x": 30,
           "y": 30,
           "width": 40,
           "height": 25,
-          "libraryTitle": "Multiple Choice",
+          "libraryTitle": "True/False Question",
           "action": {
-            "library": "H5P.MultiChoice 1.16",
+            "library": "H5P.TrueFalse 1.8",
             "params": {
-              "question": "<p>Why does the TCA cycle turn twice for every molecule of glucose that is fully oxidised?</p>",
-              "answers": [
-                {
-                  "text": "<div>Because glucose contains six carbons and the cycle releases one carbon dioxide per turn</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Each turn of the cycle releases two carbon dioxide molecules, not one — and this isn't why the cycle turns twice per glucose.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Because one glucose molecule is split in glycolysis into two pyruvates, yielding two acetyl-CoA units that each enter the cycle once</div>",
-                  "correct": true,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Correct. Glycolysis splits one glucose into two three-carbon pyruvates, each of which is converted to one acetyl-CoA — so two acetyl-CoA units enter the TCA cycle, and it turns once for each.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Because oxaloacetate must be regenerated twice before citrate can form</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Oxaloacetate is regenerated once per turn, continuously — this isn't related to why the cycle turns twice per glucose.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Because the cycle produces two GTP molecules per glucose and must turn once for each</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>The cycle produces one GTP per turn — two turns per glucose happens because glycolysis yields two acetyl-CoA units, not because of GTP count.</div>",
-                    "notChosenFeedback": ""
-                  }
-                }
-              ],
-              "overallFeedback": [
-                {
-                  "from": 0,
-                  "to": 50,
-                  "feedback": "Remember: one glucose gives two pyruvates, which become two acetyl-CoA units — that's why the TCA cycle turns twice per glucose."
-                },
-                {
-                  "from": 51,
-                  "to": 100,
-                  "feedback": "Exactly — the two acetyl-CoA units generated from one glucose are what drive two full turns of the TCA cycle."
-                }
-              ],
+              "question": "<p>The TCA cycle takes place in the cytoplasm, the same compartment where glycolysis occurs.</p>",
+              "correct": "false",
               "behaviour": {
                 "enableRetry": true,
                 "enableSolutionsButton": true,
                 "enableCheckButton": true,
-                "type": "auto",
-                "singlePoint": false,
-                "randomAnswers": true,
-                "showSolutionsRequiresInput": true,
                 "confirmCheckDialog": false,
                 "confirmRetryDialog": false,
-                "autoCheck": false,
-                "passPercentage": 100,
-                "showScorePoints": true
+                "autoCheck": false
               },
-              "media": {
-                "disableImageZooming": false
-              },
-              "UI": {
-                "checkAnswerButton": "Check",
-                "submitAnswerButton": "Submit",
+              "l10n": {
+                "trueText": "True",
+                "falseText": "False",
+                "score": "You got @score of @total points",
+                "checkAnswer": "Check",
+                "submitAnswer": "Submit",
                 "showSolutionButton": "Show solution",
-                "tryAgainButton": "Retry"
+                "tryAgain": "Retry",
+                "wrongAnswerMessage": "This statement is false. The TCA cycle takes place in the mitochondrial matrix, whereas glycolysis occurs in the cytoplasm. This is why cells without mitochondria, such as red blood cells, cannot use the TCA cycle and must rely on glycolysis alone.",
+                "correctAnswerMessage": "Well identified — the statement is false. The TCA cycle occurs in the mitochondrial matrix, not the cytoplasm. Glycolysis is the pathway that runs in the cytoplasm. This compartmentalisation explains why pyruvate must enter the mitochondrion before it can be further oxidised.",
+                "scoreBarLabel": "You got :num out of :total points"
               }
             },
-            "subContentId": "c4336966-e46e-4a48-9ff5-2c011630c64d",
+            "subContentId": "b3c98643-94bd-460e-a9bf-c67ca35f2198",
             "metadata": {
-              "contentType": "Multiple Choice",
+              "contentType": "True/False Question",
               "license": "U",
-              "title": "Why does the TCA cycle turn twice for ev",
+              "title": "The TCA cycle takes place in the cytopla",
               "authors": [],
               "changes": []
             }
@@ -373,7 +345,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Which of the following can serve as a substrate for gluconeogenesis?</p>",
+          "label": "<p>Which of the following is NOT a substrate for gluconeogenesis?</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -382,41 +354,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>Which of the following can serve as a substrate for gluconeogenesis?</p>",
+              "question": "<p>Which of the following is NOT a substrate for gluconeogenesis?</p>",
               "answers": [
                 {
-                  "text": "<div>Palmitate, an even-chain fatty acid</div>",
+                  "text": "<div>Lactate</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Even-chain fatty acids are broken down to acetyl-CoA, but pyruvate dehydrogenase is irreversible, so acetyl-CoA cannot be converted back to a glucose precursor.</div>",
+                    "chosenFeedback": "<div>Lactate IS a gluconeogenic substrate. It travels from muscle and red blood cells to the liver via the Cori cycle and is converted back to glucose.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Alanine, released from muscle protein breakdown</div>",
+                  "text": "<div>Glycerol</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Glycerol IS a gluconeogenic substrate. It is released when triglycerides in fat stores are broken down and can feed into the gluconeogenic pathway.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Even-chain fatty acids</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Alanine is a glucogenic amino acid; it is shuttled from muscle to the liver and converted to glucose — this is the glucose-alanine cycle, and it's why prolonged starvation causes muscle wasting.</div>",
+                    "chosenFeedback": "<div>Correct. Even-chain fatty acids yield only acetyl-CoA, which cannot be converted back to pyruvate because the pyruvate dehydrogenase reaction is irreversible. This is why prolonged starvation causes muscle wasting — the body sacrifices protein, not fat, to make glucose.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Acetyl-CoA generated from beta-oxidation of fatty acids</div>",
+                  "text": "<div>Alanine</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Acetyl-CoA cannot be converted back to pyruvate because the pyruvate dehydrogenase reaction is irreversible, so it provides no net new glucose.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Linoleic acid, an even-chain polyunsaturated fatty acid</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Like other even-chain fatty acids, linoleic acid is metabolised to acetyl-CoA, which cannot be converted back into a glucose precursor.</div>",
+                    "chosenFeedback": "<div>Alanine IS a gluconeogenic substrate. It is released from muscle protein and shuttled to the liver via the glucose-alanine cycle to be converted into glucose.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -425,12 +397,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Recall the narration: fatty acids cannot give net glucose because pyruvate dehydrogenase is irreversible — alanine, lactate, and glycerol are the real substrates."
+                  "feedback": "Even-chain fatty acids cannot serve as a substrate for gluconeogenesis because they yield only acetyl-CoA, and the pyruvate dehydrogenase reaction is irreversible. Lactate, glycerol, and alanine are all valid gluconeogenic substrates."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Right — alanine, lactate, and glycerol are the true gluconeogenic substrates; even-chain fatty acids are not."
+                  "feedback": "Correct. Even-chain fatty acids produce only acetyl-CoA, which cannot generate net glucose. This is exactly why starvation leads to muscle protein breakdown rather than sole reliance on fat stores."
                 }
               ],
               "behaviour": {
@@ -457,11 +429,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "45152b0a-6757-40f4-b790-7b38d943739f",
+            "subContentId": "81ccf823-a6b0-406e-a63f-139e0c070ac9",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "Which of the following can serve as a su",
+              "title": "Which of the following is NOT a substrat",
               "authors": [],
               "changes": []
             }
@@ -483,43 +455,95 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>In G6PD deficiency, red blood cells haemolyse mainly because impaired NADPH prod</p>",
+          "label": "<p>In G6PD deficiency, haemolytic anaemia occurs because reduced NADPH production i</p>",
           "x": 30,
           "y": 30,
           "width": 40,
           "height": 25,
-          "libraryTitle": "True/False Question",
+          "libraryTitle": "Multiple Choice",
           "action": {
-            "library": "H5P.TrueFalse 1.8",
+            "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>In G6PD deficiency, red blood cells haemolyse mainly because impaired NADPH production leaves glutathione unable to counter oxidative stress — not because of reduced ATP production from glycolysis.</p>",
-              "correct": "true",
+              "question": "<p>In G6PD deficiency, haemolytic anaemia occurs because reduced NADPH production impairs the maintenance of which protective molecule in red blood cells?</p>",
+              "answers": [
+                {
+                  "text": "<div>Haemoglobin</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Haemoglobin is the oxygen-carrying protein, not the molecule that protects RBCs from oxidative damage. The protective molecule that depends on NADPH is reduced glutathione.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Reduced glutathione</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Correct. NADPH from the HMP shunt keeps glutathione in its reduced form. Reduced glutathione neutralises reactive oxygen species in red blood cells. Without adequate NADPH, glutathione stays oxidised and RBCs become vulnerable to haemolysis.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Ribose-5-phosphate</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Ribose-5-phosphate is the other major product of the HMP shunt, used for nucleotide synthesis. It is not the molecule that directly protects red blood cells from oxidative damage.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Acetyl-CoA</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Acetyl-CoA is produced by fatty acid oxidation and pyruvate dehydrogenase, not by the HMP shunt. The molecule that depends on NADPH for red blood cell protection is reduced glutathione.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "In G6PD deficiency, NADPH production drops, so glutathione cannot be maintained in its reduced form. Without reduced glutathione, red blood cells are defenceless against oxidative damage and undergo haemolysis."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Correct. The chain is: G6PD deficiency → low NADPH → glutathione stays oxidised → red blood cells vulnerable to oxidative stress → haemolysis."
+                }
+              ],
               "behaviour": {
                 "enableRetry": true,
                 "enableSolutionsButton": true,
                 "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
                 "confirmCheckDialog": false,
                 "confirmRetryDialog": false,
-                "autoCheck": false
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
               },
-              "l10n": {
-                "trueText": "True",
-                "falseText": "False",
-                "score": "You got @score of @total points",
-                "checkAnswer": "Check",
-                "submitAnswer": "Submit",
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
                 "showSolutionButton": "Show solution",
-                "tryAgain": "Retry",
-                "wrongAnswerMessage": "Not quite — glycolysis and ATP production are unaffected in G6PD deficiency. The real problem is the HMP shunt: low G6PD means low NADPH, so glutathione can't stay reduced, leaving red cells vulnerable to oxidative damage.",
-                "correctAnswerMessage": "Correct. G6PD deficiency cripples the oxidative phase of the HMP shunt, so NADPH falls, glutathione stays oxidised, and red cells lose their main defence against oxidative damage — triggered classically by certain drugs, fava beans, or infections.",
-                "scoreBarLabel": "You got :num out of :total points"
+                "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "5f63d855-6a92-4946-a4e1-f6fef8472e9a",
+            "subContentId": "988516de-92d0-4e3f-8e14-1818692a396d",
             "metadata": {
-              "contentType": "True/False Question",
+              "contentType": "Multiple Choice",
               "license": "U",
-              "title": "In G6PD deficiency, red blood cells haem",
+              "title": "In G6PD deficiency, haemolytic anaemia o",
               "authors": [],
               "changes": []
             }
@@ -541,7 +565,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>What is the key difference between how the minor carbohydrate pathways (fructose</p>",
+          "label": "<p>How are the minor carbohydrate pathways (fructose, galactose, polyol, uronic aci</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -550,41 +574,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>What is the key difference between how the minor carbohydrate pathways (fructose, galactose, polyol, uronic acid) are regulated, compared to glycolysis or glycogen metabolism?</p>",
+              "question": "<p>How are the minor carbohydrate pathways (fructose, galactose, polyol, uronic acid) primarily regulated?</p>",
               "answers": [
                 {
-                  "text": "<div>The minor pathways are driven mainly by how much substrate arrives, while glycolysis and glycogen metabolism are tightly tuned by insulin and glucagon</div>",
+                  "text": "<div>By insulin and glucagon acting on rate-limiting enzymes</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Insulin and glucagon tightly regulate the major pathways (glycolysis, gluconeogenesis, glycogen metabolism), but the minor pathways lack this hormonal control.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>By the amount of substrate that arrives at the pathway</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Minor pathways lack the hormonal fine control seen in glycolysis and glycogen metabolism — their speed is set mainly by substrate load, which is why excess fructose or galactose simply floods through and backs up behind a slow or missing enzyme.</div>",
+                    "chosenFeedback": "<div>Correct. Unlike the major pathways, the minor pathways are not tuned by hormones. Their speed depends on how much substrate floods in — and this is precisely why metabolites pile up behind a missing or slow enzyme, causing disease.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>The minor pathways are regulated exclusively by glucagon, while glycolysis depends only on substrate availability</div>",
+                  "text": "<div>By allosteric feedback from ATP and citrate</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>This reverses the actual relationship — glycolysis and glycogen metabolism are the hormonally regulated pathways; the minor pathways are the substrate-driven ones.</div>",
+                    "chosenFeedback": "<div>ATP and citrate regulate specific steps in glycolysis and the TCA cycle. The minor pathways are driven mainly by substrate supply, not by energy-charge feedback.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>The minor pathways occur only in skeletal muscle, while glycolysis occurs only in the liver</div>",
+                  "text": "<div>By cAMP-dependent phosphorylation cascades</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Glycolysis occurs in essentially every cell, and the minor pathways (such as the hepatic fructose and uronic acid pathways) are concentrated mainly in the liver, not muscle.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>The minor pathways are fully reversible, while glycolysis is entirely irreversible</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Reversibility isn't the distinguishing feature here — both glycolysis and the minor pathways contain a mix of reversible and irreversible steps; the real difference is hormonal versus substrate-driven control.</div>",
+                    "chosenFeedback": "<div>cAMP cascades relay glucagon signals to regulate glycogen metabolism and gluconeogenesis. The minor pathways lack this layer of hormonal regulation and respond instead to substrate concentration.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -593,12 +617,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The key idea: minor pathways run faster simply when more substrate (fructose, galactose, glucose) arrives — they aren't fine-tuned by insulin and glucagon the way glycolysis and glycogen metabolism are."
+                  "feedback": "The minor carbohydrate pathways are driven by substrate concentration, not by hormonal regulation. When substrate floods in and an enzyme is deficient, intermediates accumulate and cause disease."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Exactly — substrate-driven flux, not hormonal control, is what defines the minor pathways and explains why their disorders are substrate-overload diseases."
+                  "feedback": "Correct. Minor pathway speed is set by substrate supply. This is why disorders in these pathways cause metabolite accumulation when an enzyme is deficient."
                 }
               ],
               "behaviour": {
@@ -625,11 +649,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "105d52c6-d580-4b44-8821-0c9733470431",
+            "subContentId": "93836f09-78f6-4c7d-b516-dfa260bbfdc6",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "What is the key difference between how t",
+              "title": "How are the minor carbohydrate pathways",
               "authors": [],
               "changes": []
             }
@@ -651,7 +675,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A newborn's urine is positive on Benedict's test but negative on the glucose oxi</p>",
+          "label": "<p>A newborn's urine tests positive with Benedict's reagent but negative on a gluco</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -660,14 +684,14 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A newborn's urine is positive on Benedict's test but negative on the glucose oxidase dipstick. What should be suspected first?</p>",
+              "question": "<p>A newborn's urine tests positive with Benedict's reagent but negative on a glucose oxidase dipstick. Which condition should be suspected first?</p>",
               "answers": [
                 {
-                  "text": "<div>Neonatal diabetes mellitus</div>",
+                  "text": "<div>Type 1 diabetes mellitus</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>If glucose were the reducing sugar present, the glucose oxidase dipstick — which is specific for glucose — would also be positive. Here it is negative, pointing away from glucose.</div>",
+                    "chosenFeedback": "<div>In diabetes, the reducing sugar in urine is glucose, which would test positive on both Benedict's reagent and the glucose oxidase dipstick. A negative dipstick rules out glucose as the cause.</div>",
                     "notChosenFeedback": ""
                   }
                 },
@@ -676,7 +700,7 @@
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Benedict's test detects any reducing sugar, including galactose, while the glucose oxidase dipstick is glucose-specific. A positive Benedict's with a negative glucose dipstick in a neonate means a non-glucose reducing sugar is present — galactosaemia should be suspected first.</div>",
+                    "chosenFeedback": "<div>Correct. Benedict's reagent detects any reducing sugar, while the glucose oxidase dipstick is specific for glucose only. A positive Benedict's with a negative dipstick means a non-glucose reducing sugar is present — in a newborn, galactosaemia should be considered first.</div>",
                     "notChosenFeedback": ""
                   }
                 },
@@ -685,16 +709,16 @@
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Renal glycosuria involves glucose spilling into urine, which would turn the glucose-specific dipstick positive — not negative, as described here.</div>",
+                    "chosenFeedback": "<div>Renal glycosuria involves glucose spilling into urine, which would give a positive result on both Benedict's test and the glucose oxidase dipstick. The discordance here points away from glucose.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Diabetic ketoacidosis</div>",
+                  "text": "<div>Lactose intolerance</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Diabetic ketoacidosis would be associated with glucosuria (positive glucose dipstick) and ketonuria, not a Benedict's-positive, dipstick-negative pattern.</div>",
+                    "chosenFeedback": "<div>Lactose intolerance causes gastrointestinal symptoms from undigested lactose fermenting in the colon. It does not typically cause reducing sugars to appear in the urine the way galactosaemia does.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -703,12 +727,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Recall the diagnostic logic: Benedict's test is non-specific for any reducing sugar, while the dipstick only detects glucose. A mismatch like this in a newborn points first to galactosaemia."
+                  "feedback": "When Benedict's test is positive but the glucose dipstick is negative, the reducing sugar in urine is not glucose. In a newborn, this pattern should prompt investigation for galactosaemia as the first priority."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Right — this classic pattern (Benedict's positive, glucose dipstick negative) in a neonate should be treated as galactosaemia until proven otherwise."
+                  "feedback": "Correct. The discordance between Benedict's (any reducing sugar) and glucose oxidase (glucose only) indicates a non-glucose reducing sugar in the urine — in a neonate, galactosaemia until proven otherwise."
                 }
               ],
               "behaviour": {
@@ -735,11 +759,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "3fb5f022-fc33-4ed2-8279-5b87d323760b",
+            "subContentId": "a5c7910f-2796-4195-b69e-3d0f1df30de9",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A newborn's urine is positive on Benedic",
+              "title": "A newborn's urine tests positive with Be",
               "authors": [],
               "changes": []
             }
@@ -822,7 +846,7 @@
           "intro": "Course summary",
           "summaries": [
             {
-              "subContentId": "9b44d021-d067-4836-bee5-b989c95abc5b",
+              "subContentId": "abbe397b-cb91-43bd-8cea-1246ff964653",
               "tip": "",
               "summary": [
                 "Review the video interactions to check your understanding."
@@ -845,7 +869,7 @@
           "tipButtonLabel": "Show tip",
           "scoreLabel": "False statements:"
         },
-        "subContentId": "8524ae67-2734-4838-bc7a-912ac1f59dcb",
+        "subContentId": "a67459e5-5e1b-4c3f-881c-57bd3598eaa1",
         "metadata": {
           "contentType": "Summary",
           "license": "U",
