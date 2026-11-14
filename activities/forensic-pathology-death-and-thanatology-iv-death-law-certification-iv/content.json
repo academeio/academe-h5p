@@ -3,8 +3,8 @@
     "video": {
       "files": [
         {
-          "path": "https://cdn.cbme.in/videos/forensic-pathology-death-and-thanatology-iv-death-law-certification/v2/video.mp4",
-          "mime": "video/mp4",
+          "path": "https://vdo.cbme.in/d642ceae-cdaf-4fb9-bad7-39c82fb06d57/playlist.m3u8",
+          "mime": "application/vnd.apple.mpegurl",
           "copyright": {
             "license": "U"
           }
@@ -23,6 +23,30 @@
             "srcLang": "en",
             "track": {
               "path": "https://forensic-medicine.cbme.in/cc/videos/forensic-pathology-death-and-thanatology-iv-death-law-certification/v2/cc-en.vtt",
+              "mime": "text/vtt",
+              "copyright": {
+                "license": "U"
+              }
+            }
+          },
+          {
+            "label": "Hindi",
+            "kind": "subtitles",
+            "srcLang": "hi",
+            "track": {
+              "path": "https://forensic-medicine.cbme.in/cc/videos/forensic-pathology-death-and-thanatology-iv-death-law-certification/v2/cc-hi.vtt",
+              "mime": "text/vtt",
+              "copyright": {
+                "license": "U"
+              }
+            }
+          },
+          {
+            "label": "Tamil",
+            "kind": "subtitles",
+            "srcLang": "ta",
+            "track": {
+              "path": "https://forensic-medicine.cbme.in/cc/videos/forensic-pathology-death-and-thanatology-iv-death-law-certification/v2/cc-ta.vtt",
               "mime": "text/vtt",
               "copyright": {
                 "license": "U"
@@ -59,16 +83,16 @@
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Incorrect. The narration explicitly states that simply examining the body after death does not qualify a doctor to certify the cause. The certifying doctor needs personal knowledge of the case, built up while treating the patient.</div>",
+                    "chosenFeedback": "<div>Simply examining the body after death does not give a doctor the clinical knowledge of the illness needed to certify the cause of death.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>The registered medical practitioner who attended the deceased during their last illness</div>",
+                  "text": "<div>The registered medical practitioner who attended the deceased during the last illness</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct! The MCCD must be signed by the doctor who attended the deceased during their last illness. Personal clinical knowledge of the case is essential for accurate certification.</div>",
+                    "chosenFeedback": "<div>The certifying doctor must have personal knowledge of the case, built up while treating the patient during their final illness.</div>",
                     "notChosenFeedback": ""
                   }
                 },
@@ -77,16 +101,16 @@
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Incorrect. Seniority alone does not authorise certification. The doctor must have personal knowledge of the patient's illness, gained through treating them during the last illness.</div>",
+                    "chosenFeedback": "<div>Seniority or duty status alone does not qualify a doctor; the law requires the doctor who actually treated the patient.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>The forensic medicine specialist attached to the hospital</div>",
+                  "text": "<div>The hospital medical superintendent, in all institutional deaths</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Incorrect. The forensic medicine specialist is involved in medicolegal cases involving unnatural or suspicious deaths, not in routine certification of natural deaths on the MCCD.</div>",
+                    "chosenFeedback": "<div>Administrative authority does not substitute for clinical attendance. The superintendent signs only if they were personally the treating doctor.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -95,12 +119,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The MCCD can only be signed by the registered medical practitioner who attended the deceased during their last illness. Simply examining the body after death, or being the senior doctor on duty, does not qualify."
+                  "feedback": "The law is specific: only the registered medical practitioner who attended the deceased during the last illness has sufficient clinical knowledge to certify the cause of death."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "That's right. Only the doctor who treated the patient during their last illness has the clinical knowledge needed to certify the cause of death accurately."
+                  "feedback": "Correct. The law requires the doctor who treated the patient during the last illness — confirming death and certifying its cause are separate responsibilities."
                 }
               ],
               "behaviour": {
@@ -127,7 +151,7 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "3dfd0ea5-0023-40c1-a204-74154f89ff69",
+            "subContentId": "08e1ecd6-a054-40ac-943a-9a2ba31a52c6",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
@@ -153,7 +177,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A patient with type 2 diabetes and hypertension dies of pneumonia. If diabetes c</p>",
+          "label": "<p>A patient with long-standing type 2 diabetes develops diabetic nephropathy, whic</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -162,41 +186,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A patient with type 2 diabetes and hypertension dies of pneumonia. If diabetes contributed to death but was not part of the direct causal chain, where should it be recorded on the MCCD?</p>",
+              "question": "<p>A patient with long-standing type 2 diabetes develops diabetic nephropathy, which progresses to uraemia and death. Where should diabetes mellitus be recorded on the MCCD?</p>",
               "answers": [
                 {
-                  "text": "<div>Line 1a of Part One, as the immediate cause of death</div>",
+                  "text": "<div>Part Two, since diabetes is a chronic comorbidity</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Incorrect. Line 1a records the immediate cause — the final disease or complication that directly led to death. In this case, pneumonia goes on line 1a, not diabetes.</div>",
+                    "chosenFeedback": "<div>Part Two is reserved for conditions that contributed to death but were NOT part of the direct causal chain. Here, diabetes initiated the entire sequence.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Line 1c of Part One, as the underlying cause of death</div>",
+                  "text": "<div>Part One, line 1a as the immediate cause of death</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Incorrect. Line 1c records the underlying cause — the disease that initiated the causal chain. Diabetes goes in Part One only if it actually started the chain of events leading to death.</div>",
+                    "chosenFeedback": "<div>Line 1a records the immediate cause — uraemia in this case. Diabetes sits further down the chain as the underlying cause.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Part Two, as a condition that contributed to death outside the direct chain</div>",
+                  "text": "<div>Part One, as the underlying cause on the lowest filled line</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct! Part Two is specifically for significant conditions that contributed to death but were not part of the direct causal sequence recorded in Part One.</div>",
+                    "chosenFeedback": "<div>Because diabetes initiated the chain (diabetes → nephropathy → uraemia), it is the underlying cause and belongs on the lowest filled line in Part One.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>It should not appear on the certificate if it was not the direct cause</div>",
+                  "text": "<div>It should be left off the certificate as it is not the direct cause</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Incorrect. If diabetes contributed to the patient's death, it must be documented. Part Two exists precisely for conditions that played a contributing role outside the direct causal chain.</div>",
+                    "chosenFeedback": "<div>A condition that started the entire chain of events leading to death must always be recorded — it is the most important entry on the certificate.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -205,12 +229,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Conditions that contributed to death but were not part of the direct causal chain belong in Part Two. Include diabetes there unless it actually initiated the chain of events leading to death, in which case it goes in Part One."
+                  "feedback": "Remember: diabetes goes in Part Two only if it contributed to death outside the direct causal chain. When it initiated the chain itself, it belongs in Part One as the underlying cause."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Well done. Part Two of the MCCD captures conditions that contributed to death without being part of the direct causal chain in Part One — exactly where diabetes belongs in this case."
+                  "feedback": "Correct. When a condition initiates the direct causal chain, it goes in Part One as the underlying cause. Part Two is only for conditions that contributed outside that chain."
                 }
               ],
               "behaviour": {
@@ -237,11 +261,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "19203724-84a5-44e7-8711-bfd03cee7021",
+            "subContentId": "9025d404-b7a7-4beb-9d67-a6b8aab1f795",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A patient with type 2 diabetes and hyper",
+              "title": "A patient with long-standing type 2 diab",
               "authors": [],
               "changes": []
             }
@@ -263,95 +287,43 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A junior doctor writes 'cardiorespiratory arrest' on line 1a of the MCCD for a p</p>",
+          "label": "<p>Cardiorespiratory arrest is an acceptable entry for line 1a (immediate cause) on</p>",
           "x": 30,
           "y": 30,
           "width": 40,
           "height": 25,
-          "libraryTitle": "Multiple Choice",
+          "libraryTitle": "True/False Question",
           "action": {
-            "library": "H5P.MultiChoice 1.16",
+            "library": "H5P.TrueFalse 1.8",
             "params": {
-              "question": "<p>A junior doctor writes 'cardiorespiratory arrest' on line 1a of the MCCD for a patient who died of acute myocardial infarction. Why is this entry unacceptable?</p>",
-              "answers": [
-                {
-                  "text": "<div>Cardiorespiratory arrest is not a recognised diagnostic term in the ICD classification</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Not quite. The core issue is not classification terminology — it is that every dying person's heart eventually stops. Cardiac arrest describes how death occurs, not why. The actual disease must be recorded.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>It is a mode of dying common to all deaths, not a specific cause, and WHO guidance does not accept it</div>",
-                  "correct": true,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Correct! Every death ends with the heart stopping. 'Cardiac arrest' describes the final common pathway, not the disease that caused it. The WHO requires the actual disease — here, acute myocardial infarction — to be written instead.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Only a forensic pathologist is permitted to use the term on official documents</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Incorrect. No category of doctor should write 'cardiorespiratory arrest' as a cause of death. It is a mode of dying, not a disease, and no certifier should use it.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>The term should be written on line 1c instead, as it represents the underlying cause</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Incorrect. Cardiorespiratory arrest should not appear on any line of the MCCD. It is not a cause of death at all — it is a mode of dying. The actual disease must be recorded in its place.</div>",
-                    "notChosenFeedback": ""
-                  }
-                }
-              ],
-              "overallFeedback": [
-                {
-                  "from": 0,
-                  "to": 50,
-                  "feedback": "Cardiorespiratory arrest is a mode of dying — every person's heart stops at the end. WHO guidance requires the actual disease (here, acute myocardial infarction) to be written instead. This is the most common and most serious error in MCCD completion."
-                },
-                {
-                  "from": 51,
-                  "to": 100,
-                  "feedback": "Exactly right. This is the single most important rule in death certification — always write the actual disease that killed the patient, never 'cardiac arrest' or 'cardiorespiratory arrest'."
-                }
-              ],
+              "question": "<p>Cardiorespiratory arrest is an acceptable entry for line 1a (immediate cause) on the medical certificate of cause of death.</p>",
+              "correct": "false",
               "behaviour": {
                 "enableRetry": true,
                 "enableSolutionsButton": true,
                 "enableCheckButton": true,
-                "type": "auto",
-                "singlePoint": false,
-                "randomAnswers": true,
-                "showSolutionsRequiresInput": true,
                 "confirmCheckDialog": false,
                 "confirmRetryDialog": false,
-                "autoCheck": false,
-                "passPercentage": 100,
-                "showScorePoints": true
+                "autoCheck": false
               },
-              "media": {
-                "disableImageZooming": false
-              },
-              "UI": {
-                "checkAnswerButton": "Check",
-                "submitAnswerButton": "Submit",
+              "l10n": {
+                "trueText": "True",
+                "falseText": "False",
+                "score": "You got @score of @total points",
+                "checkAnswer": "Check",
+                "submitAnswer": "Submit",
                 "showSolutionButton": "Show solution",
-                "tryAgainButton": "Retry"
+                "tryAgain": "Retry",
+                "wrongAnswerMessage": "Cardiorespiratory arrest is a mode of dying common to all deaths, not a specific cause. WHO guidance explicitly rejects it. Always record the actual disease that killed the patient on line 1a.",
+                "correctAnswerMessage": "Correct. Every dying person's heart eventually stops — cardiorespiratory arrest is a mode of dying, not a cause. WHO guidance requires the actual disease (e.g. pneumonia, myocardial infarction) on line 1a.",
+                "scoreBarLabel": "You got :num out of :total points"
               }
             },
-            "subContentId": "a15b8091-6ac0-42c9-87b5-134b691801fc",
+            "subContentId": "49da9a9b-98f6-4b24-98b1-81a30c40fe79",
             "metadata": {
-              "contentType": "Multiple Choice",
+              "contentType": "True/False Question",
               "license": "U",
-              "title": "A junior doctor writes 'cardiorespirator",
+              "title": "Cardiorespiratory arrest is an acceptabl",
               "authors": [],
               "changes": []
             }
@@ -373,7 +345,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Under THOTA 1994, brainstem death certification requires independent doctors fro</p>",
+          "label": "<p>The 2011 amendment to THOTA introduced swap transplants. Which specific problem </p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -382,41 +354,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>Under THOTA 1994, brainstem death certification requires independent doctors from a government-approved panel alongside the treating team. What is the primary reason for including these independent members?</p>",
+              "question": "<p>The 2011 amendment to THOTA introduced swap transplants. Which specific problem does this provision address?</p>",
               "answers": [
                 {
-                  "text": "<div>The treating team lacks the neurological expertise needed to assess brainstem reflexes</div>",
+                  "text": "<div>The overall shortage of deceased donor organs in India</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Incorrect. While specialist expertise is valuable, the treating team in an ICU often includes competent intensivists. The independent panel exists primarily to ensure objectivity, not to supply missing clinical skills.</div>",
+                    "chosenFeedback": "<div>Swap transplants involve living donors, not deceased donors. They solve a compatibility problem, not the organ shortage directly.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>To provide independent verification of irreversible death and guard against conflicts of interest in organ retrieval</div>",
+                  "text": "<div>Biological incompatibility between a willing living donor and their intended recipient</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct! Independent verification protects against potential conflicts of interest when treating teams may also be involved in organ retrieval, and ensures that the determination of death is beyond question.</div>",
+                    "chosenFeedback": "<div>When a donor-recipient pair is incompatible, they can exchange donors with another incompatible pair so that both recipients receive a compatible organ.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>The World Health Organisation mandates this specific panel composition for all countries permitting transplantation</div>",
+                  "text": "<div>The commercial organ trade that the original 1994 Act failed to eliminate</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Incorrect. The four-doctor board is India's own legal requirement under THOTA. The concept of brainstem death draws from British practice, but the board composition is specific to Indian law.</div>",
+                    "chosenFeedback": "<div>Commercial trade is addressed through stricter regulation and NOTTO oversight. Swap transplants specifically solve the incompatibility problem between paired exchanges.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>To fulfil documentation requirements of the Registration of Births and Deaths Act, 1969</div>",
+                  "text": "<div>Unequal organ allocation across different states of India</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Incorrect. The RBD Act governs civil registration of deaths. Brain death certification for transplantation is governed separately by THOTA 1994 and its amendments — they are distinct legal frameworks.</div>",
+                    "chosenFeedback": "<div>Interstate allocation is managed by the SOTTO–ROTTO–NOTTO hierarchy. Swap transplants address biological incompatibility within donor-recipient pairs.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -425,12 +397,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "THOTA requires independent doctors from an approved government panel to ensure brain death certification is verified objectively, free from any conflict of interest related to organ retrieval. This four-doctor board is India's own legal safeguard."
+                  "feedback": "Swap transplants solve a specific problem: when a willing donor is biologically incompatible with their intended recipient, two such pairs can exchange donors so both recipients get a compatible organ."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "That's right. The independent panel ensures brain death certification is objective and free from any conflict of interest that might arise from the transplantation process."
+                  "feedback": "Correct. Swap transplants allow two donor-recipient pairs who are individually incompatible to exchange donors, overcoming the biological barrier that would otherwise prevent transplantation."
                 }
               ],
               "behaviour": {
@@ -457,11 +429,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "983e0463-421a-47a5-87ef-21f896330228",
+            "subContentId": "44da966e-ee74-4405-8250-75aa57fc8acf",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "Under THOTA 1994, brainstem death certif",
+              "title": "The 2011 amendment to THOTA introduced s",
               "authors": [],
               "changes": []
             }
@@ -483,43 +455,95 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>India follows an opt-out model for organ donation, where every citizen is a pres</p>",
+          "label": "<p>Under THOTA, which of the following living-donor scenarios requires approval fro</p>",
           "x": 30,
           "y": 30,
           "width": 40,
           "height": 25,
-          "libraryTitle": "True/False Question",
+          "libraryTitle": "Multiple Choice",
           "action": {
-            "library": "H5P.TrueFalse 1.8",
+            "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>India follows an opt-out model for organ donation, where every citizen is a presumed donor unless they registered an objection during their lifetime.</p>",
-              "correct": "false",
+              "question": "<p>Under THOTA, which of the following living-donor scenarios requires approval from the Authorisation Committee rather than the competent authority?</p>",
+              "answers": [
+                {
+                  "text": "<div>A mother donating a kidney to her son</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>A mother is a near relative under THOTA. Near-relative donations follow the standard competent authority approval route.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>A close friend donating a kidney out of emotional attachment</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>A non-relative donor must go before the Authorisation Committee, which provides extra scrutiny to confirm the donation is truly voluntary and not a disguised commercial transaction.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>A father donating a liver lobe to his daughter</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>A father is a near relative. His donation requires competent authority approval, not the Authorisation Committee.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>A grandmother donating a kidney to her grandchild</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>The 2011 amendment widened the near-relative definition to include grandparents and grandchildren, so this follows the competent authority route.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "Near relatives (spouse, parents, children, siblings, and since 2011, grandparents and grandchildren) go through the competent authority. Non-relatives, swap donors, and foreign nationals require the stricter Authorisation Committee."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Correct. Non-relative donors, swap donations, and cases involving foreign nationals must go before the Authorisation Committee — an extra safeguard against coercion or disguised organ sales."
+                }
+              ],
               "behaviour": {
                 "enableRetry": true,
                 "enableSolutionsButton": true,
                 "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
                 "confirmCheckDialog": false,
                 "confirmRetryDialog": false,
-                "autoCheck": false
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
               },
-              "l10n": {
-                "trueText": "True",
-                "falseText": "False",
-                "score": "You got @score of @total points",
-                "checkAnswer": "Check",
-                "submitAnswer": "Submit",
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
                 "showSolutionButton": "Show solution",
-                "tryAgain": "Retry",
-                "wrongAnswerMessage": "This statement is actually false. India follows an opt-in system, not opt-out. Organ donation requires positive authorisation — either a written pledge by the donor during life, or consent from the person lawfully in possession of the body. Spain and Wales are examples of opt-out countries.",
-                "correctAnswerMessage": "Correct — this statement is false. India follows an opt-in system where donation requires positive authorisation from the donor or their family; nothing is presumed. Spain and Wales use the opt-out (presumed consent) model.",
-                "scoreBarLabel": "You got :num out of :total points"
+                "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "88210726-1590-4510-845b-7017f7c4de80",
+            "subContentId": "cb0d2dd1-cb57-41b2-9543-c5d6959ea908",
             "metadata": {
-              "contentType": "True/False Question",
+              "contentType": "Multiple Choice",
               "license": "U",
-              "title": "India follows an opt-out model for organ",
+              "title": "Under THOTA, which of the following livi",
               "authors": [],
               "changes": []
             }
@@ -586,7 +610,7 @@
           "intro": "Course summary",
           "summaries": [
             {
-              "subContentId": "34a6e5cf-5131-42c9-b722-0100f7c1a8a1",
+              "subContentId": "89b7defb-7e87-49c2-a86b-5dbd3e8ea1a9",
               "tip": "",
               "summary": [
                 "Review the video interactions to check your understanding."
@@ -609,7 +633,7 @@
           "tipButtonLabel": "Show tip",
           "scoreLabel": "False statements:"
         },
-        "subContentId": "75b38e52-3946-4d5a-bef1-b2982440ec0d",
+        "subContentId": "ce0d2e3d-0f90-408f-919f-dc084cb266bf",
         "metadata": {
           "contentType": "Summary",
           "license": "U",
