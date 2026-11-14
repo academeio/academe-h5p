@@ -3,8 +3,8 @@
     "video": {
       "files": [
         {
-          "path": "https://cdn.cbme.in/videos/autonomic-and-peripheral-pharmacology-iv-autonomic-peripheral-emergencies/v2/video.mp4",
-          "mime": "video/mp4",
+          "path": "https://vdo.cbme.in/8cea2ff8-e52c-4595-a2c2-cf43869d0009/playlist.m3u8",
+          "mime": "application/vnd.apple.mpegurl",
           "copyright": {
             "license": "U"
           }
@@ -28,6 +28,30 @@
                 "license": "U"
               }
             }
+          },
+          {
+            "label": "Hindi",
+            "kind": "subtitles",
+            "srcLang": "hi",
+            "track": {
+              "path": "https://pharmacology.cbme.in/cc/videos/autonomic-and-peripheral-pharmacology-iv-autonomic-peripheral-emergencies/v2/cc-hi.vtt",
+              "mime": "text/vtt",
+              "copyright": {
+                "license": "U"
+              }
+            }
+          },
+          {
+            "label": "Tamil",
+            "kind": "subtitles",
+            "srcLang": "ta",
+            "track": {
+              "path": "https://pharmacology.cbme.in/cc/videos/autonomic-and-peripheral-pharmacology-iv-autonomic-peripheral-emergencies/v2/cc-ta.vtt",
+              "mime": "text/vtt",
+              "copyright": {
+                "license": "U"
+              }
+            }
           }
         ],
         "defaultTrackLabel": "English"
@@ -43,7 +67,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Catecholamines such as adrenaline have a plasma half-life of only 1–3 minutes. W</p>",
+          "label": "<p>Adrenaline is given as a continuous intravenous infusion in septic shock but as </p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -52,41 +76,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>Catecholamines such as adrenaline have a plasma half-life of only 1–3 minutes. Which two enzymes are responsible for this rapid breakdown?</p>",
+              "question": "<p>Adrenaline is given as a continuous intravenous infusion in septic shock but as a single intramuscular injection in anaphylaxis. Which pharmacokinetic property of catecholamines best explains why shock requires continuous infusion?</p>",
               "answers": [
                 {
-                  "text": "<div>Acetylcholinesterase and butyrylcholinesterase</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>These enzymes break down acetylcholine and succinylcholine respectively, not catecholamines.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>COMT and MAO</div>",
+                  "text": "<div>Their rapid degradation by COMT and MAO gives a half-life of only 1–3 minutes, so a single dose cannot sustain the effect needed in shock</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Catechol-O-methyltransferase (COMT) and monoamine oxidase (MAO) rapidly metabolise catecholamines, which is why the route of administration matters so much in emergencies.</div>",
+                    "chosenFeedback": "<div>Correct. COMT and MAO degrade catecholamines so rapidly (half-life 1–3 min) that a single IM dose wears off before sustained haemodynamic support can be achieved. Continuous IV infusion maintains the required plasma level.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>CYP3A4 and CYP2D6</div>",
+                  "text": "<div>Their high volume of distribution means a single injection cannot reach the target organs in adequate concentration</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>These are hepatic cytochrome P450 enzymes involved in metabolising many drugs, but catecholamines are broken down by COMT and MAO.</div>",
+                    "chosenFeedback": "<div>Incorrect. The limiting factor is not distribution but rapid enzymatic breakdown. COMT and MAO degrade catecholamines within minutes, necessitating continuous delivery.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Plasma pseudocholinesterase and hepatic esterases</div>",
+                  "text": "<div>Shock patients lack sufficient muscle perfusion to absorb any intramuscular injection effectively</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Plasma pseudocholinesterase breaks down ester-type drugs such as succinylcholine and certain local anaesthetics, not catecholamines.</div>",
+                    "chosenFeedback": "<div>Incorrect. While poor perfusion can slow IM absorption, the narration identifies the short half-life (1–3 min from COMT and MAO degradation) as the pharmacokinetic reason for choosing IV infusion in shock.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Catecholamines undergo extensive hepatic first-pass metabolism, reducing the bioavailability of a bolus dose</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Incorrect. Catecholamines are degraded by COMT and MAO throughout the body, not by hepatic first-pass metabolism. The critical factor is their very short circulating half-life.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -95,12 +119,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Catecholamines are polar molecules rapidly broken down by COMT (catechol-O-methyltransferase) and MAO (monoamine oxidase), giving them a half-life of just 1–3 minutes."
+                  "feedback": "The key is catecholamine pharmacokinetics: COMT and MAO degrade them within 1–3 minutes. In shock, sustained haemodynamic support requires continuous IV infusion because each dose wears off so quickly."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Exactly right. The rapid metabolism by COMT and MAO explains why adrenaline must be given IM for quick absorption in anaphylaxis, and as a continuous IV infusion in shock to maintain its effect."
+                  "feedback": "Exactly right. The rapid enzymatic breakdown of catecholamines by COMT and MAO is what makes continuous infusion necessary in shock — a single dose simply cannot last long enough."
                 }
               ],
               "behaviour": {
@@ -127,11 +151,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "f4f867f3-e36e-45db-a387-423a13a0e98a",
+            "subContentId": "5b1966e7-b594-4285-84a0-493a5d668514",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "Catecholamines such as adrenaline have a",
+              "title": "Adrenaline is given as a continuous intr",
               "authors": [],
               "changes": []
             }
@@ -153,95 +177,43 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>In a patient with phaeochromocytoma, why must alpha-blockade be established befo</p>",
+          "label": "<p>In anaphylaxis, adrenaline relieves bronchospasm primarily through stimulation o</p>",
           "x": 30,
           "y": 30,
           "width": 40,
           "height": 25,
-          "libraryTitle": "Multiple Choice",
+          "libraryTitle": "True/False Question",
           "action": {
-            "library": "H5P.MultiChoice 1.16",
+            "library": "H5P.TrueFalse 1.8",
             "params": {
-              "question": "<p>In a patient with phaeochromocytoma, why must alpha-blockade be established before a beta-blocker is started?</p>",
-              "answers": [
-                {
-                  "text": "<div>Beta-blockers directly stimulate alpha-1 receptors, worsening vasoconstriction</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Beta-blockers do not stimulate alpha-1 receptors. The danger comes from removing beta-2 mediated vasodilation while alpha-1 vasoconstriction remains active.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Blocking beta-2 mediated vasodilation leaves alpha-1 vasoconstriction unopposed, risking a hypertensive crisis</div>",
-                  "correct": true,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Correct. Beta-2 receptors normally produce some vasodilation. Blocking them first removes this counterbalance, allowing alpha-1 driven vasoconstriction to act unopposed and cause a dangerous spike in blood pressure.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Alpha-blockers cannot be absorbed when beta-blockers are already present in the circulation</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>There is no pharmacokinetic interaction preventing alpha-blocker absorption. The issue is a pharmacodynamic one — unopposed vasoconstriction when beta-2 vasodilation is removed.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Beta-blockers increase catecholamine secretion from the tumour</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Beta-blockers do not increase tumour secretion. The risk is that removing beta-2 vasodilation unmasks the full force of alpha-1 vasoconstriction.</div>",
-                    "notChosenFeedback": ""
-                  }
-                }
-              ],
-              "overallFeedback": [
-                {
-                  "from": 0,
-                  "to": 50,
-                  "feedback": "Beta-2 receptors normally cause some vasodilation. Blocking them first removes this effect, leaving alpha-1 vasoconstriction completely unopposed — a recipe for hypertensive crisis. Always establish alpha-blockade before adding a beta-blocker."
-                },
-                {
-                  "from": 51,
-                  "to": 100,
-                  "feedback": "Well reasoned. The alpha-first rule follows directly from receptor physiology: phenoxybenzamine is given orally for 10–14 days before surgery, and only then is propranolol or atenolol added."
-                }
-              ],
+              "question": "<p>In anaphylaxis, adrenaline relieves bronchospasm primarily through stimulation of alpha-1 adrenergic receptors on bronchial smooth muscle.</p>",
+              "correct": "false",
               "behaviour": {
                 "enableRetry": true,
                 "enableSolutionsButton": true,
                 "enableCheckButton": true,
-                "type": "auto",
-                "singlePoint": false,
-                "randomAnswers": true,
-                "showSolutionsRequiresInput": true,
                 "confirmCheckDialog": false,
                 "confirmRetryDialog": false,
-                "autoCheck": false,
-                "passPercentage": 100,
-                "showScorePoints": true
+                "autoCheck": false
               },
-              "media": {
-                "disableImageZooming": false
-              },
-              "UI": {
-                "checkAnswerButton": "Check",
-                "submitAnswerButton": "Submit",
+              "l10n": {
+                "trueText": "True",
+                "falseText": "False",
+                "score": "You got @score of @total points",
+                "checkAnswer": "Check",
+                "submitAnswer": "Submit",
                 "showSolutionButton": "Show solution",
-                "tryAgainButton": "Retry"
+                "tryAgain": "Retry",
+                "wrongAnswerMessage": "This statement is false. Adrenaline relieves bronchospasm through beta-2 receptors, which relax bronchial smooth muscle. Alpha-1 receptors cause vasoconstriction — they help restore blood pressure and reduce airway mucosal swelling, but do not directly relax the bronchi.",
+                "correctAnswerMessage": "Well done. It is beta-2 receptor stimulation, not alpha-1, that relaxes bronchial smooth muscle and relieves bronchospasm. Alpha-1 stimulation constricts blood vessels, which helps restore blood pressure and reduce mucosal swelling in the upper airway — a different mechanism entirely.",
+                "scoreBarLabel": "You got :num out of :total points"
               }
             },
-            "subContentId": "c6216903-0295-419c-8fc7-ecc4c71f63c0",
+            "subContentId": "a9677d7f-c65b-4dfc-9b9d-c43df47a1dbe",
             "metadata": {
-              "contentType": "Multiple Choice",
+              "contentType": "True/False Question",
               "license": "U",
-              "title": "In a patient with phaeochromocytoma, why",
+              "title": "In anaphylaxis, adrenaline relieves bron",
               "authors": [],
               "changes": []
             }
@@ -263,7 +235,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>When treating organophosphate poisoning with atropine, which clinical endpoint s</p>",
+          "label": "<p>In organophosphate poisoning, atropine is titrated to drying of secretions and r</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -272,41 +244,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>When treating organophosphate poisoning with atropine, which clinical endpoint should guide dose titration?</p>",
+              "question": "<p>In organophosphate poisoning, atropine is titrated to drying of secretions and resolution of bronchospasm rather than to heart rate. Which of the following best explains this approach?</p>",
               "answers": [
                 {
-                  "text": "<div>Heart rate rising above 80 beats per minute</div>",
+                  "text": "<div>Atropine has no chronotropic effect in the presence of excess acetylcholine</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Heart rate can already be elevated from nicotinic stimulation at the autonomic ganglia. Titrating to heart rate will mislead you and risks atropine toxicity.</div>",
+                    "chosenFeedback": "<div>Incorrect. Atropine does affect heart rate by blocking cardiac muscarinic receptors, but heart rate is unreliable as a titration endpoint because nicotinic effects can independently elevate it.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Drying of secretions and resolution of bronchospasm</div>",
+                  "text": "<div>Heart rate may already be elevated due to nicotinic stimulation, making it an unreliable indicator of adequate muscarinic blockade</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Atropine blocks muscarinic effects — secretions, bronchospasm, and bradycardia. Titrate until the chest is clear and secretions are dry, because these are the life-threatening muscarinic signs that atropine can reverse.</div>",
+                    "chosenFeedback": "<div>Correct. Nicotinic receptor stimulation can independently raise heart rate, so a high pulse does not confirm that muscarinic effects have been adequately blocked. Drying of secretions and clearance of bronchospasm are direct muscarinic endpoints.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Cessation of muscle fasciculations</div>",
+                  "text": "<div>Secretions dry only after heart rate has normalised, so they represent a more advanced stage of treatment</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Muscle fasciculations are a nicotinic effect. Atropine only blocks muscarinic receptors and has no effect on nicotinic signs like fasciculations, weakness, or respiratory muscle paralysis.</div>",
+                    "chosenFeedback": "<div>Incorrect. The issue is not the order of response but that heart rate is unreliable — nicotinic effects can elevate it independently of muscarinic blockade, so targeting heart rate can mislead you.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Constriction of pupils returning to normal size</div>",
+                  "text": "<div>Atropine selectively blocks M3 receptors in glands and airways but has no effect on cardiac M2 receptors</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>While miosis is a muscarinic sign, pupil size is an unreliable titration endpoint. The life-threatening muscarinic effects — bronchospasm and excessive secretions — are the correct guides.</div>",
+                    "chosenFeedback": "<div>Incorrect. Atropine is a non-selective muscarinic antagonist that blocks all muscarinic subtypes. The reason for not titrating to heart rate is that nicotinic stimulation can elevate it independently.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -315,12 +287,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Atropine blocks only muscarinic effects. The correct titration endpoints are drying of secretions and resolution of bronchospasm — never heart rate (which may be elevated from nicotinic stimulation) or fasciculations (which atropine cannot reverse)."
+                  "feedback": "Atropine blocks only muscarinic effects, but heart rate can be raised by nicotinic stimulation as well. This makes heart rate an unreliable guide — the correct endpoints are drying of secretions and resolution of bronchospasm."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Exactly. Atropine counteracts the muscarinic crisis but cannot touch nicotinic effects. Titrate to a clear chest and dry secretions — the dose needed can be very large in severe poisoning."
+                  "feedback": "Exactly. Since nicotinic receptor stimulation can independently elevate heart rate, it is an unreliable endpoint for atropine titration. Target the direct muscarinic signs — secretions and bronchospasm."
                 }
               ],
               "behaviour": {
@@ -347,11 +319,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "42538dd0-5a72-44fd-bccb-922a26417630",
+            "subContentId": "a3085d93-5dd9-4074-bf75-d5ae631b837b",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "When treating organophosphate poisoning",
+              "title": "In organophosphate poisoning, atropine i",
               "authors": [],
               "changes": []
             }
@@ -367,49 +339,101 @@
         },
         {
           "duration": {
-            "from": 790.4980833333334,
-            "to": 800.4980833333334
+            "from": 705.771375,
+            "to": 715.771375
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Sugammadex reverses only the neuromuscular block produced by rocuronium; it does</p>",
+          "label": "<p>Succinylcholine is contraindicated in patients with burns, spinal cord injuries,</p>",
           "x": 30,
           "y": 30,
           "width": 40,
           "height": 25,
-          "libraryTitle": "True/False Question",
+          "libraryTitle": "Multiple Choice",
           "action": {
-            "library": "H5P.TrueFalse 1.8",
+            "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>Sugammadex reverses only the neuromuscular block produced by rocuronium; it does not reverse the effects of the induction agent, opioids, or airway obstruction.</p>",
-              "correct": "true",
+              "question": "<p>Succinylcholine is contraindicated in patients with burns, spinal cord injuries, or crush injuries because of the risk of which life-threatening complication?</p>",
+              "answers": [
+                {
+                  "text": "<div>Prolonged neuromuscular blockade lasting over 24 hours</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Incorrect. Succinylcholine's action is ultrashort (10–15 min), broken down by butyrylcholinesterase. The danger in these patients is not prolonged block but acute hyperkalaemia from massive potassium efflux.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Fatal hyperkalaemia due to potassium efflux from upregulated extrajunctional receptors</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Correct. In burns, spinal cord injuries, and crush injuries, muscle cells proliferate extra nicotinic receptors outside the normal junction. When succinylcholine depolarises all of them at once, massive potassium efflux occurs, potentially triggering fatal cardiac arrest.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Malignant hyperthermia triggered by excessive depolarisation of damaged muscle</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Incorrect. Malignant hyperthermia is a separate risk that occurs in patients with a genetic ryanodine receptor defect, not specifically in those with burns or crush injuries. The specific contraindication here is fatal hyperkalaemia.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Irreversible Phase II block that cannot be reversed by any available agent</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Incorrect. While Phase II block is a theoretical concern with prolonged succinylcholine exposure, the immediate danger in burn and crush injury patients is fatal hyperkalaemia from widespread depolarisation of upregulated receptors.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "In burns, crush injuries, and spinal cord injuries, muscle cells grow extra nicotinic receptors outside the normal junction. Succinylcholine depolarises all of them at once, causing massive potassium efflux that can trigger fatal cardiac arrest — this is hyperkalaemia."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Correct. Extrajunctional nicotinic receptor upregulation in these injuries causes massive potassium release upon depolarisation by succinylcholine, leading to potentially fatal hyperkalaemia."
+                }
+              ],
               "behaviour": {
                 "enableRetry": true,
                 "enableSolutionsButton": true,
                 "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
                 "confirmCheckDialog": false,
                 "confirmRetryDialog": false,
-                "autoCheck": false
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
               },
-              "l10n": {
-                "trueText": "True",
-                "falseText": "False",
-                "score": "You got @score of @total points",
-                "checkAnswer": "Check",
-                "submitAnswer": "Submit",
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
                 "showSolutionButton": "Show solution",
-                "tryAgain": "Retry",
-                "wrongAnswerMessage": "This statement is true. Sugammadex only encapsulates and inactivates rocuronium — it has no effect on the induction agent, opioids, or a mechanically obstructed airway. The patient can still be apnoeic after reversal, so emergency airway measures must not be delayed.",
-                "correctAnswerMessage": "Correct. Sugammadex is a modified cyclodextrin that encapsulates rocuronium in the bloodstream. It has no effect on other anaesthetic drugs or on the airway itself — the patient may still be apnoeic, so it must never delay emergency front-of-neck access in a 'can't intubate, can't oxygenate' situation.",
-                "scoreBarLabel": "You got :num out of :total points"
+                "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "5db2476e-d90d-47ac-9738-ecf4fc3b44cb",
+            "subContentId": "814ca551-73c9-4957-8a0e-914863379240",
             "metadata": {
-              "contentType": "True/False Question",
+              "contentType": "Multiple Choice",
               "license": "U",
-              "title": "Sugammadex reverses only the neuromuscul",
+              "title": "Succinylcholine is contraindicated in pa",
               "authors": [],
               "changes": []
             }
@@ -431,7 +455,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Which physicochemical property of a local anaesthetic primarily determines its s</p>",
+          "label": "<p>Which pharmacological property of a local anaesthetic primarily determines its d</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -440,32 +464,32 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>Which physicochemical property of a local anaesthetic primarily determines its speed of onset?</p>",
+              "question": "<p>Which pharmacological property of a local anaesthetic primarily determines its duration of action?</p>",
               "answers": [
+                {
+                  "text": "<div>pKa</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Incorrect. pKa determines onset speed — a lower pKa means more of the drug is unionised at physiological pH, so it crosses the nerve membrane faster and acts sooner.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
                 {
                   "text": "<div>Lipid solubility</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Lipid solubility determines potency and cardiac toxicity. A more lipid-soluble agent is more potent but also more dangerous to the heart at toxic levels.</div>",
+                    "chosenFeedback": "<div>Incorrect. Lipid solubility determines potency and, alongside that, cardiac toxicity. A more lipid-soluble agent is more potent but also more dangerous to the heart at toxic levels.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
                   "text": "<div>Protein binding</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Protein binding determines duration of action. The more tightly a local anaesthetic binds to plasma proteins, the longer its clinical effect lasts.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>pKa</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. A lower pKa means more of the drug exists in the unionised form at physiological pH (7.4), so it crosses the nerve membrane faster. Lignocaine (pKa 7.9) has a faster onset than bupivacaine (pKa 8.1) for this reason.</div>",
+                    "chosenFeedback": "<div>Correct. The more tightly a local anaesthetic binds to proteins, the longer it remains active at the nerve and the longer its duration of action.</div>",
                     "notChosenFeedback": ""
                   }
                 },
@@ -474,7 +498,7 @@
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Molecular weight is not one of the three key properties discussed. The triad is pKa (onset), protein binding (duration), and lipid solubility (potency and cardiac toxicity).</div>",
+                    "chosenFeedback": "<div>Incorrect. Molecular weight is not one of the three key properties discussed. The triad is: pKa governs onset, protein binding governs duration, and lipid solubility governs potency.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -483,12 +507,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The three properties that predict LA behaviour are: pKa (onset speed — lower pKa means faster onset), protein binding (duration), and lipid solubility (potency and cardiac toxicity)."
+                  "feedback": "Remember the triad: pKa governs onset speed, protein binding governs duration, and lipid solubility governs potency. Duration is determined by protein binding."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Right. Remember the triad: pKa governs onset speed, protein binding governs duration, and lipid solubility governs both potency and cardiac toxicity."
+                  "feedback": "Right. Protein binding determines duration — the more tightly a local anaesthetic binds to protein, the longer it remains active at the nerve."
                 }
               ],
               "behaviour": {
@@ -515,11 +539,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "c2a27877-2f9f-4519-8771-6e938d33d132",
+            "subContentId": "be2eac9c-c2a6-4d03-97a4-3dca3243572f",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "Which physicochemical property of a loca",
+              "title": "Which pharmacological property of a loca",
               "authors": [],
               "changes": []
             }
@@ -541,7 +565,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Why do local anaesthetics produce paradoxical excitation of the brain as an earl</p>",
+          "label": "<p>Intravenous 20% lipid emulsion is given early in severe local anaesthetic system</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -550,41 +574,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>Why do local anaesthetics produce paradoxical excitation of the brain as an early sign of systemic toxicity?</p>",
+              "question": "<p>Intravenous 20% lipid emulsion is given early in severe local anaesthetic systemic toxicity. Which of the following best explains the 'lipid sink' mechanism by which it works?</p>",
               "answers": [
                 {
-                  "text": "<div>They directly stimulate excitatory glutamate receptors in the cortex</div>",
+                  "text": "<div>The lipid emulsion accelerates hepatic metabolism by providing a lipid co-substrate for cytochrome P450 enzymes</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Local anaesthetics block sodium channels; they do not directly stimulate glutamate receptors. The excitation results from removing inhibition, not adding stimulation.</div>",
+                    "chosenFeedback": "<div>Incorrect. The lipid sink does not work by accelerating metabolism. It creates a lipid compartment in the blood that draws the anaesthetic away from its site of toxicity.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>They block inhibitory cortical neurons before excitatory ones, removing the normal brake on excitation</div>",
+                  "text": "<div>The lipid phase in the bloodstream sequesters lipid-soluble anaesthetic molecules away from sodium channels in the heart</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Inhibitory neurons are more sensitive to sodium channel blockade. When they are silenced first, excitatory activity runs unchecked — producing tinnitus, perioral numbness, tremor, and eventually seizures.</div>",
+                    "chosenFeedback": "<div>Correct. The lipid emulsion creates a lipid phase in the plasma that attracts lipid-soluble local anaesthetic molecules, pulling them away from cardiac sodium channels and reducing cardiotoxicity.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>They increase cerebral blood flow, flooding the brain with a higher concentration of drug</div>",
+                  "text": "<div>The emulsion coats cardiac cell membranes, forming a physical barrier that prevents the local anaesthetic from binding to sodium channels</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Local anaesthetics do not primarily increase cerebral blood flow. The paradoxical excitation is explained by the differential sensitivity of inhibitory versus excitatory neurons to sodium channel blockade.</div>",
+                    "chosenFeedback": "<div>Incorrect. The emulsion does not coat cell membranes. It acts within the bloodstream, creating a lipid compartment that sequesters the drug away from tissue sodium channels.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>They trigger massive histamine release from cerebral mast cells</div>",
+                  "text": "<div>Lipid molecules competitively displace the anaesthetic from voltage-gated sodium channels in the myocardium</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Histamine release is not the mechanism of LA-induced CNS toxicity. The excitation results from inhibitory cortical neurons being blocked before excitatory ones.</div>",
+                    "chosenFeedback": "<div>Incorrect. Lipid molecules do not bind to sodium channels. They work by creating an alternative lipid compartment in the blood that draws the anaesthetic out of the cardiac tissue.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -593,12 +617,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Local anaesthetics block inhibitory cortical neurons before excitatory ones because these neurons are more sensitive to sodium channel blockade. With the 'brake' removed, the brain becomes paradoxically overexcited — causing tinnitus, perioral numbness, and eventually seizures."
+                  "feedback": "The lipid sink mechanism works because the emulsion creates a lipid compartment in the bloodstream that sequesters lipid-soluble local anaesthetic molecules away from cardiac sodium channels, reducing their toxic effect on the heart."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Precisely. This differential blockade explains the clinical progression: early symptoms such as tinnitus and perioral numbness, followed by tremor and seizures as more inhibitory neurons are silenced. At higher concentrations both populations are blocked, leading to CNS depression and coma."
+                  "feedback": "Exactly. The lipid emulsion acts as a 'sink' — its lipid phase attracts and sequesters the lipid-soluble anaesthetic from cardiac sodium channels, reversing cardiotoxicity."
                 }
               ],
               "behaviour": {
@@ -625,11 +649,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "0326c30c-e7d3-467c-8d81-5980e3d6d216",
+            "subContentId": "0be8426f-9acf-4976-9341-74352445e38c",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "Why do local anaesthetics produce parado",
+              "title": "Intravenous 20% lipid emulsion is given",
               "authors": [],
               "changes": []
             }
@@ -700,7 +724,7 @@
           "intro": "Course summary",
           "summaries": [
             {
-              "subContentId": "a275a578-de37-47ee-b634-a592055fbb30",
+              "subContentId": "2955cada-a3a4-47a8-b5d9-e75a1d7c1d99",
               "tip": "",
               "summary": [
                 "Review the video interactions to check your understanding."
@@ -723,7 +747,7 @@
           "tipButtonLabel": "Show tip",
           "scoreLabel": "False statements:"
         },
-        "subContentId": "f64cf732-af1f-46a5-b1f5-5d4d004551c9",
+        "subContentId": "7daa82ae-34da-4184-a0b9-71dcb5e7df15",
         "metadata": {
           "contentType": "Summary",
           "license": "U",
