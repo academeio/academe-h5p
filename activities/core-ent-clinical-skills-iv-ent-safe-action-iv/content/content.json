@@ -3,8 +3,8 @@
     "video": {
       "files": [
         {
-          "path": "https://cdn.cbme.in/videos/core-ent-clinical-skills-iv-ent-safe-action/v2/video.mp4",
-          "mime": "video/mp4",
+          "path": "https://vdo.cbme.in/73e30a5c-2616-4da3-9da4-658500fcd271/playlist.m3u8",
+          "mime": "application/vnd.apple.mpegurl",
           "copyright": {
             "license": "U"
           }
@@ -28,6 +28,30 @@
                 "license": "U"
               }
             }
+          },
+          {
+            "label": "Hindi",
+            "kind": "subtitles",
+            "srcLang": "hi",
+            "track": {
+              "path": "https://otorhinolaryngology-ent.cbme.in/cc/videos/core-ent-clinical-skills-iv-ent-safe-action/v2/cc-hi.vtt",
+              "mime": "text/vtt",
+              "copyright": {
+                "license": "U"
+              }
+            }
+          },
+          {
+            "label": "Tamil",
+            "kind": "subtitles",
+            "srcLang": "ta",
+            "track": {
+              "path": "https://otorhinolaryngology-ent.cbme.in/cc/videos/core-ent-clinical-skills-iv-ent-safe-action/v2/cc-ta.vtt",
+              "mime": "text/vtt",
+              "copyright": {
+                "license": "U"
+              }
+            }
           }
         ],
         "defaultTrackLabel": "English"
@@ -43,7 +67,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Why is the airway always assessed first in ENT emergencies, even when the presen</p>",
+          "label": "<p>What is the key difference between a cricothyroidotomy and a tracheostomy when m</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -52,41 +76,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>Why is the airway always assessed first in ENT emergencies, even when the presenting complaint appears straightforward?</p>",
+              "question": "<p>What is the key difference between a cricothyroidotomy and a tracheostomy when managing a threatened airway?</p>",
               "answers": [
                 {
-                  "text": "<div>Critical anatomy — airway, major vessels, and nerves — is densely packed in the head and neck, making obstruction immediately life-threatening</div>",
+                  "text": "<div>Cricothyroidotomy is performed between the tracheal rings and provides long-term airway access</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Cricothyroidotomy is performed through the cricothyroid membrane, not the tracheal rings, and it is only a temporary measure.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Cricothyroidotomy is a rapid, temporary emergency procedure, while tracheostomy is a planned, definitive airway</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. The head and neck region concentrates the sole airway, the carotid arteries, and irreplaceable nerves in a small space, so even a seemingly minor problem can escalate to airway compromise rapidly.</div>",
+                    "chosenFeedback": "<div>Correct. Cricothyroidotomy through the cricothyroid membrane buys time in an emergency but is only temporary. Tracheostomy, performed at the second to third tracheal rings, provides a definitive longer-term airway.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>ENT emergencies are always classified as immediately life-threatening by triage protocols</div>",
+                  "text": "<div>Tracheostomy is the faster emergency option because it uses a larger surgical opening</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Not all ENT emergencies are immediately life-threatening. Epistaxis, for example, is usually triaged as urgent (tier two), not tier one.</div>",
+                    "chosenFeedback": "<div>Tracheostomy takes longer to perform and is the planned procedure. Cricothyroidotomy is the faster emergency option, done through the cricothyroid membrane.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Airway assessment is the quickest step in the primary survey and can be completed without any equipment</div>",
+                  "text": "<div>Both procedures are performed at the same anatomical level but differ only in the instruments used</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Speed is not the reason. The airway is assessed first because its compromise is the fastest route to death — not because the check itself is quick.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Most ENT patients present with breathing difficulty as their chief complaint</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Many ENT emergencies present with bleeding or pain rather than breathing difficulty, yet the airway is still assessed first because of the anatomical proximity of critical structures.</div>",
+                    "chosenFeedback": "<div>They differ in both location and purpose. Cricothyroidotomy is higher up at the cricothyroid membrane; tracheostomy is lower, at the second to third tracheal rings.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -95,12 +119,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The key reason is anatomical: the sole airway, carotid arteries, and vital nerves all occupy a small space in the head and neck, so any obstruction can become life-threatening within minutes."
+                  "feedback": "Cricothyroidotomy is the emergency option — fast but temporary — performed through the cricothyroid membrane. Tracheostomy, at the second to third tracheal rings, is planned and provides a definitive airway."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Exactly right. The dense concentration of the airway, major vessels, and cranial nerves in the head and neck is why the ABCDE framework always starts with A — airway."
+                  "feedback": "Well done. In emergencies where the airway is threatened, cricothyroidotomy gives rapid temporary access; tracheostomy is reserved for planned, definitive airway management."
                 }
               ],
               "behaviour": {
@@ -127,11 +151,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "108a06dc-9089-479f-afc6-304d19f980eb",
+            "subContentId": "57978c04-158d-4849-b045-dc5cf34d7b26",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "Why is the airway always assessed first",
+              "title": "What is the key difference between a cri",
               "authors": [],
               "changes": []
             }
@@ -153,95 +177,43 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A bystander leans an epistaxis patient backward before arrival at casualty. Why </p>",
+          "label": "<p>During anterior nasal packing for epistaxis, the gauze should be directed upward</p>",
           "x": 30,
           "y": 30,
           "width": 40,
           "height": 25,
-          "libraryTitle": "Multiple Choice",
+          "libraryTitle": "True/False Question",
           "action": {
-            "library": "H5P.MultiChoice 1.16",
+            "library": "H5P.TrueFalse 1.8",
             "params": {
-              "question": "<p>A bystander leans an epistaxis patient backward before arrival at casualty. Why is this position harmful?</p>",
-              "answers": [
-                {
-                  "text": "<div>It raises venous pressure in the nasal cavity, converting an anterior bleed into a posterior one</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>The backward lean does not convert the bleed site. The danger is about where the blood goes, not where it comes from.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Blood runs down the throat, masking the true volume of blood loss and risking aspiration or vomiting</div>",
-                  "correct": true,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Correct. Swallowed blood hides the severity of the bleed, can trigger vomiting, and may be aspirated into the airway — all avoidable by leaning the patient forward instead.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>The position compresses the internal jugular veins, reducing venous return and causing syncope</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Leaning backward does not significantly compress the jugular veins. The harm comes from blood flowing posteriorly into the pharynx.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>It stretches the nasal mucosa, tearing Little's area and worsening the primary bleed</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Head position does not stretch Little's area or worsen the mucosal tear. The problem is blood draining into the throat rather than out through the nostrils.</div>",
-                    "notChosenFeedback": ""
-                  }
-                }
-              ],
-              "overallFeedback": [
-                {
-                  "from": 0,
-                  "to": 50,
-                  "feedback": "Leaning backward lets blood run down the throat, where it is swallowed — hiding how much blood has been lost, causing nausea and vomiting, and risking aspiration. The correct position is forward lean."
-                },
-                {
-                  "from": 51,
-                  "to": 100,
-                  "feedback": "Well done. Always lean an epistaxis patient forward — this lets blood drain out through the nostrils, making the volume visible and keeping the airway clear."
-                }
-              ],
+              "question": "<p>During anterior nasal packing for epistaxis, the gauze should be directed upward toward the roof of the nasal cavity to reach the bleeding point.</p>",
+              "correct": "false",
               "behaviour": {
                 "enableRetry": true,
                 "enableSolutionsButton": true,
                 "enableCheckButton": true,
-                "type": "auto",
-                "singlePoint": false,
-                "randomAnswers": true,
-                "showSolutionsRequiresInput": true,
                 "confirmCheckDialog": false,
                 "confirmRetryDialog": false,
-                "autoCheck": false,
-                "passPercentage": 100,
-                "showScorePoints": true
+                "autoCheck": false
               },
-              "media": {
-                "disableImageZooming": false
-              },
-              "UI": {
-                "checkAnswerButton": "Check",
-                "submitAnswerButton": "Submit",
+              "l10n": {
+                "trueText": "True",
+                "falseText": "False",
+                "score": "You got @score of @total points",
+                "checkAnswer": "Check",
+                "submitAnswer": "Submit",
                 "showSolutionButton": "Show solution",
-                "tryAgainButton": "Retry"
+                "tryAgain": "Retry",
+                "wrongAnswerMessage": "The pack should be inserted along the nasal floor, moving backward and horizontally, never upward. The nasal floor provides the correct trajectory for effective tamponade while avoiding injury to the cribriform plate and other superior structures.",
+                "correctAnswerMessage": "Correct — this is false. The nasal pack must be inserted along the nasal floor, moving backward and horizontally, never upward. Directing it upward risks injury to delicate superior structures and fails to tamponade the bleeding effectively.",
+                "scoreBarLabel": "You got :num out of :total points"
               }
             },
-            "subContentId": "a46def23-101e-44b9-b30a-dc32287141de",
+            "subContentId": "70f422e4-7b09-4392-9eb0-114a7fe17836",
             "metadata": {
-              "contentType": "Multiple Choice",
+              "contentType": "True/False Question",
               "license": "U",
-              "title": "A bystander leans an epistaxis patient b",
+              "title": "During anterior nasal packing for epista",
               "authors": [],
               "changes": []
             }
@@ -275,38 +247,38 @@
               "question": "<p>Why are aminoglycoside ear drops such as neomycin strictly contraindicated in chronic suppurative otitis media?</p>",
               "answers": [
                 {
-                  "text": "<div>Purulent discharge inactivates the aminoglycoside, making the drug therapeutically useless</div>",
+                  "text": "<div>They cause allergic contact dermatitis in the ear canal lining</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Aminoglycosides are not simply ineffective in CSOM — they are actively dangerous. The contraindication is about toxicity, not efficacy.</div>",
+                    "chosenFeedback": "<div>While contact sensitivity can occur, the critical danger is cochleotoxicity. Aminoglycosides reach the inner ear through the perforated eardrum and round window membrane.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>The perforated eardrum allows the drug to reach the cochlea via the round window, causing permanent sensorineural hearing loss</div>",
+                  "text": "<div>The perforated eardrum allows the drops to reach the cochlea through the round window, causing permanent sensorineural hearing loss</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. In CSOM the eardrum is always perforated, removing the pharmacological barrier. Aminoglycosides then contact the round window membrane and enter the cochlea, where they destroy hair cells irreversibly.</div>",
+                    "chosenFeedback": "<div>Correct. In CSOM the eardrum is perforated, removing the pharmacological barrier. Aminoglycosides pass through the round window into the cochlea and destroy hair cells irreversibly. Safe alternatives are quinolone drops or saline.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Aminoglycosides promote fungal colonisation in the warm, moist middle ear cavity</div>",
+                  "text": "<div>They increase middle ear inflammation and worsen the perforation</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>While fungal otitis can complicate antibiotic use, the specific reason aminoglycosides are contraindicated here is their direct cochleotoxicity through the perforated eardrum.</div>",
+                    "chosenFeedback": "<div>The main danger is not worsening inflammation but irreversible cochleotoxicity. Aminoglycosides cross the round window membrane when the eardrum is perforated and permanently damage cochlear hair cells.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>They cause a severe allergic reaction when they contact exposed middle ear mucosa</div>",
+                  "text": "<div>They are ineffective against the organisms that typically cause chronic ear infections</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Contact allergy is not the primary concern. The danger is cochleotoxicity — the drug reaching the inner ear through the round window and permanently damaging hearing.</div>",
+                    "chosenFeedback": "<div>Efficacy is not the primary concern. Even when active against the pathogen, the risk of permanent sensorineural hearing loss through the round window outweighs any benefit once the eardrum is perforated.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -315,12 +287,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The eardrum is always perforated in CSOM. Without this barrier, aminoglycoside drops reach the middle ear, contact the round window membrane, and enter the cochlea — causing permanent sensorineural hearing loss. Safe alternatives are quinolone drops (e.g. ciprofloxacin) or saline."
+                  "feedback": "When the eardrum is perforated, it no longer acts as a barrier. Aminoglycoside drops reach the middle ear, pass through the round window into the cochlea, and cause irreversible sensorineural hearing loss. Safe alternatives include ciprofloxacin drops or saline."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Exactly. The intact eardrum normally acts as a pharmacological barrier. Once perforated, aminoglycoside drops can reach the round window and cause irreversible cochlear damage. Use quinolone drops or saline instead."
+                  "feedback": "Exactly right. The intact eardrum is a pharmacological barrier; once perforated, aminoglycosides reach the cochlea via the round window and cause irreversible damage. Use ciprofloxacin drops or saline instead."
                 }
               ],
               "behaviour": {
@@ -347,7 +319,7 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "f70da8c8-49e5-48d5-829e-b63125dbed87",
+            "subContentId": "1d7e7d26-0ee6-493e-b956-a00e3baf6dee",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
@@ -373,7 +345,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Which specific risk must always be explicitly disclosed when consenting a patien</p>",
+          "label": "<p>Which specific risk must always be disclosed when consenting a patient for masto</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -382,23 +354,14 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>Which specific risk must always be explicitly disclosed when consenting a patient for mastoidectomy?</p>",
+              "question": "<p>Which specific risk must always be disclosed when consenting a patient for mastoidectomy?</p>",
               "answers": [
                 {
-                  "text": "<div>Graft failure in 5–20% of cases</div>",
+                  "text": "<div>Graft failure in five to twenty percent of cases</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Graft failure is the key risk to disclose for tympanoplasty, not mastoidectomy.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Facial nerve injury, including both temporary weakness and permanent paralysis</div>",
-                  "correct": true,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Correct. The facial nerve runs through the mastoid, and its injury — ranging from temporary weakness to permanent paralysis — must always be named explicitly during mastoidectomy consent.</div>",
+                    "chosenFeedback": "<div>Graft failure is the key risk to disclose for tympanoplasty, not mastoidectomy. Each ENT operation has its own specific risks that must be named during consent.</div>",
                     "notChosenFeedback": ""
                   }
                 },
@@ -407,16 +370,25 @@
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Orbital injury through the lamina papyracea is the specific risk for functional endoscopic sinus surgery (FESS), not mastoidectomy.</div>",
+                    "chosenFeedback": "<div>Orbital injury is the critical risk for functional endoscopic sinus surgery (FESS), where the thin lamina papyracea separates the sinuses from the orbit.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Secondary haemorrhage within fourteen days</div>",
+                  "text": "<div>Facial nerve injury</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Correct. The facial nerve courses through the mastoid bone and is at risk during surgery. Both temporary weakness and permanent paralysis must be discussed, with an estimate appropriate to the patient's specific situation.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Primary and secondary haemorrhage</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Primary and secondary haemorrhage are the key risks to disclose for adenotonsillectomy, not mastoidectomy.</div>",
+                    "chosenFeedback": "<div>While bleeding can occur, primary and secondary haemorrhage are the specific risks to disclose for adenotonsillectomy. Mastoidectomy consent must specifically address the facial nerve.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -425,12 +397,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The must-disclose risk for mastoidectomy is facial nerve injury — both temporary weakness and permanent paralysis. Remember: graft failure = tympanoplasty, orbital injury = FESS, haemorrhage = adenotonsillectomy."
+                  "feedback": "Facial nerve injury must always be disclosed for mastoidectomy. Remember: mastoidectomy — facial nerve; tympanoplasty — graft failure; FESS — orbital injury; adenotonsillectomy — haemorrhage."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Right. Each ENT operation has its own must-disclose risk: facial nerve for mastoidectomy, graft failure for tympanoplasty, orbital injury for FESS, and haemorrhage for adenotonsillectomy."
+                  "feedback": "Correct. The facial nerve is the hallmark risk of mastoidectomy. Remember the pairings: mastoidectomy — facial nerve; tympanoplasty — graft failure; FESS — orbital injury; adenotonsillectomy — haemorrhage."
                 }
               ],
               "behaviour": {
@@ -457,11 +429,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "b44149f2-42e4-454c-8294-213525f5844d",
+            "subContentId": "9b568b31-0b80-4b01-a203-a1b7a8012b9d",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "Which specific risk must always be expli",
+              "title": "Which specific risk must always be discl",
               "authors": [],
               "changes": []
             }
@@ -483,7 +455,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>What is the earliest audiometric finding in noise-induced hearing loss?</p>",
+          "label": "<p>According to the 1-3-6 rule of the National Programme for Prevention and Control</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -492,41 +464,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>What is the earliest audiometric finding in noise-induced hearing loss?</p>",
+              "question": "<p>According to the 1-3-6 rule of the National Programme for Prevention and Control of Deafness, by what age should a newborn's hearing screening be completed?</p>",
               "answers": [
                 {
-                  "text": "<div>A flat sensorineural loss across all frequencies, indicating widespread cochlear damage</div>",
+                  "text": "<div>By one week of age</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>A flat loss pattern suggests generalised cochlear or retrocochlear pathology such as presbycusis, not the early selective damage of noise exposure.</div>",
+                    "chosenFeedback": "<div>One week is too early for universal screening. The 1-3-6 rule sets screening with otoacoustic emissions by one month, diagnostic confirmation by three months, and intervention by six months.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Absent otoacoustic emissions at 2 kHz, confirming outer hair cell loss</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>OAE testing can detect outer hair cell damage, but the characteristic early sign of NIHL is seen on pure tone audiometry at a different frequency.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>A notch at 4 kHz on the audiogram, which also carries medicolegal weight in occupational claims</div>",
+                  "text": "<div>By one month of age</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. The 4 kHz notch is the hallmark of early noise-induced hearing loss because the cochlear region encoding this frequency is most vulnerable. It is a key finding in occupational compensation cases.</div>",
+                    "chosenFeedback": "<div>Correct. Screen with OAE by one month, confirm diagnosis with ABR by three months, and begin intervention — usually a hearing aid — by six months. These benchmarks are ages in months, not a waiting schedule.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>A conductive hearing loss at low frequencies due to stiffening of the ossicular chain</div>",
+                  "text": "<div>By three months of age</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Noise-induced hearing loss is sensorineural (hair cell damage), not conductive. Ossicular chain changes are seen in conditions like otosclerosis.</div>",
+                    "chosenFeedback": "<div>Three months is the deadline for diagnostic confirmation using auditory brainstem response testing, not for the initial screen. OAE screening should be completed by one month.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>By six months of age</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Six months is when intervention should begin. The initial screening must be completed much earlier, by one month of age, to allow enough time for diagnosis and early intervention.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -535,12 +507,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The earliest sign is a notch at 4 kHz on the pure tone audiogram. This frequency is affected first because its region of the cochlea is most vulnerable to noise damage. The finding also has medicolegal significance in occupational hearing loss claims."
+                  "feedback": "The 1-3-6 rule means: screen with OAE by one month, confirm diagnosis with ABR by three months, and start intervention by six months of age."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Exactly. The 4 kHz audiometric notch is the earliest and most characteristic finding in noise-induced hearing loss, and it carries real medicolegal weight in workers' compensation claims."
+                  "feedback": "Well done. The 1-3-6 rule sets clear benchmarks: screen by one month (OAE), confirm by three months (ABR), intervene by six months. Early detection is critical for speech and language development."
                 }
               ],
               "behaviour": {
@@ -567,11 +539,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "ab717ff0-c044-495f-a861-5c61ba204d39",
+            "subContentId": "0ae40cc1-d515-4dbd-b5fe-96846f9f92aa",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "What is the earliest audiometric finding",
+              "title": "According to the 1-3-6 rule of the Natio",
               "authors": [],
               "changes": []
             }
@@ -593,43 +565,95 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A 'refer' result on otoacoustic emission screening in a newborn confirms that th</p>",
+          "label": "<p>A newborn receives a 'refer' result on otoacoustic emissions screening. What is </p>",
           "x": 30,
           "y": 30,
           "width": 40,
           "height": 25,
-          "libraryTitle": "True/False Question",
+          "libraryTitle": "Multiple Choice",
           "action": {
-            "library": "H5P.TrueFalse 1.8",
+            "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A 'refer' result on otoacoustic emission screening in a newborn confirms that the child has sensorineural hearing loss.</p>",
-              "correct": "false",
+              "question": "<p>A newborn receives a 'refer' result on otoacoustic emissions screening. What is the correct interpretation?</p>",
+              "answers": [
+                {
+                  "text": "<div>The child has confirmed sensorineural hearing loss and needs immediate hearing aids</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>A 'refer' result is not a diagnosis. It means the outer hair cells did not produce a detectable response, which can happen for several reasons including middle ear fluid or vernix. Further testing is needed before any intervention.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>The outer hair cells did not produce a detectable response, which may have causes other than permanent hearing loss</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Correct. A 'refer' OAE can result from fluid in the middle ear, vernix in the canal, or other transient factors. The next step is to repeat the OAE, and if still abnormal, proceed to auditory brainstem response testing.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>The screening equipment was likely faulty and the result can be disregarded</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>A 'refer' result should never be disregarded. While it is not a diagnosis, it signals that further assessment is needed — repeat OAE first, then ABR if still abnormal — following the 1-3-6 timeline.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>The auditory nerve is damaged, requiring direct cochlear implant referral</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>OAE tests outer hair cell function, not the auditory nerve directly. A 'refer' result triggers further stepwise assessment — repeat OAE, then ABR — not immediate implant referral.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "An OAE 'refer' means the outer hair cells did not respond detectably, but this can be caused by middle ear fluid, vernix, or other temporary factors. The next step is to repeat the OAE, and if still abnormal, proceed to ABR testing."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Exactly. An OAE 'refer' is a screening flag, not a diagnosis. Repeat the test, then proceed to ABR if needed, following the 1-3-6 rule. Counsel parents calmly and begin the referral pathway."
+                }
+              ],
               "behaviour": {
                 "enableRetry": true,
                 "enableSolutionsButton": true,
                 "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
                 "confirmCheckDialog": false,
                 "confirmRetryDialog": false,
-                "autoCheck": false
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
               },
-              "l10n": {
-                "trueText": "True",
-                "falseText": "False",
-                "score": "You got @score of @total points",
-                "checkAnswer": "Check",
-                "submitAnswer": "Submit",
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
                 "showSolutionButton": "Show solution",
-                "tryAgain": "Retry",
-                "wrongAnswerMessage": "A 'refer' result means the outer hair cells did not produce a detectable response that day — it is not a confirmed diagnosis of hearing loss. Transient causes such as middle ear fluid or vernix can produce a 'refer.' The correct pathway is to repeat the OAE and, if still abnormal, confirm with auditory brainstem response testing.",
-                "correctAnswerMessage": "Good — you recognised that a 'refer' result is not a diagnosis. It simply means the outer hair cells did not produce a detectable response, which can happen due to middle ear fluid, vernix in the canal, or other transient factors. The next step is to repeat the OAE, then confirm with auditory brainstem response if still abnormal.",
-                "scoreBarLabel": "You got :num out of :total points"
+                "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "f2971ee7-053e-42e8-a4c0-8c698cbbe913",
+            "subContentId": "5448256b-4faf-49b1-ba03-04dca7ae9190",
             "metadata": {
-              "contentType": "True/False Question",
+              "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A 'refer' result on otoacoustic emission",
+              "title": "A newborn receives a 'refer' result on o",
               "authors": [],
               "changes": []
             }
@@ -700,7 +724,7 @@
           "intro": "Course summary",
           "summaries": [
             {
-              "subContentId": "0eed666a-c4c6-471f-b8af-95486e1081d0",
+              "subContentId": "0c0af412-ccfd-48de-92b3-6678430904f9",
               "tip": "",
               "summary": [
                 "Review the video interactions to check your understanding."
@@ -723,7 +747,7 @@
           "tipButtonLabel": "Show tip",
           "scoreLabel": "False statements:"
         },
-        "subContentId": "cc2b747f-15d4-4a2a-9b2c-85938c6846c5",
+        "subContentId": "46867549-5efe-42d5-b021-8a6261e2fe07",
         "metadata": {
           "contentType": "Summary",
           "license": "U",
