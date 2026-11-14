@@ -3,8 +3,8 @@
     "video": {
       "files": [
         {
-          "path": "https://cdn.cbme.in/videos/lids-adnexa-and-orbit-iv-lids-orbit-triage/v3/video.mp4",
-          "mime": "video/mp4",
+          "path": "https://vdo.cbme.in/70939944-c39d-496d-afff-4e971f4842e8/playlist.m3u8",
+          "mime": "application/vnd.apple.mpegurl",
           "copyright": {
             "license": "U"
           }
@@ -28,6 +28,30 @@
                 "license": "U"
               }
             }
+          },
+          {
+            "label": "Hindi",
+            "kind": "subtitles",
+            "srcLang": "hi",
+            "track": {
+              "path": "https://ophthalmology.cbme.in/cc/videos/lids-adnexa-and-orbit-iv-lids-orbit-triage/v3/cc-hi.vtt",
+              "mime": "text/vtt",
+              "copyright": {
+                "license": "U"
+              }
+            }
+          },
+          {
+            "label": "Tamil",
+            "kind": "subtitles",
+            "srcLang": "ta",
+            "track": {
+              "path": "https://ophthalmology.cbme.in/cc/videos/lids-adnexa-and-orbit-iv-lids-orbit-triage/v3/cc-ta.vtt",
+              "mime": "text/vtt",
+              "copyright": {
+                "license": "U"
+              }
+            }
           }
         ],
         "defaultTrackLabel": "English"
@@ -43,7 +67,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A patient has a tender swelling on the inner surface of the upper eyelid that po</p>",
+          "label": "<p>A hordeolum internum typically points towards the conjunctival surface because i</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -52,41 +76,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A patient has a tender swelling on the inner surface of the upper eyelid that points towards the conjunctiva. Which gland is most likely infected?</p>",
+              "question": "<p>A hordeolum internum typically points towards the conjunctival surface because it arises from infection of which gland?</p>",
               "answers": [
                 {
-                  "text": "<div>Meibomian gland</div>",
+                  "text": "<div>Glands of Zeis</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Zeis glands sit at the base of eyelashes in the anterior lamella. Their infection produces a hordeolum externum that points towards the skin surface.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Meibomian glands</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. The meibomian glands lie within the tarsal plate (posterior lamella), so their infection — a hordeolum internum — points towards the conjunctival surface.</div>",
+                    "chosenFeedback": "<div>Correct. Meibomian glands are embedded within the tarsal plate of the posterior lamella, so their infection naturally points towards the conjunctival surface, producing a hordeolum internum.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Gland of Zeis</div>",
+                  "text": "<div>Glands of Moll</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>The glands of Zeis are sebaceous glands at the lash base (anterior lamella). Their infection produces a hordeolum externum that points towards the skin, not the conjunctiva.</div>",
+                    "chosenFeedback": "<div>Moll glands are modified sweat glands at the lash base. Like Zeis glands, their infection produces a hordeolum externum pointing towards the skin.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Gland of Moll</div>",
+                  "text": "<div>Lacrimal glands</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>The glands of Moll are modified sweat glands at the lash base. Like Zeis gland infections, they produce a hordeolum externum that points towards the skin.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Lacrimal gland</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>The lacrimal gland sits in the superolateral orbit and produces tears. It is not a lid-margin gland and does not cause a hordeolum.</div>",
+                    "chosenFeedback": "<div>The lacrimal gland lies in the superotemporal orbit and produces tears. It is not involved in lid margin infections such as hordeola.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -95,12 +119,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Remember: gland position determines the direction of pointing. Meibomian glands (posterior lamella) → conjunctiva; Zeis and Moll glands (anterior lamella, lash base) → skin."
+                  "feedback": "Remember the two lamellae: anterior (skin + orbicularis) carries Zeis and Moll glands, while posterior (tarsus + conjunctiva) carries meibomian glands. The gland's position determines where the infection points."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Well done. The meibomian glands sit within the tarsus, so their infection points toward the conjunctiva — a hordeolum internum."
+                  "feedback": "The tarsal plate houses the meibomian glands in the posterior lamella — remember that gland position determines which surface the infection points to."
                 }
               ],
               "behaviour": {
@@ -127,11 +151,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "f29b6738-07e2-479c-a0ba-709ce3434cc3",
+            "subContentId": "52486ced-8c22-4248-82f9-b96e6a594a5d",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A patient has a tender swelling on the i",
+              "title": "A hordeolum internum typically points to",
               "authors": [],
               "changes": []
             }
@@ -153,7 +177,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Why must Bell's phenomenon be tested before ptosis surgery?</p>",
+          "label": "<p>What is the clinical significance of testing Bell's phenomenon before ptosis sur</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -162,41 +186,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>Why must Bell's phenomenon be tested before ptosis surgery?</p>",
+              "question": "<p>What is the clinical significance of testing Bell's phenomenon before ptosis surgery?</p>",
               "answers": [
                 {
-                  "text": "<div>A poor Bell's phenomenon increases the risk of postoperative corneal exposure</div>",
+                  "text": "<div>It measures the degree of ptosis to plan the amount of surgical correction</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>The degree of ptosis is measured by the margin reflex distance (MRD-1), not by Bell's phenomenon.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>It reveals whether the eye rolls upward protectively when the lid closes, indicating the risk of corneal exposure after surgical lid elevation</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Bell's phenomenon rolls the cornea upward under the closing lid. If this reflex is absent, correcting the ptosis may leave the cornea exposed, leading to damage.</div>",
+                    "chosenFeedback": "<div>Correct. A positive Bell's phenomenon means the cornea rolls up and out under the upper lid during lid closure, offering protection. A poor or absent response raises the risk of postoperative corneal damage.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>It determines whether the ptosis is congenital or acquired</div>",
+                  "text": "<div>It directly measures the strength of the levator palpebrae superioris muscle</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Bell's phenomenon does not help classify the cause of ptosis. The cause is determined by history, onset, levator function, and associated features.</div>",
+                    "chosenFeedback": "<div>Levator function is assessed by measuring lid excursion from full downgaze to full upgaze, not by Bell's phenomenon.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>It directly measures levator muscle function in millimetres</div>",
+                  "text": "<div>It identifies the presence of a Marcus Gunn jaw-winking reflex</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Levator function is measured separately by asking the patient to look from downgaze to upgaze while blocking the frontalis. Bell's phenomenon tests a different protective reflex.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>It decides whether to perform an aponeurotic repair or a frontalis sling</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>The surgical approach is chosen based on the cause, severity, levator function, and corneal protection needs — not Bell's phenomenon alone.</div>",
+                    "chosenFeedback": "<div>Marcus Gunn jaw-winking is tested by observing lid movement during jaw movements, not by the Bell's manoeuvre.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -205,12 +229,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Bell's phenomenon is a corneal protection test. A poor or absent reflex means the cornea is more vulnerable after ptosis correction, so additional protective measures are needed."
+                  "feedback": "Bell's phenomenon tests a protective reflex: the eye rolls upward and outward during lid closure, tucking the cornea under the upper lid. Without it, ptosis surgery may leave the cornea dangerously exposed."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Exactly. Bell's phenomenon is a protective reflex. Testing it before surgery ensures you plan adequate corneal protection if the reflex is absent."
+                  "feedback": "A good Bell's phenomenon helps protect the cornea if lid closure is incomplete after surgery — but it does not guarantee safety. Always assess the actual corneal exposure."
                 }
               ],
               "behaviour": {
@@ -237,11 +261,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "9ec2465d-6c9d-4798-a20c-408616b7a99c",
+            "subContentId": "fa88fd4e-9ac2-4d4e-a7a9-096fa8657049",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "Why must Bell's phenomenon be tested bef",
+              "title": "What is the clinical significance of tes",
               "authors": [],
               "changes": []
             }
@@ -263,7 +287,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A child with lid swelling after a recent cold now has a bulging eye with painful</p>",
+          "label": "<p>Which clinical finding best distinguishes orbital cellulitis from preseptal cell</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -272,41 +296,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A child with lid swelling after a recent cold now has a bulging eye with painful, restricted movements. Which clinical feature confirms that the infection has spread behind the orbital septum?</p>",
+              "question": "<p>Which clinical finding best distinguishes orbital cellulitis from preseptal cellulitis?</p>",
               "answers": [
+                {
+                  "text": "<div>Swelling and erythema of the eyelid</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Lid swelling and redness occur in both preseptal and orbital cellulitis and cannot distinguish between them.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Fever and general malaise</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Systemic signs such as fever can accompany both preseptal and orbital infections, particularly in severe cases.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
                 {
                   "text": "<div>Proptosis with restricted and painful eye movements</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Proptosis, restricted or painful eye movements, and reduced vision are the three danger signs of orbital cellulitis — any one of them indicates postseptal disease requiring urgent CT and IV antibiotics.</div>",
+                    "chosenFeedback": "<div>Correct. Proptosis, restricted or painful eye movements, and reduced vision or a RAPD are the three danger signs indicating that infection has crossed the orbital septum. Any one of these warrants urgent CT imaging and intravenous antibiotics.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Red, warm, diffuse swelling of the eyelids</div>",
+                  "text": "<div>Tenderness on palpation of the eyelid</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Diffuse lid swelling with redness and warmth can occur in preseptal cellulitis alone. It does not by itself confirm that infection has crossed the septum.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Purulent discharge from the conjunctiva</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Purulent discharge suggests conjunctivitis or a superficial infection. It is not a reliable sign that infection has spread into the orbital space.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Tenderness over the medial canthus</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Medial canthal tenderness may indicate dacryocystitis or ethmoid sinusitis but does not by itself confirm that infection has breached the orbital septum.</div>",
+                    "chosenFeedback": "<div>Lid tenderness is a common feature of preseptal cellulitis and does not specifically indicate orbital involvement.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -315,12 +339,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The three danger signs of orbital cellulitis are proptosis, restricted or painful eye movements, and reduced vision or a relative afferent pupillary defect. Any single one confirms postseptal disease."
+                  "feedback": "In preseptal cellulitis the globe is uninvolved — vision is normal, eye movements are full, and there is no proptosis. The moment you find any of these three danger signs, treat it as orbital cellulitis."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct. Any one of the three danger signs — proptosis, painful or restricted movements, or reduced vision — confirms postseptal disease and warrants urgent CT and IV antibiotics."
+                  "feedback": "The orbital septum is the key boundary. Postseptal disease shows proptosis, painful or restricted eye movements, and visual compromise — any one sign warrants urgent imaging and IV antibiotics."
                 }
               ],
               "behaviour": {
@@ -347,11 +371,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "d2defea1-d23f-4df0-975b-6c22b6db2c4b",
+            "subContentId": "b584dd36-3763-42cd-b9c7-7876d13cdcad",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A child with lid swelling after a recent",
+              "title": "Which clinical finding best distinguishe",
               "authors": [],
               "changes": []
             }
@@ -373,7 +397,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Thyroid eye disease can only develop in patients who are biochemically hyperthyr</p>",
+          "label": "<p>Thyroid eye disease occurs only in patients who are hyperthyroid.</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -382,7 +406,7 @@
           "action": {
             "library": "H5P.TrueFalse 1.8",
             "params": {
-              "question": "<p>Thyroid eye disease can only develop in patients who are biochemically hyperthyroid.</p>",
+              "question": "<p>Thyroid eye disease occurs only in patients who are hyperthyroid.</p>",
               "correct": "false",
               "behaviour": {
                 "enableRetry": true,
@@ -400,16 +424,16 @@
                 "submitAnswer": "Submit",
                 "showSolutionButton": "Show solution",
                 "tryAgain": "Retry",
-                "wrongAnswerMessage": "This statement is false. TED can present in hyperthyroid, euthyroid, or even hypothyroid patients. TRAb antibodies — not thyroid hormone levels — drive the orbital fibroblast response, so both TRAb and thyroid function tests should be checked.",
-                "correctAnswerMessage": "Well done. TED can occur in hyperthyroid, euthyroid, or even hypothyroid patients. TRAb antibodies drive the orbital inflammation independently of circulating thyroid hormone levels, so always request TRAb testing.",
+                "wrongAnswerMessage": "TED can occur in hyperthyroid, euthyroid, or even hypothyroid patients. Never rely on thyroid function tests alone — always check TRAb, as these antibodies drive the orbital disease independently of the patient's systemic thyroid state.",
+                "correctAnswerMessage": "Well done. TED can occur in hyperthyroid, euthyroid, or even hypothyroid patients. This is why TRAb (thyroid-stimulating hormone receptor antibodies) must always be checked alongside thyroid function tests — TRAb drives the orbital fibroblast activation regardless of the patient's thyroid status.",
                 "scoreBarLabel": "You got :num out of :total points"
               }
             },
-            "subContentId": "8ea0354b-a1a2-461f-bb51-10aecc03faf4",
+            "subContentId": "d2dbfdfe-60e3-4505-a5d3-508fee1d193b",
             "metadata": {
               "contentType": "True/False Question",
               "license": "U",
-              "title": "Thyroid eye disease can only develop in",
+              "title": "Thyroid eye disease occurs only in patie",
               "authors": [],
               "changes": []
             }
@@ -431,7 +455,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>In a patient receiving intravenous antibiotics for orbital cellulitis, which mon</p>",
+          "label": "<p>Why is the sixth cranial nerve (abducens) characteristically the first to be aff</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -440,41 +464,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>In a patient receiving intravenous antibiotics for orbital cellulitis, which monitoring parameter is most important for detecting optic nerve compromise?</p>",
+              "question": "<p>Why is the sixth cranial nerve (abducens) characteristically the first to be affected in cavernous sinus thrombosis?</p>",
               "answers": [
                 {
-                  "text": "<div>Visual acuity, colour vision, and pupillary reactions</div>",
+                  "text": "<div>It is the longest cranial nerve and therefore most susceptible to ischaemia</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>While CN VI has a long intracranial course, its early involvement in CST is due to its position within the sinus, not its length.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>It runs directly through the venous space inside the sinus, unlike the other cranial nerves which lie in the lateral wall</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. These must be checked at least every four to six hours. A deterioration in any of these signals optic nerve compression and may indicate the need for urgent surgical drainage.</div>",
+                    "chosenFeedback": "<div>Correct. CN VI traverses freely through the venous blood within the cavernous sinus, making it immediately vulnerable to thrombosis and swelling. CN III, IV, V1 and V2 travel within the lateral dural wall, which provides some protection.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Serial white blood cell counts and CRP levels</div>",
+                  "text": "<div>It supplies the lateral rectus, which is the largest extraocular muscle</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Blood markers track systemic inflammation but do not directly detect optic nerve compression. Vision can deteriorate while inflammatory markers are improving.</div>",
+                    "chosenFeedback": "<div>The lateral rectus is not the largest extraocular muscle. CN VI is vulnerable because of its anatomical position within the sinus, not the size of the muscle it innervates.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Repeat CT scans of the orbits every 12 hours</div>",
+                  "text": "<div>It enters the orbit through the inferior orbital fissure, which is closest to the sinus</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>While CT is essential for initial staging, routine repeated scans are not the primary monitoring tool. Clinical assessment of vision is more frequent and more sensitive for early optic nerve compromise.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Intraocular pressure measured twice daily</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Intraocular pressure may rise with orbital congestion but is not the primary indicator of optic nerve compromise. Visual acuity, colour vision, and pupil reactions are more directly relevant.</div>",
+                    "chosenFeedback": "<div>CN VI enters the orbit through the superior orbital fissure, as do the other motor nerves to the extraocular muscles. Its vulnerability is due to its course within the sinus itself.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -483,12 +507,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "In orbital cellulitis, optic nerve function monitoring — visual acuity, colour vision, and pupillary reactions — is the single most important assessment, repeated at least every four to six hours."
+                  "feedback": "CN VI is uniquely exposed because it passes through the venous blood inside the cavernous sinus. The other cranial nerves (III, IV, V1, V2) are relatively protected within the lateral dural wall."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Exactly. A change in vision overrides every other finding in orbital cellulitis. Check acuity, colour vision, and pupils frequently — at least every four to six hours, and more often in severe disease."
+                  "feedback": "Remember: CN VI floats in the venous space, while the other nerves hide in the lateral wall. Bilateral orbital signs appearing in rapid succession should be treated as cavernous sinus thrombosis until proven otherwise."
                 }
               ],
               "behaviour": {
@@ -515,11 +539,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "08e9e6b9-ac30-4cc8-8af4-db45b7f40c4f",
+            "subContentId": "56805e97-b35c-42dd-95d8-ab997f5952fa",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "In a patient receiving intravenous antib",
+              "title": "Why is the sixth cranial nerve (abducens",
               "authors": [],
               "changes": []
             }
@@ -541,7 +565,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A 4-year-old child develops rapidly progressive proptosis over two weeks. What i</p>",
+          "label": "<p>A 5-year-old child presents with rapidly progressive proptosis over two weeks. W</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -550,23 +574,14 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A 4-year-old child develops rapidly progressive proptosis over two weeks. What is the most likely diagnosis that must be excluded urgently?</p>",
+              "question": "<p>A 5-year-old child presents with rapidly progressive proptosis over two weeks. Which orbital tumour must be excluded urgently?</p>",
               "answers": [
-                {
-                  "text": "<div>Rhabdomyosarcoma</div>",
-                  "correct": true,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Correct. Rhabdomyosarcoma is the most common primary orbital malignancy in children. Rapid proptosis in a child is rhabdomyosarcoma until proven otherwise, and it needs an urgent biopsy.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
                 {
                   "text": "<div>Cavernous haemangioma</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Cavernous haemangioma is the most common benign orbital tumour in adults, not children. It typically causes slow, painless proptosis over months to years.</div>",
+                    "chosenFeedback": "<div>Cavernous haemangioma is the most common benign orbital tumour in adults, not children, and it typically grows slowly over months to years.</div>",
                     "notChosenFeedback": ""
                   }
                 },
@@ -575,16 +590,25 @@
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Dermoid cysts are usually slow-growing, well-circumscribed lesions. They do not typically present with rapid proptosis developing over days to weeks.</div>",
+                    "chosenFeedback": "<div>Dermoid cysts are common in children but usually present as slow-growing, painless masses, not rapid proptosis over days to weeks.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Pleomorphic adenoma</div>",
+                  "text": "<div>Rhabdomyosarcoma</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Correct. Rhabdomyosarcoma is the most common primary orbital malignancy in children and characteristically presents with rapidly progressive proptosis. Urgent biopsy is mandatory — never observe. With early chemotherapy, outcomes are very good.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Pleomorphic adenoma of the lacrimal gland</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Pleomorphic adenoma is a lacrimal gland tumour that grows slowly over months and typically presents in adults with an S-shaped lid droop.</div>",
+                    "chosenFeedback": "<div>Pleomorphic adenoma typically presents in adults with slow progressive proptosis and an S-shaped lid droop. It requires excision biopsy without breaching the capsule.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -593,12 +617,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Rapid proptosis in a child is an emergency. Rhabdomyosarcoma, the most common primary orbital malignancy in children, presents exactly this way and requires urgent biopsy, not observation."
+                  "feedback": "In a child, days-to-weeks of rapid proptosis points to rhabdomyosarcoma, the most common primary orbital cancer at that age. This requires urgent biopsy, not observation."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct. In a child, rapid proptosis over days to weeks means rhabdomyosarcoma until proven otherwise — urgent biopsy is mandatory."
+                  "feedback": "Rapid proptosis in a child is rhabdomyosarcoma until proven otherwise. Urgent biopsy — never watchful waiting — and early chemotherapy offer an excellent prognosis."
                 }
               ],
               "behaviour": {
@@ -625,11 +649,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "7b1356d2-88ca-4bb2-8286-fd45668e5cf6",
+            "subContentId": "ae68806c-54e6-4491-8c32-4bd4a9851418",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A 4-year-old child develops rapidly prog",
+              "title": "A 5-year-old child presents with rapidly",
               "authors": [],
               "changes": []
             }
@@ -651,7 +675,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>When triaging a patient with a swollen eye, which combination of findings warran</p>",
+          "label": "<p>Which of the following is NOT one of the five bedside triage questions for evalu</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -660,41 +684,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>When triaging a patient with a swollen eye, which combination of findings warrants urgent CT imaging and intravenous antibiotics?</p>",
+              "question": "<p>Which of the following is NOT one of the five bedside triage questions for evaluating a swollen eye?</p>",
               "answers": [
                 {
-                  "text": "<div>Proptosis, restricted eye movements, or reduced vision</div>",
+                  "text": "<div>Is the swelling focal or diffuse?</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>This is the first triage question — focal swelling at the lid margin suggests a common lid disorder, while diffuse swelling warrants further evaluation.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Is the intraocular pressure elevated?</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Any of these three findings indicates that infection or pathology has extended behind the orbital septum, requiring urgent imaging and intravenous antibiotics.</div>",
+                    "chosenFeedback": "<div>Correct. Intraocular pressure is not part of this triage framework. The five questions are: (1) focal or diffuse, (2) acute or chronic, (3) painful, (4) is there proptosis, and (5) is vision normal.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Focal lid swelling, tenderness, and crusting at the lash base</div>",
+                  "text": "<div>Is the eye pushed forward (proptosis)?</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>These features describe preseptal conditions such as hordeolum or blepharitis. Without proptosis, motility restriction, or vision loss, they do not indicate postseptal disease.</div>",
+                    "chosenFeedback": "<div>Proptosis is the fourth triage question and is the key finding that shifts the diagnosis from a simple lid disorder to a potential orbital emergency.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Bilateral lid oedema, chemosis, and tearing</div>",
+                  "text": "<div>Is vision normal?</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>While bilateral signs can occur in serious conditions, the specific combination prompting urgent CT and IV antibiotics is the postseptal danger triad, not bilateral surface signs alone.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Chronic painless swelling with a non-tender palpable lump</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Chronic painless swelling suggests a chalazion or a slow-growing orbital lesion. These require investigation but not the same emergency response as acute postseptal disease.</div>",
+                    "chosenFeedback": "<div>Vision assessment is the fifth triage question. Reduced vision alongside proptosis and restricted eye movements points to a postseptal cause requiring urgent investigation.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -703,12 +727,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Remember the three danger signs: proptosis, restricted or painful eye movements, and reduced vision or an RAPD. Any one of these demands urgent CT and intravenous antibiotics."
+                  "feedback": "Remember the five triage questions: (1) focal or diffuse, (2) acute or chronic, (3) painful, (4) proptosis present, (5) vision normal. These quickly distinguish a simple lid condition from a sight-threatening orbital problem."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Well done. The postseptal danger signs — proptosis, restricted or painful eye movements, and reduced vision — mandate urgent imaging and intravenous antibiotics."
+                  "feedback": "The five questions — focal/diffuse, acute/chronic, painful, proptosis, and vision — let you rapidly sort a swollen eye into a common lid disorder or an orbital emergency."
                 }
               ],
               "behaviour": {
@@ -735,11 +759,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "a065ba1c-f79d-4fec-a56c-6c6288e8e081",
+            "subContentId": "197746d4-c093-4304-89f5-caf10b4b716e",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "When triaging a patient with a swollen e",
+              "title": "Which of the following is NOT one of the",
               "authors": [],
               "changes": []
             }
@@ -810,7 +834,7 @@
           "intro": "Course summary",
           "summaries": [
             {
-              "subContentId": "bd3c59e7-c513-4059-ae89-0c5bf0455cee",
+              "subContentId": "5c68583b-1146-4711-a809-b8b5c37de7c3",
               "tip": "",
               "summary": [
                 "Review the video interactions to check your understanding."
@@ -833,7 +857,7 @@
           "tipButtonLabel": "Show tip",
           "scoreLabel": "False statements:"
         },
-        "subContentId": "7c57c3d4-0d4e-4448-9129-43ff7f115d48",
+        "subContentId": "a2152990-139b-4d74-bc70-2d43bbf3844e",
         "metadata": {
           "contentType": "Summary",
           "license": "U",
