@@ -3,8 +3,8 @@
     "video": {
       "files": [
         {
-          "path": "https://cdn.cbme.in/videos/pa-general-pathology-inflammation-and-healing-iv-inflammation-healing/v2/video.mp4",
-          "mime": "video/mp4",
+          "path": "https://vdo.cbme.in/a1729f96-7646-4457-8dc2-8b45389138bb/playlist.m3u8",
+          "mime": "application/vnd.apple.mpegurl",
           "copyright": {
             "license": "U"
           }
@@ -28,6 +28,30 @@
                 "license": "U"
               }
             }
+          },
+          {
+            "label": "Hindi",
+            "kind": "subtitles",
+            "srcLang": "hi",
+            "track": {
+              "path": "https://pathology.cbme.in/cc/videos/pa-general-pathology-inflammation-and-healing-iv-inflammation-healing/v2/cc-hi.vtt",
+              "mime": "text/vtt",
+              "copyright": {
+                "license": "U"
+              }
+            }
+          },
+          {
+            "label": "Tamil",
+            "kind": "subtitles",
+            "srcLang": "ta",
+            "track": {
+              "path": "https://pathology.cbme.in/cc/videos/pa-general-pathology-inflammation-and-healing-iv-inflammation-healing/v2/cc-ta.vtt",
+              "mime": "text/vtt",
+              "copyright": {
+                "license": "U"
+              }
+            }
           }
         ],
         "defaultTrackLabel": "English"
@@ -43,7 +67,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Corticosteroids suppress inflammation more broadly than NSAIDs because they inhi</p>",
+          "label": "<p>Corticosteroids suppress inflammation more broadly than NSAIDs because they bloc</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -52,32 +76,23 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>Corticosteroids suppress inflammation more broadly than NSAIDs because they inhibit:</p>",
+              "question": "<p>Corticosteroids suppress inflammation more broadly than NSAIDs because they block:</p>",
               "answers": [
                 {
-                  "text": "<div>Cyclooxygenase (COX), blocking prostaglandin synthesis</div>",
+                  "text": "<div>Cyclooxygenase (COX), inhibiting all prostaglandins and thromboxanes</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>COX inhibition is the mechanism of NSAIDs, not corticosteroids. This blocks only the prostaglandin arm of the arachidonic acid pathway, leaving leukotrienes unaffected.</div>",
+                    "chosenFeedback": "<div>This describes the mechanism of NSAIDs, not corticosteroids. COX inhibition blocks only the prostaglandin/thromboxane arm, leaving the leukotriene pathway fully active.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Phospholipase A2, preventing arachidonic acid release from cell membranes</div>",
+                  "text": "<div>Phospholipase A2, preventing release of arachidonic acid upstream of both COX and LOX</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. By blocking phospholipase A2, corticosteroids prevent arachidonic acid release altogether, shutting down both the COX pathway (prostaglandins, thromboxane) and the LOX pathway (leukotrienes) simultaneously.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Lipoxygenase (LOX), blocking leukotriene synthesis</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>LOX inhibition would block leukotrienes but spare prostaglandins. Corticosteroids act further upstream at the phospholipase A2 step, blocking both pathways.</div>",
+                    "chosenFeedback": "<div>Correct. By blocking phospholipase A2, corticosteroids prevent arachidonic acid release, thereby shutting down both the COX pathway (prostaglandins, thromboxane) and the LOX pathway (leukotrienes) simultaneously.</div>",
                     "notChosenFeedback": ""
                   }
                 },
@@ -86,7 +101,16 @@
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>H1 receptor blockade is the mechanism of antihistamines (tier one mediators). Corticosteroids work on the lipid mediator tier by blocking arachidonic acid release.</div>",
+                    "chosenFeedback": "<div>H1 receptor blockade is the mechanism of antihistamines, not corticosteroids. Antihistamines target only tier-one preformed vasoactive amines, not the lipid mediator pathways.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Leukotriene B4 receptors on neutrophils</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Leukotriene receptor antagonists (e.g. montelukast) work this way, not corticosteroids. Corticosteroids act further upstream at the phospholipase A2 level, blocking both leukotriene and prostaglandin synthesis.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -95,12 +119,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Corticosteroids inhibit phospholipase A2, the enzyme that releases arachidonic acid from cell membranes. This blocks both COX and LOX pathways simultaneously, which is why they are broader than NSAIDs (which only block COX)."
+                  "feedback": "Recall the arachidonic acid cascade: phospholipase A2 releases arachidonic acid → COX pathway (prostaglandins, thromboxane) + LOX pathway (leukotrienes). NSAIDs block COX only; corticosteroids block phospholipase A2, upstream of both."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Well done. This upstream blockade is why corticosteroids are more potent anti-inflammatory agents than NSAIDs — they silence both branches of the arachidonic acid cascade at once."
+                  "feedback": "Exactly. The upstream block at phospholipase A2 is what gives corticosteroids their broad anti-inflammatory power — both prostaglandin and leukotriene production are suppressed simultaneously."
                 }
               ],
               "behaviour": {
@@ -127,7 +151,7 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "526f8907-a514-4be5-9d87-0ba27b8f79ca",
+            "subContentId": "f047df34-d189-4953-9332-f45c0540e0c5",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
@@ -153,7 +177,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>When acute inflammation causes substantial tissue destruction and fibrin that ca</p>",
+          "label": "<p>A patient with uraemia develops sharp chest pain. At autopsy, the pericardial su</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -162,41 +186,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>When acute inflammation causes substantial tissue destruction and fibrin that cannot be cleared, the most likely outcome is:</p>",
+              "question": "<p>A patient with uraemia develops sharp chest pain. At autopsy, the pericardial surfaces appear rough and shaggy, peeling apart like buttered bread. Which pattern of acute inflammation does this represent?</p>",
               "answers": [
                 {
-                  "text": "<div>Complete resolution with restoration of normal tissue architecture</div>",
+                  "text": "<div>Serous inflammation</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Complete resolution requires minimal tissue damage and effective removal of the inciting agent. When destruction is extensive and fibrin persists, the scaffold needed for restoration is lost.</div>",
+                    "chosenFeedback": "<div>Serous inflammation produces a thin, watery exudate with few cells — like the fluid in a burn blister. The shaggy, adherent surface described here indicates fibrin deposition, not serous fluid.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Organisation by granulation tissue, leading to fibrosis and scarring</div>",
+                  "text": "<div>Fibrinous inflammation</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Granulation tissue grows into the area of damage (organisation), gradually replacing it with collagen. The end result is a permanent fibrous scar — this is why looking for signs of repair on a slide is essential.</div>",
+                    "chosenFeedback": "<div>Correct. The rough, shaggy pericardial surfaces that peel apart like buttered bread are the classic 'bread-and-butter pericarditis' — a hallmark of fibrinous inflammation where fibrin meshwork is deposited on serosal surfaces.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Transition to granulomatous inflammation with epithelioid cells</div>",
+                  "text": "<div>Suppurative inflammation</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Granulomatous inflammation is a specific form of chronic inflammation driven by persistent, poorly degradable agents (e.g. mycobacteria, silica) — not simply a consequence of unresolved fibrin.</div>",
+                    "chosenFeedback": "<div>Suppurative inflammation produces pus — a collection of dead neutrophils, liquefied tissue, and debris. The description here shows fibrin strands on a serosal surface, not purulent material.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Immediate regeneration of the damaged parenchymal cells</div>",
+                  "text": "<div>Phlegmonous inflammation</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Regeneration requires an intact extracellular matrix scaffold. Extensive tissue destruction disrupts this scaffold, making scarring rather than regeneration the predominant outcome.</div>",
+                    "chosenFeedback": "<div>Phlegmon is a pattern of diffusely spreading suppurative inflammation without any walling-off. The pericardial surface with its characteristic fibrin meshwork points to fibrinous inflammation.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -205,12 +229,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "When there is substantial tissue destruction or persistent fibrin, granulation tissue fills the defect (organisation), producing a permanent fibrous scar. Complete resolution is only possible with minimal damage and an intact extracellular matrix."
+                  "feedback": "The four patterns of acute inflammation produce distinct appearances: serous (thin watery fluid), fibrinous (fibrin meshwork on surfaces — 'bread-and-butter'), suppurative (pus, abscess), and phlegmonous (diffuse spread without walling-off)."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Exactly. Organisation and fibrosis is the body's fallback when the damage is too extensive for complete resolution — and that scar tissue never achieves the full strength of the original."
+                  "feedback": "Correct. Bread-and-butter pericarditis is the classic gross appearance of fibrinous inflammation on a serosal surface — remember this pairing for both exam questions and specimen identification."
                 }
               ],
               "behaviour": {
@@ -237,11 +261,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "0e2c6746-6cf8-4ec7-8920-ffd8ed628052",
+            "subContentId": "886f6949-4b08-40b0-8824-ce359f704021",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "When acute inflammation causes substanti",
+              "title": "A patient with uraemia develops sharp ch",
               "authors": [],
               "changes": []
             }
@@ -263,43 +287,95 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>In chronic inflammation, macrophages driven by interleukin-4 and interleukin-13 </p>",
+          "label": "<p>Which triad of simultaneous processes defines chronic inflammation?</p>",
           "x": 30,
           "y": 30,
           "width": 40,
           "height": 25,
-          "libraryTitle": "True/False Question",
+          "libraryTitle": "Multiple Choice",
           "action": {
-            "library": "H5P.TrueFalse 1.8",
+            "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>In chronic inflammation, macrophages driven by interleukin-4 and interleukin-13 adopt the M1 phenotype, which is pro-inflammatory and destructive.</p>",
-              "correct": "false",
+              "question": "<p>Which triad of simultaneous processes defines chronic inflammation?</p>",
+              "answers": [
+                {
+                  "text": "<div>Vasodilation, neutrophil emigration, and exudation</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>This describes the vascular and cellular events of acute inflammation. Chronic inflammation is defined by a different triad that includes ongoing tissue destruction and repair alongside persistent inflammation.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Active inflammation, tissue destruction, and attempts at repair</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Correct. The hallmark of chronic inflammation is that all three processes — active inflammation, tissue destruction, and repair (fibrosis) — occur simultaneously, unlike acute inflammation where resolution or repair follows the inflammatory phase.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Haemostasis, granulation tissue formation, and remodelling</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>These are overlapping phases of wound repair, not the defining triad of chronic inflammation. While repair is one component, haemostasis and remodelling belong to the wound-healing sequence.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Fever, leucocytosis, and elevated acute-phase proteins</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>These are systemic effects of inflammation mediated by IL-1, IL-6, and TNF-α, and can occur in both acute and chronic inflammation. They do not define chronic inflammation specifically.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "Chronic inflammation = three simultaneous processes: (1) active inflammation (macrophages, lymphocytes, plasma cells), (2) tissue destruction, and (3) attempts at repair (fibrosis). This triad runs concurrently, distinguishing it from the sequential events of acute inflammation."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Exactly. The simultaneous occurrence of inflammation + destruction + repair is what defines chronic inflammation — and what produces the lasting tissue scarring seen in diseases like rheumatoid arthritis and chronic hepatitis."
+                }
+              ],
               "behaviour": {
                 "enableRetry": true,
                 "enableSolutionsButton": true,
                 "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
                 "confirmCheckDialog": false,
                 "confirmRetryDialog": false,
-                "autoCheck": false
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
               },
-              "l10n": {
-                "trueText": "True",
-                "falseText": "False",
-                "score": "You got @score of @total points",
-                "checkAnswer": "Check",
-                "submitAnswer": "Submit",
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
                 "showSolutionButton": "Show solution",
-                "tryAgain": "Retry",
-                "wrongAnswerMessage": "This is actually false. Interleukin-4 and interleukin-13 drive the M2 phenotype (repair and fibrosis), not M1. Interferon-gamma is the cytokine that activates macrophages into the M1 (pro-inflammatory, destructive) form. Remember: IFN-γ → M1 (inflammatory), IL-4/IL-13 → M2 (repair).",
-                "correctAnswerMessage": "Correct — this is false. Interleukin-4 and interleukin-13 drive macrophages toward the M2 phenotype, which promotes fibrosis and tissue repair. It is interferon-gamma that drives the M1 (pro-inflammatory, destructive) phenotype.",
-                "scoreBarLabel": "You got :num out of :total points"
+                "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "199aab8f-2010-40a3-9bf5-c6c96467803a",
+            "subContentId": "f7d77995-ae15-44c0-9d31-62618c373162",
             "metadata": {
-              "contentType": "True/False Question",
+              "contentType": "Multiple Choice",
               "license": "U",
-              "title": "In chronic inflammation, macrophages dri",
+              "title": "Which triad of simultaneous processes de",
               "authors": [],
               "changes": []
             }
@@ -321,7 +397,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Why must every patient be screened for latent tuberculosis before starting anti-</p>",
+          "label": "<p>A rheumatoid arthritis patient is about to start infliximab (anti-TNF-α). Why mu</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -330,41 +406,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>Why must every patient be screened for latent tuberculosis before starting anti-TNF biologic therapy such as infliximab?</p>",
+              "question": "<p>A rheumatoid arthritis patient is about to start infliximab (anti-TNF-α). Why must latent tuberculosis be excluded before initiating this therapy?</p>",
               "answers": [
                 {
-                  "text": "<div>Anti-TNF drugs deplete all T-cell subtypes, causing generalised immunosuppression</div>",
+                  "text": "<div>Infliximab directly stimulates mycobacterial replication within macrophages</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Anti-TNF biologics specifically neutralise TNF-alpha; they do not deplete T cells broadly. The risk is specifically linked to granuloma destabilisation.</div>",
+                    "chosenFeedback": "<div>Infliximab does not directly promote bacterial growth. Its danger lies in removing the structural support of the granuloma that walls off latent mycobacteria.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>TNF-alpha maintains granuloma integrity, and blocking it can dissolve granulomas and reactivate latent TB</div>",
+                  "text": "<div>TNF-α maintains the granuloma that contains latent TB; blocking it causes granuloma dissolution and reactivation</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. TNF-alpha is essential for holding granulomas together. When anti-TNF therapy removes this signal, existing granulomas can dissolve, releasing viable mycobacteria and causing reactivation of previously contained tuberculosis.</div>",
+                    "chosenFeedback": "<div>Correct. TNF-α secreted by epithelioid macrophages is essential for maintaining granuloma integrity. Anti-TNF biologics disrupt this, allowing walled-off mycobacteria to escape and cause active disease — hence mandatory TB screening before starting these drugs.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Anti-TNF drugs convert M1 macrophages to M2, which cannot kill mycobacteria</div>",
+                  "text": "<div>Anti-TNF drugs convert all macrophages from M1 to M2, which cannot kill mycobacteria</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>While macrophage polarisation is relevant in chronic inflammation, the primary risk mechanism is structural — TNF-alpha loss causes the granuloma itself to fall apart, releasing contained organisms.</div>",
+                    "chosenFeedback": "<div>While M1/M2 polarisation is relevant to macrophage function, the specific mechanism of risk is granuloma dissolution — TNF-α is the cytokine that holds the granuloma structure together.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>TNF-alpha is required for the tuberculin skin test; blocking it makes latent TB undetectable during therapy</div>",
+                  "text": "<div>Infliximab blocks complement-mediated opsonisation, removing the primary defence against extracellular mycobacteria</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>While anti-TNF therapy can affect tuberculin test sensitivity, the clinical reason for pre-screening is the direct risk of TB reactivation through granuloma breakdown, not merely a diagnostic limitation.</div>",
+                    "chosenFeedback": "<div>Mycobacterium tuberculosis is an intracellular organism contained within granulomas, not primarily controlled by complement. The risk is granuloma breakdown from TNF-α blockade, not complement deficiency.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -373,12 +449,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "TNF-alpha is the key cytokine that maintains granuloma structure. Anti-TNF biologics (infliximab, adalimumab) neutralise it, which can dissolve granulomas and release viable mycobacteria — hence mandatory latent TB screening before starting therapy."
+                  "feedback": "The mechanism: epithelioid macrophages within granulomas secrete TNF-α, which maintains granuloma integrity. Anti-TNF biologics block this → granuloma dissolves → latent mycobacteria escape → active TB reactivation. Hence mandatory screening before therapy."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Precisely. This is one of the most clinically important points about granuloma biology — TNF-alpha is the molecular glue, and removing it can unleash latent infection."
+                  "feedback": "Exactly. This is why tuberculin skin testing or IGRA is mandatory before starting any anti-TNF biologic — the drug removes the very cytokine that keeps latent TB walled off within granulomas."
                 }
               ],
               "behaviour": {
@@ -405,11 +481,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "d630f262-d997-4bc0-b38d-af0d264a5117",
+            "subContentId": "bd9756ff-fad7-4a2c-baea-80ea1418718b",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "Why must every patient be screened for l",
+              "title": "A rheumatoid arthritis patient is about",
               "authors": [],
               "changes": []
             }
@@ -431,95 +507,43 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Which of the following cell types is classified as 'permanent' and heals only by</p>",
+          "label": "<p>Hepatocytes are classified as permanent cells because the adult liver does not n</p>",
           "x": 30,
           "y": 30,
           "width": 40,
           "height": 25,
-          "libraryTitle": "Multiple Choice",
+          "libraryTitle": "True/False Question",
           "action": {
-            "library": "H5P.MultiChoice 1.16",
+            "library": "H5P.TrueFalse 1.8",
             "params": {
-              "question": "<p>Which of the following cell types is classified as 'permanent' and heals only by scarring after injury?</p>",
-              "answers": [
-                {
-                  "text": "<div>Hepatocytes</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Hepatocytes are stable (quiescent) cells that can re-enter the cell cycle when stimulated, which is why the liver can regenerate after partial hepatectomy.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Gut epithelial cells</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Gut epithelial cells are labile cells that divide continuously throughout life and regenerate freely from stem cells in the crypts.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Cardiac myocytes</div>",
-                  "correct": true,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Correct. Cardiac myocytes are permanent cells — they have exited the cell cycle and cannot divide. Damage to heart muscle heals only by fibrosis, which is why a myocardial infarction leaves a permanent scar.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Renal tubular epithelial cells</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Renal tubular cells are stable cells capable of limited regeneration when the basement membrane scaffold remains intact.</div>",
-                    "notChosenFeedback": ""
-                  }
-                }
-              ],
-              "overallFeedback": [
-                {
-                  "from": 0,
-                  "to": 50,
-                  "feedback": "Cardiac myocytes and neurons are permanent cells — they have permanently exited the cell cycle. Hepatocytes and renal tubular cells are stable (quiescent but can divide), while gut epithelium and bone marrow are labile (constantly dividing)."
-                },
-                {
-                  "from": 51,
-                  "to": 100,
-                  "feedback": "Right. This classification directly predicts clinical outcomes — permanent cells like cardiac myocytes and neurons can only scar, never regenerate, after injury."
-                }
-              ],
+              "question": "<p>Hepatocytes are classified as permanent cells because the adult liver does not normally undergo cell division.</p>",
+              "correct": "false",
               "behaviour": {
                 "enableRetry": true,
                 "enableSolutionsButton": true,
                 "enableCheckButton": true,
-                "type": "auto",
-                "singlePoint": false,
-                "randomAnswers": true,
-                "showSolutionsRequiresInput": true,
                 "confirmCheckDialog": false,
                 "confirmRetryDialog": false,
-                "autoCheck": false,
-                "passPercentage": 100,
-                "showScorePoints": true
+                "autoCheck": false
               },
-              "media": {
-                "disableImageZooming": false
-              },
-              "UI": {
-                "checkAnswerButton": "Check",
-                "submitAnswerButton": "Submit",
+              "l10n": {
+                "trueText": "True",
+                "falseText": "False",
+                "score": "You got @score of @total points",
+                "checkAnswer": "Check",
+                "submitAnswer": "Submit",
                 "showSolutionButton": "Show solution",
-                "tryAgainButton": "Retry"
+                "tryAgain": "Retry",
+                "wrongAnswerMessage": "This statement is false. Although hepatocytes do not normally divide, they are stable (quiescent) cells, not permanent. They reside in G0 but retain the ability to re-enter the cell cycle when stimulated — this is what enables liver regeneration. Permanent cells like neurons and cardiac myocytes truly cannot divide.",
+                "correctAnswerMessage": "Correct — this statement is false. Hepatocytes are stable (quiescent) cells that reside in G0 but can re-enter the cell cycle when stimulated, as seen after partial hepatectomy. Permanent cells (neurons, cardiac myocytes) truly cannot divide, so damage heals only by scarring.",
+                "scoreBarLabel": "You got :num out of :total points"
               }
             },
-            "subContentId": "b422b059-f3a5-4a44-be87-f7f18750bd67",
+            "subContentId": "7c206b76-1cf0-45c0-8ad6-1d580ffd94c1",
             "metadata": {
-              "contentType": "Multiple Choice",
+              "contentType": "True/False Question",
               "license": "U",
-              "title": "Which of the following cell types is cla",
+              "title": "Hepatocytes are classified as permanent",
               "authors": [],
               "changes": []
             }
@@ -541,7 +565,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Diabetes mellitus impairs wound healing through multiple simultaneous mechanisms</p>",
+          "label": "<p>A 58-year-old diabetic patient has a chronic non-healing foot ulcer despite trea</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -550,41 +574,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>Diabetes mellitus impairs wound healing through multiple simultaneous mechanisms. Which option BEST represents the complete set?</p>",
+              "question": "<p>A 58-year-old diabetic patient has a chronic non-healing foot ulcer despite treatment. Which combination of mechanisms best explains why diabetes impairs wound healing?</p>",
               "answers": [
                 {
-                  "text": "<div>Peripheral neuropathy and impaired immune response only</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>These are two of the four mechanisms. The picture is incomplete without the vascular compromise and the molecular damage from advanced glycation end-products.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Microangiopathy and peripheral neuropathy only</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Poor blood supply and loss of protective sensation are important, but diabetes also impairs immune cell function and generates harmful advanced glycation end-products that damage the extracellular matrix.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Neuropathy, microangiopathy, impaired immunity, and advanced glycation end-products</div>",
+                  "text": "<div>Neuropathy, microangiopathy, impaired immune response, and advanced glycation end products</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Diabetes delivers four simultaneous hits: peripheral neuropathy (loss of protective sensation), microangiopathy (poor tissue perfusion), immune dysfunction (impaired neutrophil and macrophage function), and advanced glycation end-products (damage to matrix proteins and growth factor signalling).</div>",
+                    "chosenFeedback": "<div>Correct. Diabetes delivers four simultaneous hits to wound healing: peripheral neuropathy (loss of protective sensation), microangiopathy (reduced blood supply), impaired leucocyte function (poor infection control), and AGEs (damage to structural proteins and growth factor signalling).</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Hyperglycaemia-induced collagen cross-linking and impaired angiogenesis only</div>",
+                  "text": "<div>Neuropathy, vitamin C deficiency, impaired immunity, and excess collagen synthesis</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>While hyperglycaemia does affect collagen and blood vessel formation, these are downstream consequences. The four primary mechanisms — neuropathy, microangiopathy, immune impairment, and AGE accumulation — provide the complete mechanistic picture.</div>",
+                    "chosenFeedback": "<div>Vitamin C deficiency (scurvy) is a separate cause of impaired healing — it prevents hydroxylation of proline and lysine in collagen. The four diabetic mechanisms are neuropathy, microangiopathy, immune dysfunction, and AGEs.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Microangiopathy, foreign-body reaction, malnutrition, and excess matrix metalloproteinases</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>While microangiopathy is one of the four diabetic mechanisms, the complete set is: neuropathy + microangiopathy + impaired immunity + advanced glycation end products. Foreign-body reaction and MMP excess are not part of this picture.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Neuropathy, microangiopathy, excess TGF-β production, and autoimmune vasculitis</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Diabetes does not typically cause autoimmune vasculitis or excess TGF-β. The four mechanisms are: neuropathy, microangiopathy, impaired immune response, and advanced glycation end products.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -593,12 +617,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Diabetes impairs healing through four simultaneous hits: (1) peripheral neuropathy, (2) microangiopathy (poor blood supply), (3) impaired immune response, and (4) advanced glycation end-products. Together they explain why diabetic wounds are notoriously slow to heal."
+                  "feedback": "Diabetes impairs wound healing through four simultaneous mechanisms: (1) peripheral neuropathy → loss of protective sensation, (2) microangiopathy → poor blood supply, (3) impaired immune response → susceptibility to infection, (4) advanced glycation end products (AGEs) → structural and signalling damage."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Well done. Remembering all four mechanisms is important — exam questions often test whether students can identify the complete picture rather than just one or two pathways."
+                  "feedback": "Diabetes is a classic example of multi-hit impaired healing — remember all four mechanisms together as a complete picture, since exam questions often test the full combination."
                 }
               ],
               "behaviour": {
@@ -625,11 +649,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "f703c546-def7-4a63-8dcc-24e18377f23e",
+            "subContentId": "ead4e0d9-24a2-4aa6-b0bf-12ea2b2ab0b5",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "Diabetes mellitus impairs wound healing",
+              "title": "A 58-year-old diabetic patient has a chr",
               "authors": [],
               "changes": []
             }
@@ -651,7 +675,7 @@
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>In leucocyte adhesion deficiency (LAD), patients develop recurrent infections ye</p>",
+          "label": "<p>On a biopsy slide, you see focal clusters of cells with pale, slipper-shaped nuc</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -660,41 +684,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>In leucocyte adhesion deficiency (LAD), patients develop recurrent infections yet characteristically form no pus. Which step of the leukocyte extravasation cascade is defective?</p>",
+              "question": "<p>On a biopsy slide, you see focal clusters of cells with pale, slipper-shaped nuclei and indistinct cell borders, surrounded by a cuff of lymphocytes. There is no central necrosis. Multinucleated giant cells with peripherally arranged nuclei are present. What is the most likely diagnosis?</p>",
               "answers": [
                 {
-                  "text": "<div>Selectin-mediated rolling along the vessel wall</div>",
+                  "text": "<div>Acute suppurative inflammation</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Rolling is mediated by selectins and remains intact in LAD. The defect lies in the next step — integrin-dependent firm adhesion.</div>",
+                    "chosenFeedback": "<div>Suppurative inflammation is dominated by neutrophils and pus. The cells described — epithelioid histiocytes with slipper-shaped nuclei forming focal clusters — indicate a granuloma, not a neutrophilic infiltrate.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Integrin-mediated firm adhesion to the endothelium</div>",
+                  "text": "<div>Caseating granuloma consistent with tuberculosis</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Caseating granulomas show central cheese-like necrosis, which is explicitly absent here. Without caseation, the differential shifts to sarcoidosis, Crohn's disease, or foreign-body reaction.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Non-caseating granuloma consistent with sarcoidosis</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Integrins on the neutrophil surface are defective in LAD, so neutrophils roll but cannot stick firmly to the endothelium, preventing transmigration into tissue and pus formation.</div>",
+                    "chosenFeedback": "<div>Correct. Epithelioid histiocytes in focal clusters (slipper-shaped nuclei, indistinct borders) + no caseation + Langhans-type giant cells (peripherally arranged nuclei) = non-caseating immune granuloma, classic for sarcoidosis.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Diapedesis through endothelial cell junctions</div>",
+                  "text": "<div>Foreign-body granuloma from suture material</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Diapedesis requires prior firm adhesion. While neutrophils in LAD never undergo diapedesis, the primary molecular defect is in the adhesion (integrin) step itself.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Chemotactic migration toward the injury site</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Chemotaxis occurs after the cell has already crossed the vessel wall. In LAD, neutrophils never reach that point because they cannot first adhere firmly.</div>",
+                    "chosenFeedback": "<div>Foreign-body granulomas contain giant cells with centrally scattered nuclei (foreign-body type), not peripherally arranged nuclei (Langhans type). The nuclear arrangement described here points to an immune granuloma like sarcoidosis.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -703,12 +727,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The key is that LAD disrupts the integrin step: neutrophils can roll along the wall (selectins work) but cannot stick firmly (integrins are defective), so they never enter the tissue to form pus."
+                  "feedback": "Apply the four-step approach: (1) Dominant cell = epithelioid histiocytes in clusters → granulomatous inflammation. (2) Caseation? Absent → non-caseating. (3) Giant cell nuclei = peripheral horseshoe → Langhans type (immune). Diagnosis: non-caseating granuloma — think sarcoidosis, Crohn's, or foreign body, but Langhans cells favour sarcoidosis."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Exactly right. The absence of pus despite recurrent infections is the clinical hallmark of LAD — it proves that integrin-mediated adhesion is essential for neutrophils to leave the bloodstream."
+                  "feedback": "Well done. You applied the four-step algorithm: epithelioid clusters → granulomatous → no caseation → Langhans giant cells (peripheral nuclei) → non-caseating immune granuloma, most consistent with sarcoidosis."
                 }
               ],
               "behaviour": {
@@ -735,11 +759,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "a0a17e23-500b-4832-97e6-e8c40575f363",
+            "subContentId": "f1b0983e-4606-4484-96d8-4abf0a1add20",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "In leucocyte adhesion deficiency (LAD),",
+              "title": "On a biopsy slide, you see focal cluster",
               "authors": [],
               "changes": []
             }
@@ -814,7 +838,7 @@
           "intro": "Course summary",
           "summaries": [
             {
-              "subContentId": "e1afbd12-91a8-4155-aaa3-63c0b86ca356",
+              "subContentId": "e4bc43d3-5649-4fa2-a4db-381963f8b88f",
               "tip": "",
               "summary": [
                 "Review the video interactions to check your understanding."
@@ -837,7 +861,7 @@
           "tipButtonLabel": "Show tip",
           "scoreLabel": "False statements:"
         },
-        "subContentId": "d9fe6ab2-0e7e-4335-85bd-8e1c6b2cd6f2",
+        "subContentId": "2db5607b-bfb7-4b3b-90d0-dd5016e9ec44",
         "metadata": {
           "contentType": "Summary",
           "license": "U",
