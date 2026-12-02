@@ -3,7 +3,7 @@
     "video": {
       "files": [
         {
-          "path": "https://vdo.cbme.in/d05a9793-f2c1-4624-9ef6-bea0e555465b/playlist.m3u8",
+          "path": "https://vdo.cbme.in/32cff41e-1ca4-4d29-a7df-4cd57c8a553b/playlist.m3u8",
           "mime": "application/vnd.apple.mpegurl",
           "copyright": {
             "license": "U"
@@ -13,7 +13,7 @@
       "startScreenOptions": {
         "title": "IM1.1-27 | Heart Failure — Interactive Lecture",
         "hideStartTitle": false,
-        "shortStartDescription": "Interactive lecture with 5 embedded questions for IM1.1-IM1.9."
+        "shortStartDescription": "Interactive lecture with 7 embedded questions for IM1.1-IM1.27."
       },
       "textTracks": {
         "videoTrack": [
@@ -22,7 +22,7 @@
             "kind": "subtitles",
             "srcLang": "en",
             "track": {
-              "path": "https://general-medicine.cbme.in/cc/videos/heart-failure-iv-hf-synthesis/v1/cc-en.vtt",
+              "path": "https://general-medicine.cbme.in/cc/videos/heart-failure-iv-hf-synthesis/v2/cc-en.vtt",
               "mime": "text/vtt",
               "copyright": {
                 "license": "U"
@@ -34,7 +34,7 @@
             "kind": "subtitles",
             "srcLang": "hi",
             "track": {
-              "path": "https://general-medicine.cbme.in/cc/videos/heart-failure-iv-hf-synthesis/v1/cc-hi.vtt",
+              "path": "https://general-medicine.cbme.in/cc/videos/heart-failure-iv-hf-synthesis/v2/cc-hi.vtt",
               "mime": "text/vtt",
               "copyright": {
                 "license": "U"
@@ -46,7 +46,7 @@
             "kind": "subtitles",
             "srcLang": "ta",
             "track": {
-              "path": "https://general-medicine.cbme.in/cc/videos/heart-failure-iv-hf-synthesis/v1/cc-ta.vtt",
+              "path": "https://general-medicine.cbme.in/cc/videos/heart-failure-iv-hf-synthesis/v2/cc-ta.vtt",
               "mime": "text/vtt",
               "copyright": {
                 "license": "U"
@@ -61,13 +61,13 @@
       "interactions": [
         {
           "duration": {
-            "from": 319.5967916666666,
-            "to": 329.5967916666666
+            "from": 220.51808333333335,
+            "to": 230.51808333333335
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>According to the video, what is the most common cause of right heart failure in </p>",
+          "label": "<p>A patient's echocardiogram shows a left ventricular ejection fraction of 38%. Ho</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -76,41 +76,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>According to the video, what is the most common cause of right heart failure in everyday clinical practice?</p>",
+              "question": "<p>A patient's echocardiogram shows a left ventricular ejection fraction of 38%. How is this patient's heart failure classified?</p>",
               "answers": [
                 {
-                  "text": "<div>Chronic lung disease (cor pulmonale)</div>",
+                  "text": "<div>HFpEF (heart failure with preserved ejection fraction)</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Cor pulmonale is the most common cause of isolated right heart failure, but overall, left heart failure causes more cases of right heart failure by overloading the right ventricle through raised pulmonary pressures.</div>",
+                    "chosenFeedback": "<div>HFpEF requires an ejection fraction of 50% or above. At 38%, this patient is well below that threshold.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Left heart failure</div>",
+                  "text": "<div>HFrEF (heart failure with reduced ejection fraction)</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Congestion on the left side eventually raises pulmonary pressures and overloads the right ventricle, which is why biventricular failure is the most common pattern seen in practice.</div>",
+                    "chosenFeedback": "<div>HFrEF is defined as an ejection fraction of 40% or below. This cutoff determines which evidence-based drug therapies apply, because the major trials for ACE inhibitors and beta-blockers enrolled patients at or below this level.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Tricuspid valve disease</div>",
+                  "text": "<div>HFmrEF (heart failure with mildly reduced ejection fraction)</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Tricuspid valve disease can cause right heart failure, but it is far less common than the right ventricular overload that results from left heart failure.</div>",
+                    "chosenFeedback": "<div>HFmrEF applies to ejection fractions between 41% and 49%. At 38%, this patient falls below that range into HFrEF.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Recurrent pulmonary embolism</div>",
+                  "text": "<div>The ejection fraction alone is insufficient to classify heart failure</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Pulmonary embolism can acutely strain the right ventricle, but it is not the most common cause of right heart failure in everyday clinical practice.</div>",
+                    "chosenFeedback": "<div>The ejection fraction is the primary basis for phenotypic classification: HFrEF (≤40%), HFmrEF (41–49%), and HFpEF (≥50%). It directly determines which treatment evidence applies.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -119,12 +119,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The video explained that while cor pulmonale is the leading cause of isolated right heart failure, the most common cause of right heart failure overall is left heart failure, because pulmonary congestion eventually overloads the right ventricle."
+                  "feedback": "An EF of 38% falls at or below 40%, classifying this patient as HFrEF. Remember: ≤40% = HFrEF, 41–49% = HFmrEF, ≥50% = HFpEF."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Exactly right. Left heart failure raises pulmonary pressures, which eventually overloads the right ventricle — that is why biventricular failure is the most common pattern."
+                  "feedback": "Correct. HFrEF is defined as EF ≤40%. This threshold is clinically important because it determines which guideline-directed drug therapies have proven mortality benefit."
                 }
               ],
               "behaviour": {
@@ -151,11 +151,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "f9d1b5c0-60b9-4a30-8d53-42fd57340b80",
+            "subContentId": "48f0daae-1efa-4379-96e2-8504ac3c949f",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "According to the video, what is the most",
+              "title": "A patient's echocardiogram shows a left",
               "authors": [],
               "changes": []
             }
@@ -171,13 +171,13 @@
         },
         {
           "duration": {
-            "from": 521.0813333333332,
-            "to": 531.0813333333332
+            "from": 360.92745833333333,
+            "to": 370.92745833333333
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>What is the clinical significance of a completely normal 12-lead ECG in a patien</p>",
+          "label": "<p>Which of the following correctly explains why chronic sympathetic nervous system</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -186,41 +186,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>What is the clinical significance of a completely normal 12-lead ECG in a patient suspected of having established heart failure?</p>",
+              "question": "<p>Which of the following correctly explains why chronic sympathetic nervous system activation worsens heart failure?</p>",
               "answers": [
                 {
-                  "text": "<div>It confirms that the heart failure is well compensated</div>",
+                  "text": "<div>It inhibits renin secretion, reducing effective circulating volume</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>A normal ECG does not indicate compensation. Even well-compensated heart failure typically shows abnormalities such as LVH, atrial fibrillation, or conduction defects.</div>",
+                    "chosenFeedback": "<div>Sympathetic activation actually stimulates renin secretion, further activating the RAAS cascade and worsening sodium and water retention.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>It suggests diastolic dysfunction rather than systolic dysfunction</div>",
+                  "text": "<div>It causes bradycardia, leading to reduced cardiac output</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Both systolic and diastolic heart failure can produce ECG abnormalities. A normal tracing does not reliably distinguish between the two types.</div>",
+                    "chosenFeedback": "<div>Sympathetic activation increases heart rate, not decreases it. However, the chronically elevated rate and sustained catecholamine levels are what damage the myocardium over time.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>It should prompt the clinician to question whether heart failure is truly present</div>",
+                  "text": "<div>It promotes renal sodium excretion, causing hypovolaemia</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Sympathetic activation promotes sodium and water retention through multiple mechanisms, contributing to congestion rather than volume depletion.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Sustained catecholamine release is directly toxic to cardiac myocytes and promotes adverse remodelling</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Established heart failure almost always leaves some mark on the ECG — LVH, AF, bundle branch block, or Q waves — so a completely normal tracing should trigger diagnostic re-evaluation.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>It rules out an arrhythmic cause but not a structural cause</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>The ECG detects both rhythm abnormalities and structural changes such as hypertrophy and prior infarction. A normal ECG is not limited to ruling out arrhythmias alone.</div>",
+                    "chosenFeedback": "<div>Chronic catecholamine exposure is directly cardiotoxic and drives progressive ventricular remodelling. This is precisely why beta-blockers — which block this pathway — are a pillar of HFrEF treatment.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -229,12 +229,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The video emphasised that established heart failure almost always leaves a mark on the ECG. A completely normal tracing should prompt the clinician to question whether the diagnosis is correct."
+                  "feedback": "Chronic sympathetic activation releases sustained catecholamines that are directly toxic to cardiac myocytes and drive adverse remodelling. Beta-blockers target this exact pathway."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Well done. A truly normal ECG is unusual in established heart failure and should make you reconsider the diagnosis."
+                  "feedback": "Correct. Chronic catecholamine exposure is directly cardiotoxic and drives adverse ventricular remodelling — the reason beta-blockers are a foundational pillar of HFrEF therapy."
                 }
               ],
               "behaviour": {
@@ -261,11 +261,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "7f6c8dc3-b0ec-4932-83c3-73ee30858147",
+            "subContentId": "a9285340-3eea-4e8c-be9d-41c91b11e541",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "What is the clinical significance of a c",
+              "title": "Which of the following correctly explain",
               "authors": [],
               "changes": []
             }
@@ -281,13 +281,233 @@
         },
         {
           "duration": {
-            "from": 644.7282499999999,
-            "to": 654.7282499999999
+            "from": 630.4555416666667,
+            "to": 640.4555416666667
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Diuretics and digoxin are among the four pillars of guideline-directed medical t</p>",
+          "label": "<p>A 60-year-old patient presents with progressive breathlessness and bilateral ank</p>",
+          "x": 30,
+          "y": 30,
+          "width": 40,
+          "height": 25,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>A 60-year-old patient presents with progressive breathlessness and bilateral ankle oedema. A 12-lead ECG shows no abnormality. What is the most appropriate interpretation?</p>",
+              "answers": [
+                {
+                  "text": "<div>Proceed directly to coronary angiography to rule out ischaemic heart disease</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Coronary angiography is an invasive investigation reserved for specific indications such as confirmed ischaemic heart disease. It is not appropriate as a first-line response to a normal ECG.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>The diagnosis of heart failure should be reconsidered, because the ECG is rarely normal in established heart failure</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>A completely normal ECG has a high negative predictive value for heart failure. While it does not definitively exclude HF, it should prompt you to reconsider the diagnosis and pursue echocardiography for confirmation.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Diagnose heart failure based on the clinical symptoms and begin treatment immediately</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Heart failure requires objective evidence of cardiac structural or functional abnormality, not symptoms alone. A normal ECG lowers the probability and warrants further evaluation before initiating treatment.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Repeat the ECG after 48 hours, as the initial recording is likely a technical error</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>A normal ECG is a valid and informative result, not a technical error. It provides important diagnostic information that the likelihood of established heart failure is lower.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "When the ECG is completely normal in suspected heart failure, the diagnosis should be reconsidered. The ECG is rarely normal in established heart failure, and a normal result significantly lowers the diagnostic probability."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Correct. A completely normal ECG is unusual in established heart failure and should prompt reconsideration of the diagnosis, while proceeding with echocardiography as the definitive investigation."
+                }
+              ],
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry"
+              }
+            },
+            "subContentId": "4660da92-c5fb-4016-b544-81ab2950f9f3",
+            "metadata": {
+              "contentType": "Multiple Choice",
+              "license": "U",
+              "title": "A 60-year-old patient presents with prog",
+              "authors": [],
+              "changes": []
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "goto": {
+            "type": "timecode",
+            "visualize": false
+          }
+        },
+        {
+          "duration": {
+            "from": 779.9655416666667,
+            "to": 789.9655416666667
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "label": "<p>Which three beta-blockers have proven mortality benefit in heart failure with re</p>",
+          "x": 30,
+          "y": 30,
+          "width": 40,
+          "height": 25,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>Which three beta-blockers have proven mortality benefit in heart failure with reduced ejection fraction (HFrEF)?</p>",
+              "answers": [
+                {
+                  "text": "<div>Atenolol, propranolol, and labetalol</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>None of these three beta-blockers have demonstrated mortality benefit in HFrEF trials. The evidence supports only three specific agents from dedicated heart failure studies.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Metoprolol tartrate, bisoprolol, and propranolol</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Note the important distinction: metoprolol succinate (the extended-release form) has proven benefit, not metoprolol tartrate. Propranolol has no evidence in HFrEF.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Carvedilol, bisoprolol, and metoprolol succinate</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>These are the only three beta-blockers proven to reduce mortality in HFrEF, from the landmark COPERNICUS, CIBIS-II, and MERIT-HF trials respectively. Not all beta-blockers are interchangeable in heart failure.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Nebivolol, carvedilol, and atenolol</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>While carvedilol is correct, neither nebivolol nor atenolol have demonstrated the same level of mortality benefit in HFrEF as the three evidence-based agents.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "The three evidence-based beta-blockers for HFrEF are carvedilol, bisoprolol, and metoprolol succinate. Note: metoprolol tartrate is NOT equivalent to succinate for this indication."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Correct. Only carvedilol, bisoprolol, and metoprolol succinate have proven mortality benefit in HFrEF. Remember that these must be titrated to target doses for maximum benefit."
+                }
+              ],
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry"
+              }
+            },
+            "subContentId": "b457de49-708c-4971-9033-61eebe334121",
+            "metadata": {
+              "contentType": "Multiple Choice",
+              "license": "U",
+              "title": "Which three beta-blockers have proven mo",
+              "authors": [],
+              "changes": []
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "goto": {
+            "type": "timecode",
+            "visualize": false
+          }
+        },
+        {
+          "duration": {
+            "from": 920.9027916666666,
+            "to": 930.9027916666666
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "label": "<p>In acute decompensated heart failure, supplemental oxygen should be administered</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -296,7 +516,7 @@
           "action": {
             "library": "H5P.TrueFalse 1.8",
             "params": {
-              "question": "<p>Diuretics and digoxin are among the four pillars of guideline-directed medical therapy for heart failure with reduced ejection fraction.</p>",
+              "question": "<p>In acute decompensated heart failure, supplemental oxygen should be administered to all patients to improve cardiac function.</p>",
               "correct": "false",
               "behaviour": {
                 "enableRetry": true,
@@ -314,16 +534,16 @@
                 "submitAnswer": "Submit",
                 "showSolutionButton": "Show solution",
                 "tryAgain": "Retry",
-                "wrongAnswerMessage": "Diuretics and digoxin are important for symptom relief, but they are NOT among the four pillars. The four pillars — RAAS blockers, beta-blockers, MRAs, and SGLT2 inhibitors — are distinguished by their proven mortality benefit in HFrEF.",
-                "correctAnswerMessage": "Correct. The four pillars are RAAS blockers (ACEi/ARB/ARNI), evidence-based beta-blockers (carvedilol, metoprolol succinate, bisoprolol), mineralocorticoid receptor antagonists (e.g. spironolactone), and SGLT2 inhibitors (e.g. empagliflozin, dapagliflozin). Diuretics and digoxin improve symptoms but have not been shown to reduce mortality.",
+                "wrongAnswerMessage": "Supplemental oxygen should be given only if the patient is hypoxaemic. Administering oxygen without documented hypoxaemia can cause vasoconstriction, potentially worsening the haemodynamic state rather than improving it.",
+                "correctAnswerMessage": "Well done. Supplemental oxygen is indicated only when the patient is hypoxaemic. In non-hypoxaemic patients, unnecessary oxygen can cause vasoconstriction and may worsen haemodynamics rather than help.",
                 "scoreBarLabel": "You got :num out of :total points"
               }
             },
-            "subContentId": "ae68b10a-52cc-4a52-b6df-1a9c92967bd3",
+            "subContentId": "3192843b-860d-42fe-999e-cda233052a2f",
             "metadata": {
               "contentType": "True/False Question",
               "license": "U",
-              "title": "Diuretics and digoxin are among the four",
+              "title": "In acute decompensated heart failure, su",
               "authors": [],
               "changes": []
             }
@@ -339,13 +559,13 @@
         },
         {
           "duration": {
-            "from": 760.5323749999999,
-            "to": 770.5323749999999
+            "from": 1054.1968333333334,
+            "to": 1064.1968333333334
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Which organism is most likely to cause acute infective endocarditis on a previou</p>",
+          "label": "<p>Which of the following is the correct approach to collecting blood cultures in s</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -354,41 +574,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>Which organism is most likely to cause acute infective endocarditis on a previously normal heart valve?</p>",
+              "question": "<p>Which of the following is the correct approach to collecting blood cultures in suspected infective endocarditis?</p>",
               "answers": [
                 {
-                  "text": "<div>Streptococcus viridans</div>",
+                  "text": "<div>Draw a single set from any accessible vein and begin antibiotics immediately</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Streptococcus viridans classically causes subacute endocarditis on valves already damaged by conditions such as rheumatic heart disease, not on previously normal valves.</div>",
+                    "chosenFeedback": "<div>A single blood culture set has inadequate sensitivity. Three sets from separate sites are required to improve yield and help distinguish true bacteraemia from contamination.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Enterococcus faecalis</div>",
+                  "text": "<div>Start empirical antibiotics first, then draw cultures 24 hours later</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Enterococcus can cause endocarditis but typically points to a gut or urinary tract source and follows a more subacute course than Staphylococcus aureus.</div>",
+                    "chosenFeedback": "<div>Antibiotics given before cultures significantly reduce the chance of identifying the causative organism. Cultures must always be drawn before starting antimicrobial therapy.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Staphylococcus aureus</div>",
+                  "text": "<div>Draw cultures only after echocardiography confirms a vegetation</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Blood cultures should be drawn on clinical suspicion, not delayed until imaging confirmation. Positive cultures and echocardiographic findings together form the basis of the modified Duke criteria for diagnosis.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Draw three sets from separate venepuncture sites before starting antibiotics</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Staphylococcus aureus is virulent enough to infect previously normal valves, producing the fulminant acute form with high fever, rigors, and rapid valve destruction.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Streptococcus bovis</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Streptococcus bovis is associated with subacute endocarditis and carries an important link to colonic pathology — these patients always need a colonoscopy.</div>",
+                    "chosenFeedback": "<div>Three sets from separate sites, drawn before antibiotics, maximise the diagnostic yield. In unstable patients, all three can be drawn within minutes; in subacute presentations, they can be spread over a longer period.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -397,12 +617,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The video explained that Staphylococcus aureus is the organism virulent enough to attack previously normal valves, causing the acute fulminant form of infective endocarditis."
+                  "feedback": "In suspected infective endocarditis, three sets of blood cultures from separate venepuncture sites must be drawn before starting antibiotics. This cardinal rule maximises diagnostic yield."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Exactly. S. aureus is uniquely virulent, capable of destroying even normal valves within days to weeks."
+                  "feedback": "Correct. Always draw three sets of blood cultures from separate venepuncture sites before starting antibiotics — this maximises the chance of identifying the causative organism."
                 }
               ],
               "behaviour": {
@@ -429,11 +649,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "11af6bd2-a841-4d36-86fb-748624113b6c",
+            "subContentId": "8c44c6f6-11df-4088-ae4d-0db43950a51d",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "Which organism is most likely to cause a",
+              "title": "Which of the following is the correct ap",
               "authors": [],
               "changes": []
             }
@@ -449,13 +669,13 @@
         },
         {
           "duration": {
-            "from": 860.1867499999998,
-            "to": 870.1867499999998
+            "from": 1225.0971666666667,
+            "to": 1235.0971666666667
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>What determines whether a congenital heart defect presents with cyanosis or with</p>",
+          "label": "<p>Which clinical sign is most characteristic of an atrial septal defect?</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -464,41 +684,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>What determines whether a congenital heart defect presents with cyanosis or without cyanosis?</p>",
+              "question": "<p>Which clinical sign is most characteristic of an atrial septal defect?</p>",
               "answers": [
                 {
-                  "text": "<div>The size of the structural defect</div>",
+                  "text": "<div>Harsh pansystolic murmur at the lower left sternal border</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Defect size affects the severity and volume of the shunt, but it is the direction of blood flow — not the size — that determines whether deoxygenated blood reaches the systemic circulation.</div>",
+                    "chosenFeedback": "<div>A harsh pansystolic murmur at the lower left sternal border is the hallmark of a ventricular septal defect, not an atrial septal defect.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>The direction of the blood shunt</div>",
+                  "text": "<div>Continuous machinery-like murmur</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>A continuous machinery-like murmur throughout the cardiac cycle is characteristic of a patent ductus arteriosus, reflecting continuous flow from the aorta to the pulmonary artery.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Boot-shaped heart on chest X-ray</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>A boot-shaped heart (coeur en sabot) on chest X-ray is seen in Tetralogy of Fallot, where right ventricular hypertrophy lifts the cardiac apex upward.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Fixed splitting of the second heart sound</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Correct. Left-to-right shunts recirculate oxygenated blood and remain acyanotic. Right-to-left shunts allow deoxygenated blood to bypass the lungs and enter the systemic circulation, producing cyanosis.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>The patient's age at the time of presentation</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Age may influence when symptoms manifest, but it is the shunt direction — whether deoxygenated blood enters the systemic circulation — that determines cyanosis.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>Whether the defect involves a valve or a septum</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>Both valvular and septal defects can be cyanotic or acyanotic. The classification depends on whether deoxygenated blood reaches the systemic circulation, not on which structure is affected.</div>",
+                    "chosenFeedback": "<div>Fixed splitting of S2 occurs because the atrial-level shunt maintains relatively constant right ventricular filling regardless of the respiratory cycle, abolishing the normal variation in S2 splitting.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -507,12 +727,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The video explained that the direction of the shunt is the key determinant: left-to-right shunts stay acyanotic, while right-to-left shunts allow deoxygenated blood into the systemic circulation, causing cyanosis."
+                  "feedback": "The characteristic sign of an ASD is fixed splitting of S2. Remember the distinctive signs: VSD = pansystolic murmur, PDA = continuous machinery murmur, Tetralogy of Fallot = boot-shaped heart on X-ray."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Well done. The single question 'which way is blood shunting?' is the key that unlocks the cyanotic versus acyanotic classification."
+                  "feedback": "Correct. Fixed splitting of S2 is the hallmark of an ASD. Each congenital lesion has a distinct sign: VSD = pansystolic murmur, PDA = machinery murmur, ToF = boot-shaped heart."
                 }
               ],
               "behaviour": {
@@ -539,11 +759,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "20da5385-9827-4398-8506-ee05348081f2",
+            "subContentId": "0b2590f5-75bc-442c-8602-8aa0911b5dfa",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "What determines whether a congenital hea",
+              "title": "Which clinical sign is most characterist",
               "authors": [],
               "changes": []
             }
@@ -565,40 +785,44 @@
         },
         {
           "time": 2,
-          "label": "A 58-year-old man with long-standing high blood pressure…"
+          "label": "A fifty-eight-year-old man with longstanding high blood p…"
         },
         {
-          "time": 97,
-          "label": "Heart failure means the heart can't pump enough blood to…"
+          "time": 91,
+          "label": "Heart failure is a clinical syndrome."
         },
         {
-          "time": 209,
-          "label": "Left heart failure happens when the left ventricle can't…"
+          "time": 221,
+          "label": "When cardiac output falls, the body sets off a series of…"
         },
         {
-          "time": 320,
-          "label": "Why does understanding the mechanism behind a clinical si…"
+          "time": 362,
+          "label": "At the bedside, a structured cardiovascular exam in heart…"
         },
         {
-          "time": 409,
-          "label": "The twelve lead E C G is the single most useful test you…"
+          "time": 458,
+          "label": "This cardiology investigation sequence follows a clear lo…"
         },
         {
-          "time": 522,
-          "label": "Guideline-directed medical therapy for heart failure with…"
+          "time": 631,
+          "label": "Guideline-directed medical therapy for HFrEF rests on fou…"
         },
         {
-          "time": 645,
-          "label": "Infective endocarditis is an infection of the inner linin…"
+          "time": 781,
+          "label": "Two pictures of heart failure management matter here."
         },
         {
-          "time": 761,
-          "label": "A patient's echo shows a shunt lesion."
+          "time": 922,
+          "label": "Picture this."
+        },
+        {
+          "time": 1055,
+          "label": "A woman with a bluish tinge to her lips and skin, clubbin…"
         }
       ],
       "endscreens": [
         {
-          "time": 884,
+          "time": 1261,
           "label": "End"
         }
       ]
@@ -610,7 +834,7 @@
           "intro": "Course summary",
           "summaries": [
             {
-              "subContentId": "48596241-8881-468f-99d2-f9c91f0193fb",
+              "subContentId": "f52352cb-47a6-443d-8d15-33ca06068cc8",
               "tip": "",
               "summary": [
                 "Review the video interactions to check your understanding."
@@ -633,7 +857,7 @@
           "tipButtonLabel": "Show tip",
           "scoreLabel": "False statements:"
         },
-        "subContentId": "17db663f-6fa2-4e1e-b617-ce3573416253",
+        "subContentId": "5c573471-f618-4720-9290-211064262482",
         "metadata": {
           "contentType": "Summary",
           "license": "U",

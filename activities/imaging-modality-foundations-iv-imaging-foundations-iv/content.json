@@ -3,7 +3,7 @@
     "video": {
       "files": [
         {
-          "path": "https://vdo.cbme.in/712f2048-fe29-4078-a405-0e03948696df/playlist.m3u8",
+          "path": "https://vdo.cbme.in/16461933-2cc2-454e-9442-1282c069d393/playlist.m3u8",
           "mime": "application/vnd.apple.mpegurl",
           "copyright": {
             "license": "U"
@@ -13,7 +13,7 @@
       "startScreenOptions": {
         "title": "RD1.1,RD2.1-2 | Imaging Modality Foundations — Interactive Lecture",
         "hideStartTitle": false,
-        "shortStartDescription": "Interactive lecture with 5 embedded questions for RD1.1."
+        "shortStartDescription": "Interactive lecture with 7 embedded questions for RD1.1."
       },
       "textTracks": {
         "videoTrack": [
@@ -22,7 +22,7 @@
             "kind": "subtitles",
             "srcLang": "en",
             "track": {
-              "path": "https://radiodiagnosis.cbme.in/cc/videos/imaging-modality-foundations-iv-imaging-foundations/v1/cc-en.vtt",
+              "path": "https://radiodiagnosis.cbme.in/cc/videos/imaging-modality-foundations-iv-imaging-foundations/v2/cc-en.vtt",
               "mime": "text/vtt",
               "copyright": {
                 "license": "U"
@@ -34,7 +34,7 @@
             "kind": "subtitles",
             "srcLang": "hi",
             "track": {
-              "path": "https://radiodiagnosis.cbme.in/cc/videos/imaging-modality-foundations-iv-imaging-foundations/v1/cc-hi.vtt",
+              "path": "https://radiodiagnosis.cbme.in/cc/videos/imaging-modality-foundations-iv-imaging-foundations/v2/cc-hi.vtt",
               "mime": "text/vtt",
               "copyright": {
                 "license": "U"
@@ -46,7 +46,7 @@
             "kind": "subtitles",
             "srcLang": "ta",
             "track": {
-              "path": "https://radiodiagnosis.cbme.in/cc/videos/imaging-modality-foundations-iv-imaging-foundations/v1/cc-ta.vtt",
+              "path": "https://radiodiagnosis.cbme.in/cc/videos/imaging-modality-foundations-iv-imaging-foundations/v2/cc-ta.vtt",
               "mime": "text/vtt",
               "copyright": {
                 "license": "U"
@@ -61,13 +61,13 @@
       "interactions": [
         {
           "duration": {
-            "from": 178.04775,
-            "to": 188.04775
+            "from": 93.93895833333335,
+            "to": 103.93895833333335
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A CT scan of the abdomen and pelvis delivers an effective dose of approximately </p>",
+          "label": "<p>Which of the following imaging modalities does NOT use ionising radiation?</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -76,41 +76,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A CT scan of the abdomen and pelvis delivers an effective dose of approximately 8–10 millisieverts. How does this compare to the effective dose from a single chest X-ray?</p>",
+              "question": "<p>Which of the following imaging modalities does NOT use ionising radiation?</p>",
               "answers": [
                 {
-                  "text": "<div>It is roughly equivalent to 2–3 chest X-rays</div>",
+                  "text": "<div>Plain X-ray</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>A chest X-ray delivers only ~0.02 mSv. The CT dose is 400–500 times higher, not 2–3 times. This massive gap is precisely why CT is never the default first investigation.</div>",
+                    "chosenFeedback": "<div>Plain X-ray sends a beam of photons through the body and is one of the four ionising modalities.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>It is roughly 50 times the dose of a chest X-ray</div>",
+                  "text": "<div>Fluoroscopy</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>At ~0.02 mSv per chest X-ray, 50 times would be only 1 mSv — far below the 8–10 mSv range of an abdominal CT. The true ratio is approximately 400–500 fold.</div>",
+                    "chosenFeedback": "<div>Fluoroscopy is real-time X-ray imaging and uses ionising radiation continuously during the study.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>It is roughly 400–500 times the dose of a chest X-ray</div>",
+                  "text": "<div>Ultrasound</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>A chest X-ray delivers ~0.02 mSv while an abdominal CT delivers ~8–10 mSv — a 400–500× difference. This is why CT requires clinical justification and is not the default first investigation.</div>",
+                    "chosenFeedback": "<div>Correct. Ultrasound uses high-frequency sound waves from a piezoelectric crystal — it belongs to the non-ionising group along with MRI.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>It is roughly 10 times the dose of a chest X-ray</div>",
+                  "text": "<div>CT</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Ten times 0.02 mSv is only 0.2 mSv — far below the 8–10 mSv of an abdominal CT. The actual ratio is approximately 400–500 fold.</div>",
+                    "chosenFeedback": "<div>CT uses a rotating X-ray source to build cross-sectional images and delivers a substantially higher radiation dose than plain X-ray.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -119,12 +119,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The chest X-ray delivers ~0.02 mSv and abdominal CT delivers ~8–10 mSv — roughly 400–500 times more. This gap is why every CT request must be clinically justified."
+                  "feedback": "The six modalities split into ionising (X-ray, fluoroscopy, CT, nuclear medicine) and non-ionising (ultrasound and MRI). Ultrasound uses sound waves, not X-ray photons, so it carries no radiation risk."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Exactly. The enormous dose difference between a plain chest X-ray and an abdominal CT underpins the ALARA principle: never default to CT when a lower-dose modality can answer the clinical question."
+                  "feedback": "Well done. The six modalities split into two groups: ionising (X-ray, fluoroscopy, CT, nuclear medicine) and non-ionising (ultrasound and MRI). When both can answer the clinical question, the non-ionising option is preferred."
                 }
               ],
               "behaviour": {
@@ -151,11 +151,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "b92096c9-e2b1-4798-bc5c-938860944ffc",
+            "subContentId": "07dae112-4db3-4303-8452-d439ea9e61ec",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A CT scan of the abdomen and pelvis deli",
+              "title": "Which of the following imaging modalitie",
               "authors": [],
               "changes": []
             }
@@ -171,13 +171,123 @@
         },
         {
           "duration": {
-            "from": 382.4366666666666,
-            "to": 392.4366666666666
+            "from": 242.84041666666667,
+            "to": 252.84041666666667
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>Gadolinium-based contrast agents must be avoided in patients with a documented a</p>",
+          "label": "<p>In nuclear medicine imaging, the radiation that produces the image originates fr</p>",
+          "x": 30,
+          "y": 30,
+          "width": 40,
+          "height": 25,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>In nuclear medicine imaging, the radiation that produces the image originates from:</p>",
+              "answers": [
+                {
+                  "text": "<div>An X-ray tube rotating around the patient</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>A rotating X-ray tube describes CT scanning. In nuclear medicine, no external X-ray beam is used.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>A radioactive tracer administered to the patient</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Correct. The patient receives a radiopharmaceutical — injected, inhaled, or swallowed — that emits signals detected by an external camera, producing a functional image.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>An external ultrasound transducer</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Ultrasound transducers emit sound waves, not ionising radiation. Nuclear medicine relies on radioactive tracers inside the body.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Radiofrequency pulses within a magnetic field</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Radiofrequency pulses and magnetic fields describe MRI, a non-ionising modality. Nuclear medicine uses a radioactive tracer as its source.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "In nuclear medicine, the patient receives a radiopharmaceutical that travels to specific tissues and emits radiation detected from outside. This is the opposite of X-ray-based methods, where an external tube sends photons through the body."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Exactly. Nuclear medicine is unique among ionising modalities because the radiation comes from within the patient, not from an external source. This produces functional images showing tissue behaviour rather than just anatomy."
+                }
+              ],
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry"
+              }
+            },
+            "subContentId": "8b0ba6c6-ed19-4115-83ec-eb3b6a5b81cc",
+            "metadata": {
+              "contentType": "Multiple Choice",
+              "license": "U",
+              "title": "In nuclear medicine imaging, the radiati",
+              "authors": [],
+              "changes": []
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "goto": {
+            "type": "timecode",
+            "visualize": false
+          }
+        },
+        {
+          "duration": {
+            "from": 334.48270833333333,
+            "to": 344.48270833333333
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "label": "<p>In diagnostic ultrasound, higher-frequency transducers provide greater depth of </p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -186,7 +296,7 @@
           "action": {
             "library": "H5P.TrueFalse 1.8",
             "params": {
-              "question": "<p>Gadolinium-based contrast agents must be avoided in patients with a documented allergy to iodinated contrast.</p>",
+              "question": "<p>In diagnostic ultrasound, higher-frequency transducers provide greater depth of penetration into the body.</p>",
               "correct": "false",
               "behaviour": {
                 "enableRetry": true,
@@ -204,16 +314,16 @@
                 "submitAnswer": "Submit",
                 "showSolutionButton": "Show solution",
                 "tryAgain": "Retry",
-                "wrongAnswerMessage": "Gadolinium contains no iodine. The two contrast families are chemically distinct: iodinated agents are used in CT and fluoroscopy, gadolinium agents in MRI. A documented allergy to iodinated contrast does not predict a reaction to gadolinium-based agents.",
-                "correctAnswerMessage": "Correct. Gadolinium contains no iodine. The two contrast families — iodinated agents (used in CT and fluoroscopy) and gadolinium agents (used in MRI) — are chemically distinct and do not cross-react. A documented iodinated contrast allergy does not predict a gadolinium reaction.",
+                "wrongAnswerMessage": "Actually, higher-frequency transducers give sharper resolution but penetrate less deeply. Lower frequencies reach deeper structures at the cost of image detail. This tradeoff is why different transducer frequencies are chosen for superficial versus deep structures.",
+                "correctAnswerMessage": "Correct — it is the opposite. Higher-frequency transducers produce finer spatial resolution but penetrate less deeply. Lower frequencies reach deeper structures at the cost of image detail. Clinical ultrasound ranges from 2 to 18 MHz, and the choice of frequency balances resolution against the depth needed.",
                 "scoreBarLabel": "You got :num out of :total points"
               }
             },
-            "subContentId": "2be99e06-7f13-4f13-9d14-ceebe66aeb92",
+            "subContentId": "b78fa58e-0aa6-4783-87ec-341495da1641",
             "metadata": {
               "contentType": "True/False Question",
               "license": "U",
-              "title": "Gadolinium-based contrast agents must be",
+              "title": "In diagnostic ultrasound, higher-frequen",
               "authors": [],
               "changes": []
             }
@@ -229,13 +339,13 @@
         },
         {
           "duration": {
-            "from": 590.7627499999999,
-            "to": 600.7627499999999
+            "from": 454.773875,
+            "to": 464.773875
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A 45-year-old factory worker who grinds metal daily is referred for an MRI of th</p>",
+          "label": "<p>When screening a patient before iodinated contrast administration, which history</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -244,41 +354,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A 45-year-old factory worker who grinds metal daily is referred for an MRI of the knee. Which additional investigation is mandatory before this patient enters the MRI scanner?</p>",
+              "question": "<p>When screening a patient before iodinated contrast administration, which history is the most relevant predictor of an anaphylactoid reaction?</p>",
               "answers": [
                 {
-                  "text": "<div>Serum creatinine and estimated glomerular filtration rate</div>",
+                  "text": "<div>Shellfish allergy</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Renal function screening is essential before administering gadolinium contrast, but the critical safety concern for a metal grinder is potential ferromagnetic intra-ocular foreign bodies, which require a different investigation.</div>",
+                    "chosenFeedback": "<div>Shellfish allergy is NOT a reliable predictor of contrast reactions, despite this being a common misconception. The relevant history is a previous reaction to contrast dye itself.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Orbital X-ray to rule out metallic intra-ocular foreign bodies</div>",
+                  "text": "<div>A previous reaction to contrast dye</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Any history of metal grinding or welding mandates an orbital X-ray before MRI. Ferromagnetic fragments in the eye can become projectiles in the strong magnetic field, causing devastating ocular injury.</div>",
+                    "chosenFeedback": "<div>Correct. A documented prior reaction to contrast dye is the strongest predictor. Patients with this history receive premedication or are offered an alternative modality.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Electrocardiogram to assess cardiac rhythm</div>",
+                  "text": "<div>Penicillin allergy</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>An ECG is relevant when screening for cardiac devices such as non-MR-conditional pacemakers. The immediate concern with a metal grinder is ferromagnetic eye fragments, requiring an orbital X-ray.</div>",
+                    "chosenFeedback": "<div>Penicillin allergy does not specifically predict iodinated contrast reactions. The key history to ask about is a previous reaction to contrast dye.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Coagulation profile</div>",
+                  "text": "<div>A family history of atopy</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>A coagulation profile is relevant for invasive procedures, not routine MRI. The critical pre-MRI screen for a metal grinder is an orbital X-ray to exclude ferromagnetic intra-ocular foreign bodies.</div>",
+                    "chosenFeedback": "<div>While atopy may slightly increase the general risk of allergic reactions, the most relevant and actionable screening question is whether the patient has had a prior reaction to contrast dye.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -287,12 +397,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "Any history of metal grinding or welding requires an orbital X-ray before MRI. Ferromagnetic fragments become projectiles in the magnetic field. This is part of the MRI safety screen applied before every scan."
+                  "feedback": "The narration emphasised that shellfish allergy is not a reliable predictor. The key question is whether the patient has previously reacted to contrast dye itself. A positive history means premedication or choosing another modality."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct. The MRI safety screen specifically flags metal grinding and welding as indications for an orbital X-ray. This is one of the three pre-imaging safety screens — radiation, contrast, and MRI — that every requesting clinician must run."
+                  "feedback": "Well done. Always ask specifically about a previous contrast reaction — not shellfish allergy. This is one of the most commonly tested clinical pearls in radiology screening."
                 }
               ],
               "behaviour": {
@@ -319,11 +429,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "a0e0703d-4fce-44ae-8f03-c73bce306d15",
+            "subContentId": "19f8b0ca-6246-467e-9b3b-5fc98d15d0f7",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A 45-year-old factory worker who grinds",
+              "title": "When screening a patient before iodinate",
               "authors": [],
               "changes": []
             }
@@ -339,13 +449,13 @@
         },
         {
           "duration": {
-            "from": 710.7340833333332,
-            "to": 720.7340833333332
+            "from": 687.5072916666667,
+            "to": 697.5072916666667
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A 30-year-old man presents with fever, localised tibial pain, and raised inflamm</p>",
+          "label": "<p>A 62-year-old diabetic patient on metformin requires a contrast-enhanced CT. Her</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -354,41 +464,41 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A 30-year-old man presents with fever, localised tibial pain, and raised inflammatory markers. Osteomyelitis is suspected. Which imaging modality is the most appropriate first-line investigation?</p>",
+              "question": "<p>A 62-year-old diabetic patient on metformin requires a contrast-enhanced CT. Her eGFR is 28 mL/min. What is the most appropriate step regarding her metformin?</p>",
               "answers": [
                 {
-                  "text": "<div>Plain X-ray of the tibia</div>",
+                  "text": "<div>Continue metformin unchanged, as it does not damage the kidneys directly</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Plain X-ray produces a two-dimensional projection image. It shows established cortical destruction but lacks the sensitivity to detect the early bone marrow oedema and soft-tissue changes that characterise early osteomyelitis.</div>",
+                    "chosenFeedback": "<div>While metformin itself does not damage the kidneys, if renal function worsens after contrast, metformin can accumulate and cause lactic acidosis. It must be withheld when eGFR is below 30.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>CT scan of the tibia</div>",
-                  "correct": false,
-                  "tipsAndFeedback": {
-                    "tip": "",
-                    "chosenFeedback": "<div>CT provides excellent cross-sectional imaging of cortical bone but misses the early marrow oedema and soft-tissue changes that MRI reveals. For suspected osteomyelitis, MRI is the superior modality.</div>",
-                    "notChosenFeedback": ""
-                  }
-                },
-                {
-                  "text": "<div>MRI of the tibia</div>",
+                  "text": "<div>Withhold metformin at the time of contrast and for 48 hours afterward</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>MRI reveals early bone marrow oedema and soft-tissue changes in osteomyelitis that CT will miss. Its superior soft-tissue contrast makes it the first-line modality for suspected bone infection.</div>",
+                    "chosenFeedback": "<div>Correct. With eGFR below 30, metformin is withheld at the time of contrast and for 48 hours, because contrast-associated kidney injury could impair metformin clearance and lead to lactic acidosis.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Bone scintigraphy with technetium-99m</div>",
+                  "text": "<div>Permanently discontinue metformin before the scan</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Bone scintigraphy is sensitive but lacks specificity — it cannot reliably distinguish infection from fracture healing, tumour, or other causes of increased bone turnover. MRI provides both sensitivity and anatomical detail.</div>",
+                    "chosenFeedback": "<div>Permanent discontinuation is an overreaction. The standard protocol is a temporary hold — withhold at the time of contrast and for 48 hours, then reassess renal function before restarting.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Cancel the CT scan, as contrast is absolutely contraindicated at this eGFR</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Reduced eGFR raises the risk but does not absolutely contraindicate contrast if the scan is clinically justified. The appropriate action is to withhold metformin and manage the renal risk, not to deny a necessary investigation.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -397,12 +507,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "For osteomyelitis, MRI is the first-line modality because it reveals early bone marrow oedema and soft-tissue changes that CT will miss. This follows the two-question selection framework: identify the pathology type, then match to the modality with the best diagnostic yield."
+                  "feedback": "At eGFR below 30, metformin should be withheld at the time of contrast and for 48 hours afterward. Metformin does not damage the kidneys, but if contrast worsens renal function, the drug accumulates and can cause lactic acidosis."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct. Apply the two-question framework: the problem is infection (osteomyelitis) in a limb; MRI's superior soft-tissue contrast reveals marrow and periosteal changes that CT and X-ray will miss at this early stage."
+                  "feedback": "Correct. Remember the threshold: eGFR below 30 flags high risk for both iodinated contrast (kidney injury) and gadolinium (nephrogenic systemic fibrosis). The metformin hold prevents lactic acidosis if renal function deteriorates."
                 }
               ],
               "behaviour": {
@@ -429,11 +539,11 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "1c5562e8-5241-4fb6-ad17-94e437377778",
+            "subContentId": "12de053b-ec51-4654-8d96-2f0f45db3f1a",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A 30-year-old man presents with fever, l",
+              "title": "A 62-year-old diabetic patient on metfor",
               "authors": [],
               "changes": []
             }
@@ -449,13 +559,13 @@
         },
         {
           "duration": {
-            "from": 862.5177916666665,
-            "to": 872.5177916666665
+            "from": 921.0364583333333,
+            "to": 931.0364583333333
           },
           "pause": true,
           "displayType": "poster",
           "buttonOnMobile": false,
-          "label": "<p>A pregnant woman is brought to casualty after a road traffic accident with suspe</p>",
+          "label": "<p>A haemodynamically unstable adult is brought to the emergency department after b</p>",
           "x": 30,
           "y": 30,
           "width": 40,
@@ -464,32 +574,32 @@
           "action": {
             "library": "H5P.MultiChoice 1.16",
             "params": {
-              "question": "<p>A pregnant woman is brought to casualty after a road traffic accident with suspected abdominal injury. Applying the integrated reasoning chain of physics, screening, and selection, which imaging study should be performed first?</p>",
+              "question": "<p>A haemodynamically unstable adult is brought to the emergency department after blunt abdominal trauma. Which imaging study is the most appropriate first step?</p>",
               "answers": [
                 {
-                  "text": "<div>CT abdomen and pelvis</div>",
+                  "text": "<div>Contrast-enhanced CT of the abdomen and pelvis</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>CT delivers ~8–10 mSv of ionising radiation. In pregnancy, the fetus is the most radiosensitive subject. A non-ionising modality — the FAST scan — answers the immediate trauma question without radiation exposure.</div>",
+                    "chosenFeedback": "<div>CT is used once the patient is stabilised. An unstable patient cannot safely be transported to and kept still in the CT scanner — bedside assessment comes first.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Plain X-ray of the abdomen</div>",
+                  "text": "<div>Plain abdominal X-ray</div>",
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>An abdominal X-ray uses ionising radiation and provides limited information about solid-organ injury in trauma. The FAST scan answers the clinical question without any ionising exposure and can be done at the bedside.</div>",
+                    "chosenFeedback": "<div>A plain abdominal film cannot reliably detect free intraperitoneal fluid or solid-organ injury. It is not the first-line study in blunt abdominal trauma.</div>",
                     "notChosenFeedback": ""
                   }
                 },
                 {
-                  "text": "<div>Focused Assessment with Sonography in Trauma (FAST)</div>",
+                  "text": "<div>Bedside FAST ultrasound</div>",
                   "correct": true,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>Ultrasound uses sound waves, not ionising radiation — safe for mother and fetus. The FAST scan matches the trauma mechanism and the pregnancy. Physics, screening, and selection converge on one answer.</div>",
+                    "chosenFeedback": "<div>Correct. FAST (Focused Assessment with Sonography for Trauma) is performed at the bedside, requires no transport, uses no radiation, and rapidly detects free fluid in the abdomen.</div>",
                     "notChosenFeedback": ""
                   }
                 },
@@ -498,7 +608,7 @@
                   "correct": false,
                   "tipsAndFeedback": {
                     "tip": "",
-                    "chosenFeedback": "<div>MRI avoids ionising radiation but is time-consuming and unsuited for rapid assessment in acute trauma. The FAST scan provides immediate bedside evaluation of free intra-peritoneal fluid within minutes.</div>",
+                    "chosenFeedback": "<div>MRI is time-consuming and impractical in an unstable trauma setting. The priority is rapid bedside assessment with FAST ultrasound.</div>",
                     "notChosenFeedback": ""
                   }
                 }
@@ -507,12 +617,12 @@
                 {
                   "from": 0,
                   "to": 50,
-                  "feedback": "The correct answer is the FAST scan. Ultrasound uses sound waves (no ionising radiation), passes all screening checks in pregnancy, and the selection framework identifies it as first-line for trauma. Physics, screening, and selection run as one chain."
+                  "feedback": "In an unstable trauma patient, bedside FAST ultrasound is the first imaging step. It quickly checks for free fluid without moving the patient. CT with contrast is reserved for the stabilised patient who needs detailed cross-sectional assessment."
                 },
                 {
                   "from": 51,
                   "to": 100,
-                  "feedback": "Correct. The physics tells you ultrasound is non-ionising and safe for the fetus. The screening confirms no contraindication. The selection framework identifies FAST as first-line for trauma in pregnancy. Three steps, one integrated act."
+                  "feedback": "Well done. In unstable trauma, FAST ultrasound comes first — it is fast, portable, and answers the immediate question of free intraperitoneal fluid. CT follows once the patient is haemodynamically stable."
                 }
               ],
               "behaviour": {
@@ -539,11 +649,121 @@
                 "tryAgainButton": "Retry"
               }
             },
-            "subContentId": "6a7bbe53-6043-40bf-9f6e-e50946cbd04c",
+            "subContentId": "2e1a8c65-4c56-464d-ba44-bb367d8fd889",
             "metadata": {
               "contentType": "Multiple Choice",
               "license": "U",
-              "title": "A pregnant woman is brought to casualty",
+              "title": "A haemodynamically unstable adult is bro",
+              "authors": [],
+              "changes": []
+            }
+          },
+          "visuals": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "boxShadow": true
+          },
+          "goto": {
+            "type": "timecode",
+            "visualize": false
+          }
+        },
+        {
+          "duration": {
+            "from": 1042.7217916666666,
+            "to": 1052.7217916666666
+          },
+          "pause": true,
+          "displayType": "poster",
+          "buttonOnMobile": false,
+          "label": "<p>A 5-year-old child presents with right iliac fossa pain and suspected appendicit</p>",
+          "x": 30,
+          "y": 30,
+          "width": 40,
+          "height": 25,
+          "libraryTitle": "Multiple Choice",
+          "action": {
+            "library": "H5P.MultiChoice 1.16",
+            "params": {
+              "question": "<p>A 5-year-old child presents with right iliac fossa pain and suspected appendicitis. Which imaging modality is the most appropriate first-line investigation?</p>",
+              "answers": [
+                {
+                  "text": "<div>CT abdomen with intravenous contrast</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>CT delivers ionising radiation, and children are more radiosensitive with many more years for a radiation effect to manifest. CT also often requires sedation in young children. It is not first-line here.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Ultrasound of the abdomen</div>",
+                  "correct": true,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>Correct. Ultrasound avoids both ionising radiation and the need for sedation — two key considerations in paediatric imaging. It is first-line for suspected appendicitis in children.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>MRI of the abdomen</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>While MRI avoids radiation, a young child often cannot stay still for the scan without sedation or general anaesthesia, adding risk. Ultrasound avoids both problems.</div>",
+                    "notChosenFeedback": ""
+                  }
+                },
+                {
+                  "text": "<div>Plain abdominal X-ray</div>",
+                  "correct": false,
+                  "tipsAndFeedback": {
+                    "tip": "",
+                    "chosenFeedback": "<div>A plain abdominal radiograph has poor sensitivity for appendicitis. Ultrasound is the appropriate first-line study in a child with suspected appendicitis.</div>",
+                    "notChosenFeedback": ""
+                  }
+                }
+              ],
+              "overallFeedback": [
+                {
+                  "from": 0,
+                  "to": 50,
+                  "feedback": "In paediatric imaging, ultrasound is preferred because it avoids both ionising radiation (children's tissues are more radiosensitive) and sedation (which MRI and sometimes CT require in young children). Think of these two considerations together."
+                },
+                {
+                  "from": 51,
+                  "to": 100,
+                  "feedback": "Correct. When imaging children, always think radiation AND sedation together. Ultrasound avoids both, making it first-line for appendicitis, intussusception, and many other paediatric abdominal conditions."
+                }
+              ],
+              "behaviour": {
+                "enableRetry": true,
+                "enableSolutionsButton": true,
+                "enableCheckButton": true,
+                "type": "auto",
+                "singlePoint": false,
+                "randomAnswers": true,
+                "showSolutionsRequiresInput": true,
+                "confirmCheckDialog": false,
+                "confirmRetryDialog": false,
+                "autoCheck": false,
+                "passPercentage": 100,
+                "showScorePoints": true
+              },
+              "media": {
+                "disableImageZooming": false
+              },
+              "UI": {
+                "checkAnswerButton": "Check",
+                "submitAnswerButton": "Submit",
+                "showSolutionButton": "Show solution",
+                "tryAgainButton": "Retry"
+              }
+            },
+            "subContentId": "9cb78b7e-4558-4419-b79c-31ecfc7ad0c6",
+            "metadata": {
+              "contentType": "Multiple Choice",
+              "license": "U",
+              "title": "A 5-year-old child presents with right i",
               "authors": [],
               "changes": []
             }
@@ -565,44 +785,48 @@
         },
         {
           "time": 4,
-          "label": "Picture a pregnant woman brought in after a road traffic…"
+          "label": "A pregnant woman is brought in after a road traffic accid…"
         },
         {
-          "time": 63,
-          "label": "The four ionising modalities differ in physical mechanism…"
+          "time": 95,
+          "label": "Let's look at each ionising method one at a time, coverin…"
         },
         {
-          "time": 178,
-          "label": "Think back to your first-year physics."
+          "time": 243,
+          "label": "Two imaging methods use no radiation at all: ultrasound a…"
         },
         {
-          "time": 264,
-          "label": "Three safety domains apply before ordering any imaging st…"
+          "time": 335,
+          "label": "Radiation at diagnostic doses carries what we call a stoc…"
         },
         {
-          "time": 383,
-          "label": "Earlier, we saw a contrast CT scan ordered without checki…"
+          "time": 455,
+          "label": "A junior doctor orders a contrast CT scan but never check…"
         },
         {
-          "time": 478,
-          "label": "Every imaging request goes through three safety screens b…"
+          "time": 556,
+          "label": "Applying the same checklist logic across all three hazard…"
         },
         {
-          "time": 591,
-          "label": "Building on what we covered about individual modalities,…"
+          "time": 688,
+          "label": "Three patients arrive in casualty within the same hour."
         },
         {
-          "time": 711,
-          "label": "The patient axis can override a modality choice that seem…"
+          "time": 770,
+          "label": "Now let's match the usual first-line modality to the path…"
         },
         {
-          "time": 806,
-          "label": "Recall the pregnant trauma patient from the opening of th…"
+          "time": 922,
+          "label": "Sometimes the patient in front of you changes the default…"
+        },
+        {
+          "time": 1043,
+          "label": "Picture the pregnant woman from our road traffic accident…"
         }
       ],
       "endscreens": [
         {
-          "time": 929,
+          "time": 1276,
           "label": "End"
         }
       ]
@@ -614,7 +838,7 @@
           "intro": "Course summary",
           "summaries": [
             {
-              "subContentId": "3046b8bb-f435-4929-8d48-104e4e2063a1",
+              "subContentId": "ffc45df2-2187-4e1f-9e07-505c6b408458",
               "tip": "",
               "summary": [
                 "Review the video interactions to check your understanding."
@@ -637,7 +861,7 @@
           "tipButtonLabel": "Show tip",
           "scoreLabel": "False statements:"
         },
-        "subContentId": "b560edcd-e5d1-4114-b1d9-a3afcf48f852",
+        "subContentId": "e8cbf35a-7a02-4dec-8ae8-37e352845c15",
         "metadata": {
           "contentType": "Summary",
           "license": "U",
